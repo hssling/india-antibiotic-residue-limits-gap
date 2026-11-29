@@ -6,6 +6,8 @@ Code and derived outputs for a study by Siddalingaiah H S.
 29 November 2026 after a feasibility check that used record counts only (`docs/FEASIBILITY.md`); no record had been
 screened and no residue result extracted. The plan is released as v0.1.0 with a Zenodo DOI before searching.
 
+**Archived:** analysis plan v0.1.0, doi:[10.5281/zenodo.24646273](https://doi.org/10.5281/zenodo.24646273) (concept DOI: [10.5281/zenodo.24646272](https://doi.org/10.5281/zenodo.24646272)).
+
 ## Data
 
 FSSAI regulations (official texts), Codex and EU veterinary drug limits, the WHO List of Medically Important Antimicrobials (2024), and published Indian studies of antibiotic residues in food. Full texts of copyrighted studies are not redistributed; extracted study-level data are released with the paper.
