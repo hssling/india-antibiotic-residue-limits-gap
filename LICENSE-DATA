@@ -1,8 +1,8 @@
-Derived data licence
+Data licence
 
-The aggregate outputs in outputs/ are licensed under the Creative Commons
-Attribution 4.0 International licence (CC BY 4.0):
-https://creativecommons.org/licenses/by/4.0/
+The extracted study-level dataset (data/extracted/), the digitised regulatory datasets (regulatory/), the search and
+screening logs (search/) and the outputs (outputs/) are licensed under the Creative Commons Attribution 4.0
+International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
-No unit-level survey data are included in this repository. The source surveys remain under
-their providers' terms of use.
+The source articles, reports and regulations remain under their publishers' terms. Their full texts and verbatim
+quotations from them are not included in this repository.

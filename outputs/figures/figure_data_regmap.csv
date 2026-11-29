@@ -1,0 +1,946 @@
+who,drug,food,period,status
+HPCIA,enrofloxacin,milk,P1a,not listed
+HPCIA,enrofloxacin,milk,P1b,not listed
+HPCIA,enrofloxacin,milk,P2,not listed
+HPCIA,enrofloxacin,milk,P3,not listed
+HPCIA,enrofloxacin,milk,P4,not listed
+HPCIA,enrofloxacin,meat,P1a,not listed
+HPCIA,enrofloxacin,meat,P1b,not listed
+HPCIA,enrofloxacin,meat,P2,tolerance
+HPCIA,enrofloxacin,meat,P3,not listed
+HPCIA,enrofloxacin,meat,P4,not listed
+HPCIA,enrofloxacin,poultry_meat,P1a,not listed
+HPCIA,enrofloxacin,poultry_meat,P1b,not listed
+HPCIA,enrofloxacin,poultry_meat,P2,tolerance
+HPCIA,enrofloxacin,poultry_meat,P3,not listed
+HPCIA,enrofloxacin,poultry_meat,P4,not listed
+HPCIA,enrofloxacin,eggs,P1a,not listed
+HPCIA,enrofloxacin,eggs,P1b,not listed
+HPCIA,enrofloxacin,eggs,P2,not listed
+HPCIA,enrofloxacin,eggs,P3,not listed
+HPCIA,enrofloxacin,eggs,P4,not listed
+HPCIA,enrofloxacin,fish,P1a,prohibited_processing_units
+HPCIA,enrofloxacin,fish,P1b,prohibited_processing_units
+HPCIA,enrofloxacin,fish,P2,tolerance
+HPCIA,enrofloxacin,fish,P3,not listed
+HPCIA,enrofloxacin,fish,P4,not listed
+HPCIA,enrofloxacin,shrimp_prawn,P1a,prohibited_processing_units
+HPCIA,enrofloxacin,shrimp_prawn,P1b,prohibited_processing_units
+HPCIA,enrofloxacin,shrimp_prawn,P2,tolerance
+HPCIA,enrofloxacin,shrimp_prawn,P3,not listed
+HPCIA,enrofloxacin,shrimp_prawn,P4,not listed
+HPCIA,enrofloxacin,honey,P1a,not listed
+HPCIA,enrofloxacin,honey,P1b,tolerance
+HPCIA,enrofloxacin,honey,P2,tolerance
+HPCIA,enrofloxacin,honey,P3,prohibited
+HPCIA,enrofloxacin,honey,P4,prohibited
+HPCIA,ciprofloxacin,milk,P1a,not listed
+HPCIA,ciprofloxacin,milk,P1b,not listed
+HPCIA,ciprofloxacin,milk,P2,not listed
+HPCIA,ciprofloxacin,milk,P3,not listed
+HPCIA,ciprofloxacin,milk,P4,not listed
+HPCIA,ciprofloxacin,meat,P1a,not listed
+HPCIA,ciprofloxacin,meat,P1b,not listed
+HPCIA,ciprofloxacin,meat,P2,not listed
+HPCIA,ciprofloxacin,meat,P3,not listed
+HPCIA,ciprofloxacin,meat,P4,not listed
+HPCIA,ciprofloxacin,poultry_meat,P1a,not listed
+HPCIA,ciprofloxacin,poultry_meat,P1b,not listed
+HPCIA,ciprofloxacin,poultry_meat,P2,not listed
+HPCIA,ciprofloxacin,poultry_meat,P3,not listed
+HPCIA,ciprofloxacin,poultry_meat,P4,not listed
+HPCIA,ciprofloxacin,eggs,P1a,not listed
+HPCIA,ciprofloxacin,eggs,P1b,not listed
+HPCIA,ciprofloxacin,eggs,P2,not listed
+HPCIA,ciprofloxacin,eggs,P3,not listed
+HPCIA,ciprofloxacin,eggs,P4,not listed
+HPCIA,ciprofloxacin,fish,P1a,prohibited_processing_units
+HPCIA,ciprofloxacin,fish,P1b,prohibited_processing_units
+HPCIA,ciprofloxacin,fish,P2,not listed
+HPCIA,ciprofloxacin,fish,P3,not listed
+HPCIA,ciprofloxacin,fish,P4,not listed
+HPCIA,ciprofloxacin,shrimp_prawn,P1a,prohibited_processing_units
+HPCIA,ciprofloxacin,shrimp_prawn,P1b,prohibited_processing_units
+HPCIA,ciprofloxacin,shrimp_prawn,P2,not listed
+HPCIA,ciprofloxacin,shrimp_prawn,P3,not listed
+HPCIA,ciprofloxacin,shrimp_prawn,P4,not listed
+HPCIA,ciprofloxacin,honey,P1a,not listed
+HPCIA,ciprofloxacin,honey,P1b,tolerance
+HPCIA,ciprofloxacin,honey,P2,tolerance
+HPCIA,ciprofloxacin,honey,P3,prohibited
+HPCIA,ciprofloxacin,honey,P4,prohibited
+HPCIA,colistin,milk,P1a,not listed
+HPCIA,colistin,milk,P1b,not listed
+HPCIA,colistin,milk,P2,tolerance
+HPCIA,colistin,milk,P3,prohibited
+HPCIA,colistin,milk,P4,prohibited
+HPCIA,colistin,meat,P1a,not listed
+HPCIA,colistin,meat,P1b,not listed
+HPCIA,colistin,meat,P2,tolerance
+HPCIA,colistin,meat,P3,prohibited
+HPCIA,colistin,meat,P4,prohibited
+HPCIA,colistin,poultry_meat,P1a,not listed
+HPCIA,colistin,poultry_meat,P1b,not listed
+HPCIA,colistin,poultry_meat,P2,tolerance
+HPCIA,colistin,poultry_meat,P3,prohibited
+HPCIA,colistin,poultry_meat,P4,prohibited
+HPCIA,colistin,eggs,P1a,not listed
+HPCIA,colistin,eggs,P1b,not listed
+HPCIA,colistin,eggs,P2,tolerance
+HPCIA,colistin,eggs,P3,prohibited
+HPCIA,colistin,eggs,P4,prohibited
+HPCIA,colistin,fish,P1a,not listed
+HPCIA,colistin,fish,P1b,not listed
+HPCIA,colistin,fish,P2,not listed
+HPCIA,colistin,fish,P3,prohibited
+HPCIA,colistin,fish,P4,prohibited
+HPCIA,colistin,shrimp_prawn,P1a,not listed
+HPCIA,colistin,shrimp_prawn,P1b,not listed
+HPCIA,colistin,shrimp_prawn,P2,not listed
+HPCIA,colistin,shrimp_prawn,P3,prohibited
+HPCIA,colistin,shrimp_prawn,P4,prohibited
+HPCIA,colistin,honey,P1a,not listed
+HPCIA,colistin,honey,P1b,not listed
+HPCIA,colistin,honey,P2,not listed
+HPCIA,colistin,honey,P3,prohibited
+HPCIA,colistin,honey,P4,prohibited
+CIA,streptomycin,milk,P1a,not listed
+CIA,streptomycin,milk,P1b,not listed
+CIA,streptomycin,milk,P2,tolerance
+CIA,streptomycin,milk,P3,prohibited
+CIA,streptomycin,milk,P4,prohibited
+CIA,streptomycin,meat,P1a,not listed
+CIA,streptomycin,meat,P1b,not listed
+CIA,streptomycin,meat,P2,tolerance
+CIA,streptomycin,meat,P3,prohibited
+CIA,streptomycin,meat,P4,prohibited
+CIA,streptomycin,poultry_meat,P1a,not listed
+CIA,streptomycin,poultry_meat,P1b,not listed
+CIA,streptomycin,poultry_meat,P2,tolerance
+CIA,streptomycin,poultry_meat,P3,prohibited
+CIA,streptomycin,poultry_meat,P4,prohibited
+CIA,streptomycin,eggs,P1a,not listed
+CIA,streptomycin,eggs,P1b,not listed
+CIA,streptomycin,eggs,P2,not listed
+CIA,streptomycin,eggs,P3,prohibited
+CIA,streptomycin,eggs,P4,prohibited
+CIA,streptomycin,fish,P1a,not listed
+CIA,streptomycin,fish,P1b,not listed
+CIA,streptomycin,fish,P2,not listed
+CIA,streptomycin,fish,P3,prohibited
+CIA,streptomycin,fish,P4,prohibited
+CIA,streptomycin,shrimp_prawn,P1a,not listed
+CIA,streptomycin,shrimp_prawn,P1b,not listed
+CIA,streptomycin,shrimp_prawn,P2,not listed
+CIA,streptomycin,shrimp_prawn,P3,prohibited
+CIA,streptomycin,shrimp_prawn,P4,prohibited
+CIA,streptomycin,honey,P1a,not listed
+CIA,streptomycin,honey,P1b,tolerance
+CIA,streptomycin,honey,P2,tolerance
+CIA,streptomycin,honey,P3,prohibited
+CIA,streptomycin,honey,P4,prohibited
+CIA,gentamicin,milk,P1a,not listed
+CIA,gentamicin,milk,P1b,not listed
+CIA,gentamicin,milk,P2,not listed
+CIA,gentamicin,milk,P3,tolerance
+CIA,gentamicin,milk,P4,tolerance
+CIA,gentamicin,meat,P1a,not listed
+CIA,gentamicin,meat,P1b,not listed
+CIA,gentamicin,meat,P2,not listed
+CIA,gentamicin,meat,P3,tolerance
+CIA,gentamicin,meat,P4,tolerance
+CIA,gentamicin,poultry_meat,P1a,not listed
+CIA,gentamicin,poultry_meat,P1b,not listed
+CIA,gentamicin,poultry_meat,P2,not listed
+CIA,gentamicin,poultry_meat,P3,not listed
+CIA,gentamicin,poultry_meat,P4,not listed
+CIA,gentamicin,eggs,P1a,not listed
+CIA,gentamicin,eggs,P1b,not listed
+CIA,gentamicin,eggs,P2,not listed
+CIA,gentamicin,eggs,P3,not listed
+CIA,gentamicin,eggs,P4,not listed
+CIA,gentamicin,fish,P1a,not listed
+CIA,gentamicin,fish,P1b,not listed
+CIA,gentamicin,fish,P2,not listed
+CIA,gentamicin,fish,P3,not listed
+CIA,gentamicin,fish,P4,not listed
+CIA,gentamicin,shrimp_prawn,P1a,not listed
+CIA,gentamicin,shrimp_prawn,P1b,not listed
+CIA,gentamicin,shrimp_prawn,P2,not listed
+CIA,gentamicin,shrimp_prawn,P3,not listed
+CIA,gentamicin,shrimp_prawn,P4,not listed
+CIA,gentamicin,honey,P1a,not listed
+CIA,gentamicin,honey,P1b,not listed
+CIA,gentamicin,honey,P2,not listed
+CIA,gentamicin,honey,P3,prohibited
+CIA,gentamicin,honey,P4,prohibited
+CIA,neomycin,milk,P1a,not listed
+CIA,neomycin,milk,P1b,not listed
+CIA,neomycin,milk,P2,tolerance
+CIA,neomycin,milk,P3,tolerance
+CIA,neomycin,milk,P4,tolerance
+CIA,neomycin,meat,P1a,not listed
+CIA,neomycin,meat,P1b,not listed
+CIA,neomycin,meat,P2,tolerance
+CIA,neomycin,meat,P3,tolerance
+CIA,neomycin,meat,P4,tolerance
+CIA,neomycin,poultry_meat,P1a,not listed
+CIA,neomycin,poultry_meat,P1b,not listed
+CIA,neomycin,poultry_meat,P2,tolerance
+CIA,neomycin,poultry_meat,P3,tolerance
+CIA,neomycin,poultry_meat,P4,tolerance
+CIA,neomycin,eggs,P1a,not listed
+CIA,neomycin,eggs,P1b,not listed
+CIA,neomycin,eggs,P2,tolerance
+CIA,neomycin,eggs,P3,tolerance
+CIA,neomycin,eggs,P4,tolerance
+CIA,neomycin,fish,P1a,prohibited_processing_units
+CIA,neomycin,fish,P1b,prohibited_processing_units
+CIA,neomycin,fish,P2,not listed
+CIA,neomycin,fish,P3,not listed
+CIA,neomycin,fish,P4,not listed
+CIA,neomycin,shrimp_prawn,P1a,prohibited_processing_units
+CIA,neomycin,shrimp_prawn,P1b,prohibited_processing_units
+CIA,neomycin,shrimp_prawn,P2,not listed
+CIA,neomycin,shrimp_prawn,P3,not listed
+CIA,neomycin,shrimp_prawn,P4,not listed
+CIA,neomycin,honey,P1a,not listed
+CIA,neomycin,honey,P1b,not listed
+CIA,neomycin,honey,P2,not listed
+CIA,neomycin,honey,P3,prohibited
+CIA,neomycin,honey,P4,prohibited
+CIA,kanamycin,milk,P1a,not listed
+CIA,kanamycin,milk,P1b,not listed
+CIA,kanamycin,milk,P2,not listed
+CIA,kanamycin,milk,P3,not listed
+CIA,kanamycin,milk,P4,not listed
+CIA,kanamycin,meat,P1a,not listed
+CIA,kanamycin,meat,P1b,not listed
+CIA,kanamycin,meat,P2,not listed
+CIA,kanamycin,meat,P3,not listed
+CIA,kanamycin,meat,P4,not listed
+CIA,kanamycin,poultry_meat,P1a,not listed
+CIA,kanamycin,poultry_meat,P1b,not listed
+CIA,kanamycin,poultry_meat,P2,not listed
+CIA,kanamycin,poultry_meat,P3,not listed
+CIA,kanamycin,poultry_meat,P4,not listed
+CIA,kanamycin,eggs,P1a,not listed
+CIA,kanamycin,eggs,P1b,not listed
+CIA,kanamycin,eggs,P2,not listed
+CIA,kanamycin,eggs,P3,not listed
+CIA,kanamycin,eggs,P4,not listed
+CIA,kanamycin,fish,P1a,not listed
+CIA,kanamycin,fish,P1b,not listed
+CIA,kanamycin,fish,P2,not listed
+CIA,kanamycin,fish,P3,not listed
+CIA,kanamycin,fish,P4,not listed
+CIA,kanamycin,shrimp_prawn,P1a,not listed
+CIA,kanamycin,shrimp_prawn,P1b,not listed
+CIA,kanamycin,shrimp_prawn,P2,not listed
+CIA,kanamycin,shrimp_prawn,P3,not listed
+CIA,kanamycin,shrimp_prawn,P4,not listed
+CIA,kanamycin,honey,P1a,not listed
+CIA,kanamycin,honey,P1b,not listed
+CIA,kanamycin,honey,P2,not listed
+CIA,kanamycin,honey,P3,prohibited
+CIA,kanamycin,honey,P4,prohibited
+CIA,erythromycin,milk,P1a,not listed
+CIA,erythromycin,milk,P1b,not listed
+CIA,erythromycin,milk,P2,not listed
+CIA,erythromycin,milk,P3,not listed
+CIA,erythromycin,milk,P4,not listed
+CIA,erythromycin,meat,P1a,not listed
+CIA,erythromycin,meat,P1b,not listed
+CIA,erythromycin,meat,P2,not listed
+CIA,erythromycin,meat,P3,not listed
+CIA,erythromycin,meat,P4,not listed
+CIA,erythromycin,poultry_meat,P1a,not listed
+CIA,erythromycin,poultry_meat,P1b,not listed
+CIA,erythromycin,poultry_meat,P2,tolerance
+CIA,erythromycin,poultry_meat,P3,tolerance
+CIA,erythromycin,poultry_meat,P4,tolerance
+CIA,erythromycin,eggs,P1a,not listed
+CIA,erythromycin,eggs,P1b,not listed
+CIA,erythromycin,eggs,P2,tolerance
+CIA,erythromycin,eggs,P3,tolerance
+CIA,erythromycin,eggs,P4,tolerance
+CIA,erythromycin,fish,P1a,not listed
+CIA,erythromycin,fish,P1b,not listed
+CIA,erythromycin,fish,P2,not listed
+CIA,erythromycin,fish,P3,not listed
+CIA,erythromycin,fish,P4,not listed
+CIA,erythromycin,shrimp_prawn,P1a,not listed
+CIA,erythromycin,shrimp_prawn,P1b,not listed
+CIA,erythromycin,shrimp_prawn,P2,not listed
+CIA,erythromycin,shrimp_prawn,P3,not listed
+CIA,erythromycin,shrimp_prawn,P4,not listed
+CIA,erythromycin,honey,P1a,not listed
+CIA,erythromycin,honey,P1b,tolerance
+CIA,erythromycin,honey,P2,tolerance
+CIA,erythromycin,honey,P3,prohibited
+CIA,erythromycin,honey,P4,prohibited
+CIA,tylosin,milk,P1a,not listed
+CIA,tylosin,milk,P1b,not listed
+CIA,tylosin,milk,P2,not listed
+CIA,tylosin,milk,P3,tolerance
+CIA,tylosin,milk,P4,tolerance
+CIA,tylosin,meat,P1a,not listed
+CIA,tylosin,meat,P1b,not listed
+CIA,tylosin,meat,P2,tolerance
+CIA,tylosin,meat,P3,tolerance
+CIA,tylosin,meat,P4,tolerance
+CIA,tylosin,poultry_meat,P1a,not listed
+CIA,tylosin,poultry_meat,P1b,not listed
+CIA,tylosin,poultry_meat,P2,tolerance
+CIA,tylosin,poultry_meat,P3,tolerance
+CIA,tylosin,poultry_meat,P4,tolerance
+CIA,tylosin,eggs,P1a,not listed
+CIA,tylosin,eggs,P1b,not listed
+CIA,tylosin,eggs,P2,tolerance
+CIA,tylosin,eggs,P3,tolerance
+CIA,tylosin,eggs,P4,tolerance
+CIA,tylosin,fish,P1a,not listed
+CIA,tylosin,fish,P1b,not listed
+CIA,tylosin,fish,P2,not listed
+CIA,tylosin,fish,P3,not listed
+CIA,tylosin,fish,P4,not listed
+CIA,tylosin,shrimp_prawn,P1a,not listed
+CIA,tylosin,shrimp_prawn,P1b,not listed
+CIA,tylosin,shrimp_prawn,P2,not listed
+CIA,tylosin,shrimp_prawn,P3,not listed
+CIA,tylosin,shrimp_prawn,P4,not listed
+CIA,tylosin,honey,P1a,not listed
+CIA,tylosin,honey,P1b,tolerance
+CIA,tylosin,honey,P2,tolerance
+CIA,tylosin,honey,P3,prohibited
+CIA,tylosin,honey,P4,prohibited
+CIA,azithromycin,milk,P1a,not listed
+CIA,azithromycin,milk,P1b,not listed
+CIA,azithromycin,milk,P2,not listed
+CIA,azithromycin,milk,P3,not listed
+CIA,azithromycin,milk,P4,not listed
+CIA,azithromycin,meat,P1a,not listed
+CIA,azithromycin,meat,P1b,not listed
+CIA,azithromycin,meat,P2,not listed
+CIA,azithromycin,meat,P3,not listed
+CIA,azithromycin,meat,P4,not listed
+CIA,azithromycin,poultry_meat,P1a,not listed
+CIA,azithromycin,poultry_meat,P1b,not listed
+CIA,azithromycin,poultry_meat,P2,not listed
+CIA,azithromycin,poultry_meat,P3,not listed
+CIA,azithromycin,poultry_meat,P4,not listed
+CIA,azithromycin,eggs,P1a,not listed
+CIA,azithromycin,eggs,P1b,not listed
+CIA,azithromycin,eggs,P2,not listed
+CIA,azithromycin,eggs,P3,not listed
+CIA,azithromycin,eggs,P4,not listed
+CIA,azithromycin,fish,P1a,not listed
+CIA,azithromycin,fish,P1b,not listed
+CIA,azithromycin,fish,P2,not listed
+CIA,azithromycin,fish,P3,not listed
+CIA,azithromycin,fish,P4,not listed
+CIA,azithromycin,shrimp_prawn,P1a,not listed
+CIA,azithromycin,shrimp_prawn,P1b,not listed
+CIA,azithromycin,shrimp_prawn,P2,not listed
+CIA,azithromycin,shrimp_prawn,P3,not listed
+CIA,azithromycin,shrimp_prawn,P4,not listed
+CIA,azithromycin,honey,P1a,not listed
+CIA,azithromycin,honey,P1b,not listed
+CIA,azithromycin,honey,P2,not listed
+CIA,azithromycin,honey,P3,prohibited
+CIA,azithromycin,honey,P4,prohibited
+HIA,oxytetracycline,milk,P1a,not listed
+HIA,oxytetracycline,milk,P1b,not listed
+HIA,oxytetracycline,milk,P2,tolerance
+HIA,oxytetracycline,milk,P3,tolerance
+HIA,oxytetracycline,milk,P4,tolerance
+HIA,oxytetracycline,meat,P1a,not listed
+HIA,oxytetracycline,meat,P1b,not listed
+HIA,oxytetracycline,meat,P2,tolerance
+HIA,oxytetracycline,meat,P3,tolerance
+HIA,oxytetracycline,meat,P4,tolerance
+HIA,oxytetracycline,poultry_meat,P1a,not listed
+HIA,oxytetracycline,poultry_meat,P1b,not listed
+HIA,oxytetracycline,poultry_meat,P2,tolerance
+HIA,oxytetracycline,poultry_meat,P3,tolerance
+HIA,oxytetracycline,poultry_meat,P4,tolerance
+HIA,oxytetracycline,eggs,P1a,not listed
+HIA,oxytetracycline,eggs,P1b,not listed
+HIA,oxytetracycline,eggs,P2,tolerance
+HIA,oxytetracycline,eggs,P3,tolerance
+HIA,oxytetracycline,eggs,P4,tolerance
+HIA,oxytetracycline,fish,P1a,tolerance
+HIA,oxytetracycline,fish,P1b,tolerance
+HIA,oxytetracycline,fish,P2,tolerance
+HIA,oxytetracycline,fish,P3,tolerance
+HIA,oxytetracycline,fish,P4,tolerance
+HIA,oxytetracycline,shrimp_prawn,P1a,tolerance
+HIA,oxytetracycline,shrimp_prawn,P1b,tolerance
+HIA,oxytetracycline,shrimp_prawn,P2,tolerance
+HIA,oxytetracycline,shrimp_prawn,P3,tolerance
+HIA,oxytetracycline,shrimp_prawn,P4,tolerance
+HIA,oxytetracycline,honey,P1a,not listed
+HIA,oxytetracycline,honey,P1b,tolerance
+HIA,oxytetracycline,honey,P2,tolerance
+HIA,oxytetracycline,honey,P3,prohibited
+HIA,oxytetracycline,honey,P4,prohibited
+HIA,tetracycline,milk,P1a,not listed
+HIA,tetracycline,milk,P1b,not listed
+HIA,tetracycline,milk,P2,tolerance
+HIA,tetracycline,milk,P3,tolerance
+HIA,tetracycline,milk,P4,tolerance
+HIA,tetracycline,meat,P1a,not listed
+HIA,tetracycline,meat,P1b,not listed
+HIA,tetracycline,meat,P2,tolerance
+HIA,tetracycline,meat,P3,tolerance
+HIA,tetracycline,meat,P4,tolerance
+HIA,tetracycline,poultry_meat,P1a,not listed
+HIA,tetracycline,poultry_meat,P1b,not listed
+HIA,tetracycline,poultry_meat,P2,tolerance
+HIA,tetracycline,poultry_meat,P3,tolerance
+HIA,tetracycline,poultry_meat,P4,tolerance
+HIA,tetracycline,eggs,P1a,not listed
+HIA,tetracycline,eggs,P1b,not listed
+HIA,tetracycline,eggs,P2,tolerance
+HIA,tetracycline,eggs,P3,tolerance
+HIA,tetracycline,eggs,P4,tolerance
+HIA,tetracycline,fish,P1a,tolerance
+HIA,tetracycline,fish,P1b,tolerance
+HIA,tetracycline,fish,P2,tolerance
+HIA,tetracycline,fish,P3,tolerance
+HIA,tetracycline,fish,P4,not listed
+HIA,tetracycline,shrimp_prawn,P1a,tolerance
+HIA,tetracycline,shrimp_prawn,P1b,tolerance
+HIA,tetracycline,shrimp_prawn,P2,tolerance
+HIA,tetracycline,shrimp_prawn,P3,tolerance
+HIA,tetracycline,shrimp_prawn,P4,tolerance
+HIA,tetracycline,honey,P1a,not listed
+HIA,tetracycline,honey,P1b,tolerance
+HIA,tetracycline,honey,P2,tolerance
+HIA,tetracycline,honey,P3,prohibited
+HIA,tetracycline,honey,P4,prohibited
+HIA,chlortetracycline,milk,P1a,not listed
+HIA,chlortetracycline,milk,P1b,not listed
+HIA,chlortetracycline,milk,P2,tolerance
+HIA,chlortetracycline,milk,P3,tolerance
+HIA,chlortetracycline,milk,P4,tolerance
+HIA,chlortetracycline,meat,P1a,not listed
+HIA,chlortetracycline,meat,P1b,not listed
+HIA,chlortetracycline,meat,P2,tolerance
+HIA,chlortetracycline,meat,P3,tolerance
+HIA,chlortetracycline,meat,P4,tolerance
+HIA,chlortetracycline,poultry_meat,P1a,not listed
+HIA,chlortetracycline,poultry_meat,P1b,not listed
+HIA,chlortetracycline,poultry_meat,P2,tolerance
+HIA,chlortetracycline,poultry_meat,P3,tolerance
+HIA,chlortetracycline,poultry_meat,P4,tolerance
+HIA,chlortetracycline,eggs,P1a,not listed
+HIA,chlortetracycline,eggs,P1b,not listed
+HIA,chlortetracycline,eggs,P2,tolerance
+HIA,chlortetracycline,eggs,P3,tolerance
+HIA,chlortetracycline,eggs,P4,tolerance
+HIA,chlortetracycline,fish,P1a,not listed
+HIA,chlortetracycline,fish,P1b,not listed
+HIA,chlortetracycline,fish,P2,not listed
+HIA,chlortetracycline,fish,P3,not listed
+HIA,chlortetracycline,fish,P4,not listed
+HIA,chlortetracycline,shrimp_prawn,P1a,not listed
+HIA,chlortetracycline,shrimp_prawn,P1b,not listed
+HIA,chlortetracycline,shrimp_prawn,P2,tolerance
+HIA,chlortetracycline,shrimp_prawn,P3,tolerance
+HIA,chlortetracycline,shrimp_prawn,P4,tolerance
+HIA,chlortetracycline,honey,P1a,not listed
+HIA,chlortetracycline,honey,P1b,tolerance
+HIA,chlortetracycline,honey,P2,tolerance
+HIA,chlortetracycline,honey,P3,prohibited
+HIA,chlortetracycline,honey,P4,prohibited
+HIA,doxycycline,milk,P1a,not listed
+HIA,doxycycline,milk,P1b,not listed
+HIA,doxycycline,milk,P2,not listed
+HIA,doxycycline,milk,P3,not listed
+HIA,doxycycline,milk,P4,not listed
+HIA,doxycycline,meat,P1a,not listed
+HIA,doxycycline,meat,P1b,not listed
+HIA,doxycycline,meat,P2,not listed
+HIA,doxycycline,meat,P3,not listed
+HIA,doxycycline,meat,P4,not listed
+HIA,doxycycline,poultry_meat,P1a,not listed
+HIA,doxycycline,poultry_meat,P1b,not listed
+HIA,doxycycline,poultry_meat,P2,not listed
+HIA,doxycycline,poultry_meat,P3,not listed
+HIA,doxycycline,poultry_meat,P4,not listed
+HIA,doxycycline,eggs,P1a,not listed
+HIA,doxycycline,eggs,P1b,not listed
+HIA,doxycycline,eggs,P2,not listed
+HIA,doxycycline,eggs,P3,not listed
+HIA,doxycycline,eggs,P4,not listed
+HIA,doxycycline,fish,P1a,not listed
+HIA,doxycycline,fish,P1b,not listed
+HIA,doxycycline,fish,P2,not listed
+HIA,doxycycline,fish,P3,not listed
+HIA,doxycycline,fish,P4,not listed
+HIA,doxycycline,shrimp_prawn,P1a,not listed
+HIA,doxycycline,shrimp_prawn,P1b,not listed
+HIA,doxycycline,shrimp_prawn,P2,not listed
+HIA,doxycycline,shrimp_prawn,P3,not listed
+HIA,doxycycline,shrimp_prawn,P4,not listed
+HIA,doxycycline,honey,P1a,not listed
+HIA,doxycycline,honey,P1b,not listed
+HIA,doxycycline,honey,P2,not listed
+HIA,doxycycline,honey,P3,prohibited
+HIA,doxycycline,honey,P4,prohibited
+HIA,amoxicillin,milk,P1a,not listed
+HIA,amoxicillin,milk,P1b,not listed
+HIA,amoxicillin,milk,P2,not listed
+HIA,amoxicillin,milk,P3,tolerance
+HIA,amoxicillin,milk,P4,tolerance
+HIA,amoxicillin,meat,P1a,not listed
+HIA,amoxicillin,meat,P1b,not listed
+HIA,amoxicillin,meat,P2,not listed
+HIA,amoxicillin,meat,P3,tolerance
+HIA,amoxicillin,meat,P4,tolerance
+HIA,amoxicillin,poultry_meat,P1a,not listed
+HIA,amoxicillin,poultry_meat,P1b,not listed
+HIA,amoxicillin,poultry_meat,P2,not listed
+HIA,amoxicillin,poultry_meat,P3,not listed
+HIA,amoxicillin,poultry_meat,P4,not listed
+HIA,amoxicillin,eggs,P1a,not listed
+HIA,amoxicillin,eggs,P1b,not listed
+HIA,amoxicillin,eggs,P2,not listed
+HIA,amoxicillin,eggs,P3,not listed
+HIA,amoxicillin,eggs,P4,not listed
+HIA,amoxicillin,fish,P1a,not listed
+HIA,amoxicillin,fish,P1b,not listed
+HIA,amoxicillin,fish,P2,not listed
+HIA,amoxicillin,fish,P3,tolerance
+HIA,amoxicillin,fish,P4,tolerance
+HIA,amoxicillin,shrimp_prawn,P1a,not listed
+HIA,amoxicillin,shrimp_prawn,P1b,not listed
+HIA,amoxicillin,shrimp_prawn,P2,not listed
+HIA,amoxicillin,shrimp_prawn,P3,not listed
+HIA,amoxicillin,shrimp_prawn,P4,not listed
+HIA,amoxicillin,honey,P1a,not listed
+HIA,amoxicillin,honey,P1b,not listed
+HIA,amoxicillin,honey,P2,not listed
+HIA,amoxicillin,honey,P3,prohibited
+HIA,amoxicillin,honey,P4,prohibited
+HIA,ampicillin,milk,P1a,not listed
+HIA,ampicillin,milk,P1b,not listed
+HIA,ampicillin,milk,P2,tolerance
+HIA,ampicillin,milk,P3,tolerance
+HIA,ampicillin,milk,P4,tolerance
+HIA,ampicillin,meat,P1a,not listed
+HIA,ampicillin,meat,P1b,not listed
+HIA,ampicillin,meat,P2,tolerance
+HIA,ampicillin,meat,P3,tolerance
+HIA,ampicillin,meat,P4,tolerance
+HIA,ampicillin,poultry_meat,P1a,not listed
+HIA,ampicillin,poultry_meat,P1b,not listed
+HIA,ampicillin,poultry_meat,P2,tolerance
+HIA,ampicillin,poultry_meat,P3,tolerance
+HIA,ampicillin,poultry_meat,P4,tolerance
+HIA,ampicillin,eggs,P1a,not listed
+HIA,ampicillin,eggs,P1b,not listed
+HIA,ampicillin,eggs,P2,not listed
+HIA,ampicillin,eggs,P3,not listed
+HIA,ampicillin,eggs,P4,not listed
+HIA,ampicillin,fish,P1a,not listed
+HIA,ampicillin,fish,P1b,not listed
+HIA,ampicillin,fish,P2,tolerance
+HIA,ampicillin,fish,P3,tolerance
+HIA,ampicillin,fish,P4,tolerance
+HIA,ampicillin,shrimp_prawn,P1a,not listed
+HIA,ampicillin,shrimp_prawn,P1b,not listed
+HIA,ampicillin,shrimp_prawn,P2,tolerance
+HIA,ampicillin,shrimp_prawn,P3,tolerance
+HIA,ampicillin,shrimp_prawn,P4,tolerance
+HIA,ampicillin,honey,P1a,not listed
+HIA,ampicillin,honey,P1b,tolerance
+HIA,ampicillin,honey,P2,tolerance
+HIA,ampicillin,honey,P3,prohibited
+HIA,ampicillin,honey,P4,prohibited
+HIA,benzylpenicillin,milk,P1a,not listed
+HIA,benzylpenicillin,milk,P1b,not listed
+HIA,benzylpenicillin,milk,P2,not listed
+HIA,benzylpenicillin,milk,P3,tolerance
+HIA,benzylpenicillin,milk,P4,tolerance
+HIA,benzylpenicillin,meat,P1a,not listed
+HIA,benzylpenicillin,meat,P1b,not listed
+HIA,benzylpenicillin,meat,P2,not listed
+HIA,benzylpenicillin,meat,P3,tolerance
+HIA,benzylpenicillin,meat,P4,tolerance
+HIA,benzylpenicillin,poultry_meat,P1a,not listed
+HIA,benzylpenicillin,poultry_meat,P1b,not listed
+HIA,benzylpenicillin,poultry_meat,P2,not listed
+HIA,benzylpenicillin,poultry_meat,P3,tolerance
+HIA,benzylpenicillin,poultry_meat,P4,tolerance
+HIA,benzylpenicillin,eggs,P1a,not listed
+HIA,benzylpenicillin,eggs,P1b,not listed
+HIA,benzylpenicillin,eggs,P2,not listed
+HIA,benzylpenicillin,eggs,P3,not listed
+HIA,benzylpenicillin,eggs,P4,not listed
+HIA,benzylpenicillin,fish,P1a,not listed
+HIA,benzylpenicillin,fish,P1b,not listed
+HIA,benzylpenicillin,fish,P2,not listed
+HIA,benzylpenicillin,fish,P3,not listed
+HIA,benzylpenicillin,fish,P4,not listed
+HIA,benzylpenicillin,shrimp_prawn,P1a,not listed
+HIA,benzylpenicillin,shrimp_prawn,P1b,not listed
+HIA,benzylpenicillin,shrimp_prawn,P2,not listed
+HIA,benzylpenicillin,shrimp_prawn,P3,not listed
+HIA,benzylpenicillin,shrimp_prawn,P4,not listed
+HIA,benzylpenicillin,honey,P1a,not listed
+HIA,benzylpenicillin,honey,P1b,not listed
+HIA,benzylpenicillin,honey,P2,not listed
+HIA,benzylpenicillin,honey,P3,prohibited
+HIA,benzylpenicillin,honey,P4,prohibited
+HIA,cloxacillin,milk,P1a,not listed
+HIA,cloxacillin,milk,P1b,not listed
+HIA,cloxacillin,milk,P2,tolerance
+HIA,cloxacillin,milk,P3,tolerance
+HIA,cloxacillin,milk,P4,tolerance
+HIA,cloxacillin,meat,P1a,not listed
+HIA,cloxacillin,meat,P1b,not listed
+HIA,cloxacillin,meat,P2,tolerance
+HIA,cloxacillin,meat,P3,tolerance
+HIA,cloxacillin,meat,P4,tolerance
+HIA,cloxacillin,poultry_meat,P1a,not listed
+HIA,cloxacillin,poultry_meat,P1b,not listed
+HIA,cloxacillin,poultry_meat,P2,tolerance
+HIA,cloxacillin,poultry_meat,P3,tolerance
+HIA,cloxacillin,poultry_meat,P4,tolerance
+HIA,cloxacillin,eggs,P1a,not listed
+HIA,cloxacillin,eggs,P1b,not listed
+HIA,cloxacillin,eggs,P2,not listed
+HIA,cloxacillin,eggs,P3,not listed
+HIA,cloxacillin,eggs,P4,not listed
+HIA,cloxacillin,fish,P1a,not listed
+HIA,cloxacillin,fish,P1b,not listed
+HIA,cloxacillin,fish,P2,tolerance
+HIA,cloxacillin,fish,P3,tolerance
+HIA,cloxacillin,fish,P4,tolerance
+HIA,cloxacillin,shrimp_prawn,P1a,not listed
+HIA,cloxacillin,shrimp_prawn,P1b,not listed
+HIA,cloxacillin,shrimp_prawn,P2,tolerance
+HIA,cloxacillin,shrimp_prawn,P3,tolerance
+HIA,cloxacillin,shrimp_prawn,P4,tolerance
+HIA,cloxacillin,honey,P1a,not listed
+HIA,cloxacillin,honey,P1b,not listed
+HIA,cloxacillin,honey,P2,not listed
+HIA,cloxacillin,honey,P3,prohibited
+HIA,cloxacillin,honey,P4,prohibited
+HIA,sulfamethazine,milk,P1a,not listed
+HIA,sulfamethazine,milk,P1b,not listed
+HIA,sulfamethazine,milk,P2,tolerance
+HIA,sulfamethazine,milk,P3,tolerance
+HIA,sulfamethazine,milk,P4,tolerance
+HIA,sulfamethazine,meat,P1a,not listed
+HIA,sulfamethazine,meat,P1b,not listed
+HIA,sulfamethazine,meat,P2,tolerance
+HIA,sulfamethazine,meat,P3,tolerance
+HIA,sulfamethazine,meat,P4,tolerance
+HIA,sulfamethazine,poultry_meat,P1a,not listed
+HIA,sulfamethazine,poultry_meat,P1b,not listed
+HIA,sulfamethazine,poultry_meat,P2,tolerance
+HIA,sulfamethazine,poultry_meat,P3,tolerance
+HIA,sulfamethazine,poultry_meat,P4,tolerance
+HIA,sulfamethazine,eggs,P1a,not listed
+HIA,sulfamethazine,eggs,P1b,not listed
+HIA,sulfamethazine,eggs,P2,not listed
+HIA,sulfamethazine,eggs,P3,not listed
+HIA,sulfamethazine,eggs,P4,not listed
+HIA,sulfamethazine,fish,P1a,prohibited_processing_units
+HIA,sulfamethazine,fish,P1b,prohibited_processing_units
+HIA,sulfamethazine,fish,P2,not listed
+HIA,sulfamethazine,fish,P3,not listed
+HIA,sulfamethazine,fish,P4,not listed
+HIA,sulfamethazine,shrimp_prawn,P1a,prohibited_processing_units
+HIA,sulfamethazine,shrimp_prawn,P1b,prohibited_processing_units
+HIA,sulfamethazine,shrimp_prawn,P2,not listed
+HIA,sulfamethazine,shrimp_prawn,P3,not listed
+HIA,sulfamethazine,shrimp_prawn,P4,not listed
+HIA,sulfamethazine,honey,P1a,not listed
+HIA,sulfamethazine,honey,P1b,tolerance
+HIA,sulfamethazine,honey,P2,tolerance
+HIA,sulfamethazine,honey,P3,prohibited
+HIA,sulfamethazine,honey,P4,prohibited
+HIA,sulfadiazine,milk,P1a,not listed
+HIA,sulfadiazine,milk,P1b,not listed
+HIA,sulfadiazine,milk,P2,tolerance
+HIA,sulfadiazine,milk,P3,tolerance
+HIA,sulfadiazine,milk,P4,tolerance
+HIA,sulfadiazine,meat,P1a,not listed
+HIA,sulfadiazine,meat,P1b,not listed
+HIA,sulfadiazine,meat,P2,tolerance
+HIA,sulfadiazine,meat,P3,tolerance
+HIA,sulfadiazine,meat,P4,tolerance
+HIA,sulfadiazine,poultry_meat,P1a,not listed
+HIA,sulfadiazine,poultry_meat,P1b,not listed
+HIA,sulfadiazine,poultry_meat,P2,tolerance
+HIA,sulfadiazine,poultry_meat,P3,tolerance
+HIA,sulfadiazine,poultry_meat,P4,tolerance
+HIA,sulfadiazine,eggs,P1a,not listed
+HIA,sulfadiazine,eggs,P1b,not listed
+HIA,sulfadiazine,eggs,P2,not listed
+HIA,sulfadiazine,eggs,P3,not listed
+HIA,sulfadiazine,eggs,P4,not listed
+HIA,sulfadiazine,fish,P1a,prohibited_processing_units
+HIA,sulfadiazine,fish,P1b,prohibited_processing_units
+HIA,sulfadiazine,fish,P2,tolerance
+HIA,sulfadiazine,fish,P3,tolerance
+HIA,sulfadiazine,fish,P4,tolerance
+HIA,sulfadiazine,shrimp_prawn,P1a,prohibited_processing_units
+HIA,sulfadiazine,shrimp_prawn,P1b,prohibited_processing_units
+HIA,sulfadiazine,shrimp_prawn,P2,tolerance
+HIA,sulfadiazine,shrimp_prawn,P3,tolerance
+HIA,sulfadiazine,shrimp_prawn,P4,tolerance
+HIA,sulfadiazine,honey,P1a,not listed
+HIA,sulfadiazine,honey,P1b,tolerance
+HIA,sulfadiazine,honey,P2,tolerance
+HIA,sulfadiazine,honey,P3,prohibited
+HIA,sulfadiazine,honey,P4,prohibited
+HIA,sulfamethoxazole,milk,P1a,not listed
+HIA,sulfamethoxazole,milk,P1b,not listed
+HIA,sulfamethoxazole,milk,P2,not listed
+HIA,sulfamethoxazole,milk,P3,prohibited
+HIA,sulfamethoxazole,milk,P4,prohibited
+HIA,sulfamethoxazole,meat,P1a,not listed
+HIA,sulfamethoxazole,meat,P1b,not listed
+HIA,sulfamethoxazole,meat,P2,prohibited
+HIA,sulfamethoxazole,meat,P3,prohibited
+HIA,sulfamethoxazole,meat,P4,prohibited
+HIA,sulfamethoxazole,poultry_meat,P1a,not listed
+HIA,sulfamethoxazole,poultry_meat,P1b,not listed
+HIA,sulfamethoxazole,poultry_meat,P2,prohibited
+HIA,sulfamethoxazole,poultry_meat,P3,prohibited
+HIA,sulfamethoxazole,poultry_meat,P4,prohibited
+HIA,sulfamethoxazole,eggs,P1a,not listed
+HIA,sulfamethoxazole,eggs,P1b,not listed
+HIA,sulfamethoxazole,eggs,P2,prohibited
+HIA,sulfamethoxazole,eggs,P3,prohibited
+HIA,sulfamethoxazole,eggs,P4,prohibited
+HIA,sulfamethoxazole,fish,P1a,prohibited_processing_units
+HIA,sulfamethoxazole,fish,P1b,prohibited_processing_units
+HIA,sulfamethoxazole,fish,P2,prohibited
+HIA,sulfamethoxazole,fish,P3,prohibited
+HIA,sulfamethoxazole,fish,P4,prohibited
+HIA,sulfamethoxazole,shrimp_prawn,P1a,prohibited_processing_units
+HIA,sulfamethoxazole,shrimp_prawn,P1b,prohibited_processing_units
+HIA,sulfamethoxazole,shrimp_prawn,P2,prohibited
+HIA,sulfamethoxazole,shrimp_prawn,P3,prohibited
+HIA,sulfamethoxazole,shrimp_prawn,P4,prohibited
+HIA,sulfamethoxazole,honey,P1a,not listed
+HIA,sulfamethoxazole,honey,P1b,tolerance
+HIA,sulfamethoxazole,honey,P2,tolerance
+HIA,sulfamethoxazole,honey,P3,prohibited
+HIA,sulfamethoxazole,honey,P4,prohibited
+HIA,sulfadimethoxine,milk,P1a,not listed
+HIA,sulfadimethoxine,milk,P1b,not listed
+HIA,sulfadimethoxine,milk,P2,not listed
+HIA,sulfadimethoxine,milk,P3,tolerance
+HIA,sulfadimethoxine,milk,P4,tolerance
+HIA,sulfadimethoxine,meat,P1a,not listed
+HIA,sulfadimethoxine,meat,P1b,not listed
+HIA,sulfadimethoxine,meat,P2,not listed
+HIA,sulfadimethoxine,meat,P3,tolerance
+HIA,sulfadimethoxine,meat,P4,tolerance
+HIA,sulfadimethoxine,poultry_meat,P1a,not listed
+HIA,sulfadimethoxine,poultry_meat,P1b,not listed
+HIA,sulfadimethoxine,poultry_meat,P2,not listed
+HIA,sulfadimethoxine,poultry_meat,P3,tolerance
+HIA,sulfadimethoxine,poultry_meat,P4,tolerance
+HIA,sulfadimethoxine,eggs,P1a,not listed
+HIA,sulfadimethoxine,eggs,P1b,not listed
+HIA,sulfadimethoxine,eggs,P2,not listed
+HIA,sulfadimethoxine,eggs,P3,not listed
+HIA,sulfadimethoxine,eggs,P4,not listed
+HIA,sulfadimethoxine,fish,P1a,not listed
+HIA,sulfadimethoxine,fish,P1b,not listed
+HIA,sulfadimethoxine,fish,P2,not listed
+HIA,sulfadimethoxine,fish,P3,not listed
+HIA,sulfadimethoxine,fish,P4,not listed
+HIA,sulfadimethoxine,shrimp_prawn,P1a,not listed
+HIA,sulfadimethoxine,shrimp_prawn,P1b,not listed
+HIA,sulfadimethoxine,shrimp_prawn,P2,not listed
+HIA,sulfadimethoxine,shrimp_prawn,P3,not listed
+HIA,sulfadimethoxine,shrimp_prawn,P4,not listed
+HIA,sulfadimethoxine,honey,P1a,not listed
+HIA,sulfadimethoxine,honey,P1b,tolerance
+HIA,sulfadimethoxine,honey,P2,tolerance
+HIA,sulfadimethoxine,honey,P3,prohibited
+HIA,sulfadimethoxine,honey,P4,prohibited
+HIA,trimethoprim,milk,P1a,not listed
+HIA,trimethoprim,milk,P1b,not listed
+HIA,trimethoprim,milk,P2,tolerance
+HIA,trimethoprim,milk,P3,tolerance
+HIA,trimethoprim,milk,P4,tolerance
+HIA,trimethoprim,meat,P1a,not listed
+HIA,trimethoprim,meat,P1b,not listed
+HIA,trimethoprim,meat,P2,tolerance
+HIA,trimethoprim,meat,P3,tolerance
+HIA,trimethoprim,meat,P4,tolerance
+HIA,trimethoprim,poultry_meat,P1a,not listed
+HIA,trimethoprim,poultry_meat,P1b,not listed
+HIA,trimethoprim,poultry_meat,P2,tolerance
+HIA,trimethoprim,poultry_meat,P3,tolerance
+HIA,trimethoprim,poultry_meat,P4,tolerance
+HIA,trimethoprim,eggs,P1a,not listed
+HIA,trimethoprim,eggs,P1b,not listed
+HIA,trimethoprim,eggs,P2,not listed
+HIA,trimethoprim,eggs,P3,not listed
+HIA,trimethoprim,eggs,P4,not listed
+HIA,trimethoprim,fish,P1a,tolerance
+HIA,trimethoprim,fish,P1b,tolerance
+HIA,trimethoprim,fish,P2,tolerance
+HIA,trimethoprim,fish,P3,tolerance
+HIA,trimethoprim,fish,P4,tolerance
+HIA,trimethoprim,shrimp_prawn,P1a,tolerance
+HIA,trimethoprim,shrimp_prawn,P1b,tolerance
+HIA,trimethoprim,shrimp_prawn,P2,tolerance
+HIA,trimethoprim,shrimp_prawn,P3,tolerance
+HIA,trimethoprim,shrimp_prawn,P4,tolerance
+HIA,trimethoprim,honey,P1a,not listed
+HIA,trimethoprim,honey,P1b,not listed
+HIA,trimethoprim,honey,P2,not listed
+HIA,trimethoprim,honey,P3,prohibited
+HIA,trimethoprim,honey,P4,prohibited
+HIA,chloramphenicol,milk,P1a,not listed
+HIA,chloramphenicol,milk,P1b,not listed
+HIA,chloramphenicol,milk,P2,not listed
+HIA,chloramphenicol,milk,P3,prohibited
+HIA,chloramphenicol,milk,P4,prohibited
+HIA,chloramphenicol,meat,P1a,not listed
+HIA,chloramphenicol,meat,P1b,not listed
+HIA,chloramphenicol,meat,P2,prohibited
+HIA,chloramphenicol,meat,P3,prohibited
+HIA,chloramphenicol,meat,P4,prohibited
+HIA,chloramphenicol,poultry_meat,P1a,not listed
+HIA,chloramphenicol,poultry_meat,P1b,not listed
+HIA,chloramphenicol,poultry_meat,P2,prohibited
+HIA,chloramphenicol,poultry_meat,P3,prohibited
+HIA,chloramphenicol,poultry_meat,P4,prohibited
+HIA,chloramphenicol,eggs,P1a,not listed
+HIA,chloramphenicol,eggs,P1b,not listed
+HIA,chloramphenicol,eggs,P2,prohibited
+HIA,chloramphenicol,eggs,P3,prohibited
+HIA,chloramphenicol,eggs,P4,prohibited
+HIA,chloramphenicol,fish,P1a,prohibited_processing_units
+HIA,chloramphenicol,fish,P1b,prohibited_processing_units
+HIA,chloramphenicol,fish,P2,prohibited
+HIA,chloramphenicol,fish,P3,prohibited
+HIA,chloramphenicol,fish,P4,prohibited
+HIA,chloramphenicol,shrimp_prawn,P1a,prohibited_processing_units
+HIA,chloramphenicol,shrimp_prawn,P1b,prohibited_processing_units
+HIA,chloramphenicol,shrimp_prawn,P2,prohibited
+HIA,chloramphenicol,shrimp_prawn,P3,prohibited
+HIA,chloramphenicol,shrimp_prawn,P4,prohibited
+HIA,chloramphenicol,honey,P1a,not listed
+HIA,chloramphenicol,honey,P1b,tolerance
+HIA,chloramphenicol,honey,P2,tolerance
+HIA,chloramphenicol,honey,P3,prohibited
+HIA,chloramphenicol,honey,P4,prohibited
+HIA,metronidazole,milk,P1a,not listed
+HIA,metronidazole,milk,P1b,not listed
+HIA,metronidazole,milk,P2,not listed
+HIA,metronidazole,milk,P3,prohibited
+HIA,metronidazole,milk,P4,prohibited
+HIA,metronidazole,meat,P1a,not listed
+HIA,metronidazole,meat,P1b,not listed
+HIA,metronidazole,meat,P2,prohibited
+HIA,metronidazole,meat,P3,prohibited
+HIA,metronidazole,meat,P4,prohibited
+HIA,metronidazole,poultry_meat,P1a,not listed
+HIA,metronidazole,poultry_meat,P1b,not listed
+HIA,metronidazole,poultry_meat,P2,prohibited
+HIA,metronidazole,poultry_meat,P3,prohibited
+HIA,metronidazole,poultry_meat,P4,prohibited
+HIA,metronidazole,eggs,P1a,not listed
+HIA,metronidazole,eggs,P1b,not listed
+HIA,metronidazole,eggs,P2,prohibited
+HIA,metronidazole,eggs,P3,prohibited
+HIA,metronidazole,eggs,P4,prohibited
+HIA,metronidazole,fish,P1a,prohibited_processing_units
+HIA,metronidazole,fish,P1b,prohibited_processing_units
+HIA,metronidazole,fish,P2,prohibited
+HIA,metronidazole,fish,P3,prohibited
+HIA,metronidazole,fish,P4,prohibited
+HIA,metronidazole,shrimp_prawn,P1a,prohibited_processing_units
+HIA,metronidazole,shrimp_prawn,P1b,prohibited_processing_units
+HIA,metronidazole,shrimp_prawn,P2,prohibited
+HIA,metronidazole,shrimp_prawn,P3,prohibited
+HIA,metronidazole,shrimp_prawn,P4,prohibited
+HIA,metronidazole,honey,P1a,not listed
+HIA,metronidazole,honey,P1b,not listed
+HIA,metronidazole,honey,P2,not listed
+HIA,metronidazole,honey,P3,prohibited
+HIA,metronidazole,honey,P4,prohibited
+IA,furazolidone,milk,P1a,not listed
+IA,furazolidone,milk,P1b,not listed
+IA,furazolidone,milk,P2,not listed
+IA,furazolidone,milk,P3,prohibited
+IA,furazolidone,milk,P4,prohibited
+IA,furazolidone,meat,P1a,not listed
+IA,furazolidone,meat,P1b,not listed
+IA,furazolidone,meat,P2,prohibited
+IA,furazolidone,meat,P3,prohibited
+IA,furazolidone,meat,P4,prohibited
+IA,furazolidone,poultry_meat,P1a,not listed
+IA,furazolidone,poultry_meat,P1b,not listed
+IA,furazolidone,poultry_meat,P2,prohibited
+IA,furazolidone,poultry_meat,P3,prohibited
+IA,furazolidone,poultry_meat,P4,prohibited
+IA,furazolidone,eggs,P1a,not listed
+IA,furazolidone,eggs,P1b,not listed
+IA,furazolidone,eggs,P2,prohibited
+IA,furazolidone,eggs,P3,prohibited
+IA,furazolidone,eggs,P4,prohibited
+IA,furazolidone,fish,P1a,prohibited_processing_units
+IA,furazolidone,fish,P1b,prohibited_processing_units
+IA,furazolidone,fish,P2,prohibited
+IA,furazolidone,fish,P3,prohibited
+IA,furazolidone,fish,P4,prohibited
+IA,furazolidone,shrimp_prawn,P1a,prohibited_processing_units
+IA,furazolidone,shrimp_prawn,P1b,prohibited_processing_units
+IA,furazolidone,shrimp_prawn,P2,prohibited
+IA,furazolidone,shrimp_prawn,P3,prohibited
+IA,furazolidone,shrimp_prawn,P4,prohibited
+IA,furazolidone,honey,P1a,not listed
+IA,furazolidone,honey,P1b,tolerance
+IA,furazolidone,honey,P2,tolerance
+IA,furazolidone,honey,P3,prohibited
+IA,furazolidone,honey,P4,prohibited
+IA,nitrofurazone,milk,P1a,not listed
+IA,nitrofurazone,milk,P1b,not listed
+IA,nitrofurazone,milk,P2,not listed
+IA,nitrofurazone,milk,P3,prohibited
+IA,nitrofurazone,milk,P4,prohibited
+IA,nitrofurazone,meat,P1a,not listed
+IA,nitrofurazone,meat,P1b,not listed
+IA,nitrofurazone,meat,P2,prohibited
+IA,nitrofurazone,meat,P3,prohibited
+IA,nitrofurazone,meat,P4,prohibited
+IA,nitrofurazone,poultry_meat,P1a,not listed
+IA,nitrofurazone,poultry_meat,P1b,not listed
+IA,nitrofurazone,poultry_meat,P2,prohibited
+IA,nitrofurazone,poultry_meat,P3,prohibited
+IA,nitrofurazone,poultry_meat,P4,prohibited
+IA,nitrofurazone,eggs,P1a,not listed
+IA,nitrofurazone,eggs,P1b,not listed
+IA,nitrofurazone,eggs,P2,prohibited
+IA,nitrofurazone,eggs,P3,prohibited
+IA,nitrofurazone,eggs,P4,prohibited
+IA,nitrofurazone,fish,P1a,prohibited_processing_units
+IA,nitrofurazone,fish,P1b,prohibited_processing_units
+IA,nitrofurazone,fish,P2,prohibited
+IA,nitrofurazone,fish,P3,prohibited
+IA,nitrofurazone,fish,P4,prohibited
+IA,nitrofurazone,shrimp_prawn,P1a,prohibited_processing_units
+IA,nitrofurazone,shrimp_prawn,P1b,prohibited_processing_units
+IA,nitrofurazone,shrimp_prawn,P2,prohibited
+IA,nitrofurazone,shrimp_prawn,P3,prohibited
+IA,nitrofurazone,shrimp_prawn,P4,prohibited
+IA,nitrofurazone,honey,P1a,not listed
+IA,nitrofurazone,honey,P1b,tolerance
+IA,nitrofurazone,honey,P2,tolerance
+IA,nitrofurazone,honey,P3,prohibited
+IA,nitrofurazone,honey,P4,prohibited

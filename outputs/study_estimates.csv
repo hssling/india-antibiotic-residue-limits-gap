@@ -1,0 +1,42 @@
+record_id,food,rule,n_blocks,n_tested,n_positive,n_above_limit,basis_row,method_type,limit_source,fssai_rows_ok,benchmark_fssai
+C0218,milk,all-sample row,1,133.0,18.0,3.0,max_single_drug_lower_bound,screening,EU|Codex,False,False
+C0366,shrimp_prawn,blocks summed,8,62.0,62.0,,max_single_drug_lower_bound,screening,,False,False
+C0381,milk,all-sample row,1,250.0,8.0,3.0,max_single_drug_lower_bound,confirmatory,EU|Codex,False,False
+C0412,milk,blocks summed,2,200.0,18.0,14.0,max_single_drug_lower_bound,confirmatory,EU,False,False
+C0452,milk,all-sample row,1,100.0,9.0,5.0,max_single_drug_lower_bound,confirmatory,EU|Codex,False,False
+C0487,honey,all-sample row,1,150.0,23.0,23.0,max_single_drug_lower_bound,confirmatory,FSSAI,True,True
+C0529,poultry_meat,one muscle tissue,1,114.0,43.0,18.0,max_single_drug_lower_bound,confirmatory,EU,False,False
+C0530,honey,all-sample row,1,100.0,25.0,24.0,max_single_drug_lower_bound,confirmatory, not stated; FSSAI,False,False
+C0689,milk,all-sample row,1,300.0,0.0,,any,screening,,False,False
+C0847,meat,all-sample row,1,261.0,0.0,,any,screening,,False,False
+C0973,milk,blocks summed,2,200.0,34.0,20.0,max_single_drug_lower_bound,confirmatory,FSSAI (stated as aligned with Codex),False,False
+C0980,eggs,all-sample row,1,100.0,5.0,0.0,any,confirmatory,other,False,False
+C0988,milk,all-sample row,1,120.0,14.0,,any,screening,,False,False
+G01,milk,all-sample row,1,6432.0,,77.0,any,confirmatory,FSSAI,True,True
+G02,milk,all-sample row,1,798.0,,1.0,any,mixed/unknown,FSSAI,True,True
+G05,poultry_meat,all-sample row,1,70.0,28.0,,any,confirmatory,,False,False
+G06,honey,blocks summed,1,10.0,9.0,4.0,any,confirmatory,EIC export action level,False,False
+R0006,poultry_meat,blocks summed,1,158.0,11.0,11.0,any,screening,EU,False,False
+R0011,milk,all-sample row,1,170.0,8.0,3.0,any,confirmatory,FSSAI,True,True
+R0013,eggs,all-sample row,1,100.0,13.0,5.0,any,confirmatory,FSSAI,True,False
+R0026,milk,all-sample row,1,173.0,16.0,5.0,any,confirmatory,FSSAI|US FDA,False,False
+R0032,eggs,all-sample row,1,30.0,0.0,0.0,max_single_drug_lower_bound,confirmatory,FSSAI|EU,False,False
+R0032,poultry_meat,all-sample row,1,20.0,3.0,,max_single_drug_lower_bound,confirmatory,,False,False
+R0033,milk,all-sample row,1,153.0,18.0,11.0,any,confirmatory,EU,False,False
+R0036,milk,all-sample row,1,215.0,22.0,,any,screening,,False,False
+R0037,milk,all-sample row,1,168.0,19.0,6.0,any,screening,EU|Codex,False,False
+R0038,milk,all-sample row,1,13.0,2.0,,any,screening,,False,False
+R0040,fish,blocks summed,2,115.0,30.0,,max_single_drug_lower_bound,screening,,False,False
+R0047,shrimp_prawn,blocks summed,2,48.0,24.0,4.0,any;max_single_drug_lower_bound,confirmatory," authors' threshold 100 µg/kg per individual sulfonamide, implied by '12 to 99 ng/g ... below the MRL', 108-134 ng/g 'above the MRL' and the Table 2 '>100' column);  no limit applied to chloramphenicol; EU, Council Directive 2377/90 (numeric value not printed",False,False
+R0049,meat,all-sample row,1,88.0,4.0,,any,screening,,False,False
+R0062,milk,blocks summed,3,205.0,80.0,80.0,max_single_drug_lower_bound,screening,JECFA (as stated by authors),False,False
+R0069,milk,all-sample row,1,223.0,11.0,9.0,any,confirmatory,'MRLs' (source not stated in abstract),False,False
+R0070,milk,blocks summed,4,524.0,82.0,21.0,any,confirmatory, chloramphenicol MRPL 0.3 ng/ml); EU MRLs (100 ng/ml per drug,False,False
+R0071,milk,blocks summed,2,46.0,44.0,,any,screening,,False,False
+R0116,milk,all-sample row,1,19.0,4.0,,any,screening,,False,False
+R0202,milk,all-sample row,1,380.0,79.0,27.0,any,screening,Codex,False,False
+R0259,poultry_meat,all-sample row,1,336.0,147.0,60.0,any,confirmatory,other,False,False
+R0275,poultry_meat,all-sample row,1,125.0,2.0,0.0,max_single_drug_lower_bound,confirmatory,Codex,False,False
+R0321,poultry_meat,one muscle tissue,1,56.0,17.0,,any,screening,,False,False
+R0334,poultry_meat,all-sample row,1,51.0,38.0,,any,screening,,False,False
+R0639,milk,blocks summed,3,60.0,60.0,59.0,max_single_drug_lower_bound,screening,Codex,False,False

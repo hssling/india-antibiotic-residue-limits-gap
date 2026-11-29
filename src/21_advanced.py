@@ -222,7 +222,10 @@ def a4_panels(R):
     P.to_csv(os.path.join(OUT, "A4_panel_yield.csv"))
     nitro = [d for d in P.index if re.search(r"furazolidone|nitrofur|furaltadone|aoz|amoz|sem\b|ahd", d)]
     nitro_studies = int(dom[dom["drug_inn"].isin(nitro)]["record_id"].nunique())
-    rasff = json.load(open(os.path.join(REPO, "data_local", "outputs", "rasff_summary.json")))
+    rp = os.path.join(REPO, "data_local", "outputs", "rasff_summary.json")
+    if not os.path.exists(rp):                      # public release: the processed RASFF result in outputs/
+        rp = os.path.join(REPO, "outputs", "rasff_summary.json")
+    rasff = json.load(open(rp))
     return P, {"domestic_studies_testing_nitrofurans": nitro_studies,
                "domestic_studies_testing_chloramphenicol": int(P.loc["chloramphenicol", "studies_testing"]) if "chloramphenicol" in P.index else 0,
                "rasff_by_substance_group": rasff["by_substance_group"], "rasff_notifications": rasff["notifications"]}

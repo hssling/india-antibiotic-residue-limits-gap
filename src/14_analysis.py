@@ -37,6 +37,8 @@ from statsmodels.stats.proportion import proportion_confint
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 FIN = os.path.join(REPO, "data_local", "final")
+if not os.path.isdir(FIN):                      # public release: the quote-free dataset in data/extracted/
+    FIN = os.path.join(REPO, "data", "extracted")
 OUT = os.path.join(REPO, "data_local", "outputs")
 MIN_K = 3
 # drugs named as detected without any count or concentration (D10): row_id -> verbatim source text

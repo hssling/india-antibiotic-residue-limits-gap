@@ -1,0 +1,37 @@
+drug_inn,studies_testing,studies_detecting,who_category,detection_yield
+oxytetracycline,22,19,HIA,0.86
+enrofloxacin,11,10,HPCIA,0.91
+tetracyclines (class),9,7,HIA,0.78
+chloramphenicol,9,3,HIA,0.33
+tetracycline,8,7,HIA,0.88
+sulfonamides (class),6,4,HIA,0.67
+ciprofloxacin,5,5,HPCIA,1.0
+chlortetracycline,5,4,HIA,0.8
+sulfamethoxazole,5,5,HIA,1.0
+beta-lactams (class),5,4,mixed (HIA/HPCIA),0.8
+erythromycin,4,4,CIA,1.0
+streptomycin,4,2,CIA,0.5
+doxycycline,4,2,HIA,0.5
+neomycin,3,0,CIA,0.0
+sulfadiazine,3,1,HIA,0.33
+gentamicin,3,3,CIA,1.0
+sulfamethazine,2,2,HIA,1.0
+fluoroquinolones (class),2,2,HPCIA,1.0
+ampicillin,2,2,HIA,1.0
+aminoglycosides (class),1,0,CIA,0.0
+azithromycin,1,1,CIA,1.0
+amoxicillin,1,1,HIA,1.0
+quinolones (class),1,1,HPCIA,1.0
+colistin,1,1,HPCIA,1.0
+benzylpenicillin,1,1,HIA,1.0
+nitrofurans (class),1,1,IA,1.0
+kanamycin,1,1,CIA,1.0
+spectinomycin,1,1,IA,1.0
+sulfamethizole,1,1,HIA,1.0
+sulfamerazine,1,1,HIA,1.0
+sulfadoxine,1,1,,1.0
+sulfadimethoxine,1,1,HIA,1.0
+sulfapyridine,1,1,HIA,1.0
+sulfanilamide,1,1,HIA,1.0
+sulfamethoxypyridazine,1,1,HIA,1.0
+sulfathiazole,1,0,HIA,0.0

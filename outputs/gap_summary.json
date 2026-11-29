@@ -1,0 +1,501 @@
+{
+ "coverage_primary": {
+  "label": "primary (certain periods, P1a-P4)",
+  "study_pairs": 50,
+  "status_study_pairs": {
+   "tolerance": 26,
+   "not listed": 23,
+   "prohibited": 1
+  },
+  "distinct_drug_food_pairs": 31,
+  "status_distinct_pairs": {
+   "tolerance": 14,
+   "not listed": 12,
+   "not listed/tolerance": 4,
+   "prohibited": 1
+  },
+  "studies": 24,
+  "studies_with_not_listed_detection": 12,
+  "studies_with_prohibited_detection": [
+   "R0334"
+  ]
+ },
+ "coverage_excluding_integrity_flagged": {
+  "label": "excluding R0334, R0271",
+  "study_pairs": 41,
+  "status_study_pairs": {
+   "tolerance": 22,
+   "not listed": 19
+  },
+  "distinct_drug_food_pairs": 25,
+  "status_distinct_pairs": {
+   "tolerance": 11,
+   "not listed": 10,
+   "not listed/tolerance": 4
+  },
+  "studies": 23,
+  "studies_with_not_listed_detection": 11,
+  "studies_with_prohibited_detection": []
+ },
+ "coverage_G01_in_P1b": {
+  "label": "G01 assigned to P1b",
+  "study_pairs": 50,
+  "status_study_pairs": {
+   "tolerance": 25,
+   "not listed": 24,
+   "prohibited": 1
+  },
+  "distinct_drug_food_pairs": 31,
+  "status_distinct_pairs": {
+   "tolerance": 14,
+   "not listed": 12,
+   "not listed/tolerance": 4,
+   "prohibited": 1
+  },
+  "studies": 24,
+  "studies_with_not_listed_detection": 13,
+  "studies_with_prohibited_detection": [
+   "R0334"
+  ]
+ },
+ "coverage_uncertain_periods_each": {
+  "P0": {
+   "not listed": 0,
+   "pre-regulation (P0)": 11,
+   "prohibited": 0,
+   "prohibited_processing_units": 0,
+   "tolerance": 0
+  },
+  "P1a": {
+   "not listed": 1,
+   "pre-regulation (P0)": 0,
+   "prohibited": 0,
+   "prohibited_processing_units": 10,
+   "tolerance": 0
+  },
+  "P1b": {
+   "not listed": 18,
+   "pre-regulation (P0)": 0,
+   "prohibited": 0,
+   "prohibited_processing_units": 0,
+   "tolerance": 0
+  },
+  "P2": {
+   "not listed": 8,
+   "pre-regulation (P0)": 0,
+   "prohibited": 1,
+   "prohibited_processing_units": 0,
+   "tolerance": 10
+  },
+  "P3": {
+   "not listed": 0,
+   "pre-regulation (P0)": 0,
+   "prohibited": 0,
+   "prohibited_processing_units": 0,
+   "tolerance": 1
+  }
+ },
+ "p0_pairs": [
+  {
+   "record_id": "R0047",
+   "drug_inn": "sulfadiazine",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "R0047",
+   "drug_inn": "sulfamerazine",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "R0047",
+   "drug_inn": "sulfamethazine",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "R0047",
+   "drug_inn": "sulfamethoxazole",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "R0047",
+   "drug_inn": "sulfapyridine",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "R0047",
+   "drug_inn": "sulfadimethoxine",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "R0047",
+   "drug_inn": "sulfamethizole",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "R0047",
+   "drug_inn": "sulfanilamide",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "R0047",
+   "drug_inn": "sulfadoxine",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "R0047",
+   "drug_inn": "sulfamethoxypyridazine",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "R0062",
+   "drug_inn": "oxytetracycline",
+   "food": "milk"
+  },
+  {
+   "record_id": "C0366",
+   "drug_inn": "chloramphenicol",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "C0366",
+   "drug_inn": "erythromycin",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "G06",
+   "drug_inn": "oxytetracycline",
+   "food": "honey"
+  },
+  {
+   "record_id": "G06",
+   "drug_inn": "chloramphenicol",
+   "food": "honey"
+  },
+  {
+   "record_id": "G06",
+   "drug_inn": "ampicillin",
+   "food": "honey"
+  },
+  {
+   "record_id": "G06",
+   "drug_inn": "enrofloxacin",
+   "food": "honey"
+  },
+  {
+   "record_id": "G06",
+   "drug_inn": "ciprofloxacin",
+   "food": "honey"
+  },
+  {
+   "record_id": "G06",
+   "drug_inn": "erythromycin",
+   "food": "honey"
+  },
+  {
+   "record_id": "R0051",
+   "drug_inn": "nitrofurans (class)",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "C0366",
+   "drug_inn": "sulfonamides (class)",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "C0366",
+   "drug_inn": "beta-lactams (class)",
+   "food": "shrimp_prawn"
+  },
+  {
+   "record_id": "C0366",
+   "drug_inn": "tetracyclines (class)",
+   "food": "shrimp_prawn"
+  }
+ ],
+ "status_by_food": {
+  "eggs": {
+   "not listed": 1,
+   "prohibited": 0,
+   "tolerance": 6
+  },
+  "fish": {
+   "not listed": 0,
+   "prohibited": 0,
+   "tolerance": 1
+  },
+  "honey": {
+   "not listed": 0,
+   "prohibited": 0,
+   "tolerance": 4
+  },
+  "meat": {
+   "not listed": 0,
+   "prohibited": 0,
+   "tolerance": 1
+  },
+  "milk": {
+   "not listed": 12,
+   "prohibited": 0,
+   "tolerance": 7
+  },
+  "poultry_meat": {
+   "not listed": 10,
+   "prohibited": 1,
+   "tolerance": 7
+  }
+ },
+ "status_by_period": {
+  "P1a": {
+   "not listed": 6,
+   "prohibited": 0,
+   "tolerance": 0
+  },
+  "P1b": {
+   "not listed": 3,
+   "prohibited": 0,
+   "tolerance": 3
+  },
+  "P2": {
+   "not listed": 14,
+   "prohibited": 1,
+   "tolerance": 23
+  }
+ },
+ "prohibited_pairs": [
+  {
+   "record_id": "R0334",
+   "drug_inn": "sulfamethoxazole",
+   "food": "poultry_meat",
+   "period": "P2",
+   "integrity_flagged": true
+  }
+ ],
+ "who_category_of_detected_pairs": {
+  "HIA": 28,
+  "HPCIA": 13,
+  "CIA": 8,
+  "IA": 1
+ },
+ "not_listed_with_codex_or_eu_mrl": 17,
+ "not_listed_hpcia_cia": [
+  {
+   "drug_inn": "ciprofloxacin",
+   "food": "poultry_meat",
+   "record_id": [
+    "G05",
+    "R0321",
+    "R0334"
+   ]
+  },
+  {
+   "drug_inn": "enrofloxacin",
+   "food": "eggs",
+   "record_id": [
+    "R0483"
+   ]
+  },
+  {
+   "drug_inn": "enrofloxacin",
+   "food": "milk",
+   "record_id": [
+    "C0381",
+    "C0988",
+    "R0033",
+    "R0202"
+   ]
+  },
+  {
+   "drug_inn": "enrofloxacin",
+   "food": "poultry_meat",
+   "record_id": [
+    "G05"
+   ]
+  },
+  {
+   "drug_inn": "fluoroquinolones (class)",
+   "food": "milk",
+   "record_id": [
+    "R0639"
+   ]
+  },
+  {
+   "drug_inn": "gentamicin",
+   "food": "milk",
+   "record_id": [
+    "R0071",
+    "R0639"
+   ]
+  },
+  {
+   "drug_inn": "gentamicin",
+   "food": "poultry_meat",
+   "record_id": [
+    "R0334"
+   ]
+  },
+  {
+   "drug_inn": "kanamycin",
+   "food": "poultry_meat",
+   "record_id": [
+    "R0334"
+   ]
+  },
+  {
+   "drug_inn": "quinolones (class)",
+   "food": "milk",
+   "record_id": [
+    "R0071"
+   ]
+  }
+ ],
+ "meta_primary": [
+  {
+   "food": "eggs",
+   "measure": "positive",
+   "k_studies": 3,
+   "n": 230,
+   "pooled": 0.072,
+   "lo": 0.028,
+   "hi": 0.176,
+   "i2": 0.627,
+   "pi_lo": 0.0,
+   "pi_hi": 1.0
+  },
+  {
+   "food": "eggs",
+   "measure": "above_authors_benchmark_confirmatory",
+   "k_studies": 3,
+   "n": 230,
+   "pooled": 0.028,
+   "lo": 0.008,
+   "hi": 0.092,
+   "i2": 0.312,
+   "pi_lo": 0.0,
+   "pi_hi": 1.0
+  },
+  {
+   "food": "honey",
+   "measure": "positive",
+   "k_studies": 3,
+   "n": 260,
+   "pooled": 0.403,
+   "lo": 0.065,
+   "hi": 0.867,
+   "i2": 0.867,
+   "pi_lo": 0.0,
+   "pi_hi": 1.0
+  },
+  {
+   "food": "honey",
+   "measure": "above_authors_benchmark_confirmatory",
+   "k_studies": 3,
+   "n": 260,
+   "pooled": 0.222,
+   "lo": 0.13,
+   "hi": 0.351,
+   "i2": 0.624,
+   "pi_lo": 0.0,
+   "pi_hi": 0.997
+  },
+  {
+   "food": "milk",
+   "measure": "positive",
+   "k_studies": 20,
+   "n": 3652,
+   "pooled": 0.154,
+   "lo": 0.07,
+   "hi": 0.305,
+   "i2": 0.92,
+   "pi_lo": 0.003,
+   "pi_hi": 0.923
+  },
+  {
+   "food": "milk",
+   "measure": "above_authors_benchmark_confirmatory",
+   "k_studies": 10,
+   "n": 8425,
+   "pooled": 0.037,
+   "lo": 0.023,
+   "hi": 0.059,
+   "i2": 0.925,
+   "pi_lo": 0.007,
+   "pi_hi": 0.175
+  },
+  {
+   "food": "poultry_meat",
+   "measure": "positive",
+   "k_studies": 8,
+   "n": 930,
+   "pooled": 0.25,
+   "lo": 0.101,
+   "hi": 0.496,
+   "i2": 0.933,
+   "pi_lo": 0.006,
+   "pi_hi": 0.945
+  },
+  {
+   "food": "poultry_meat",
+   "measure": "above_authors_benchmark_confirmatory",
+   "k_studies": 3,
+   "n": 575,
+   "pooled": 0.071,
+   "lo": 0.007,
+   "hi": 0.445,
+   "i2": 0.751,
+   "pi_lo": 0.0,
+   "pi_hi": 1.0
+  }
+ ],
+ "foods_not_pooled": {
+  "fish": [
+   {
+    "record_id": "R0040",
+    "n_tested": 115.0,
+    "n_positive": 30.0,
+    "n_above_limit": NaN
+   }
+  ],
+  "meat": [
+   {
+    "record_id": "C0847",
+    "n_tested": 261.0,
+    "n_positive": 0.0,
+    "n_above_limit": NaN
+   },
+   {
+    "record_id": "R0049",
+    "n_tested": 88.0,
+    "n_positive": 4.0,
+    "n_above_limit": NaN
+   }
+  ],
+  "shrimp_prawn": [
+   {
+    "record_id": "C0366",
+    "n_tested": 62.0,
+    "n_positive": 62.0,
+    "n_above_limit": NaN
+   },
+   {
+    "record_id": "R0047",
+    "n_tested": 48.0,
+    "n_positive": 24.0,
+    "n_above_limit": 4.0
+   }
+  ]
+ },
+ "export_evidence": [
+  {
+   "record_id": "C0544",
+   "drug_inn": "nitrofurantoin",
+   "food": "shrimp_prawn",
+   "status": "prohibited_processing_units"
+  },
+  {
+   "record_id": "C0544",
+   "drug_inn": "fluoroquinolones (class)",
+   "food": "shrimp_prawn",
+   "status": "prohibited_processing_units"
+  }
+ ]
+}

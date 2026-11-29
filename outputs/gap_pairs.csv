@@ -1,0 +1,125 @@
+record_id,row_id,evidence_type,class_level,lookup_drug,drug_inn,drug_class,food,period,period_uncertain,status,fssai_limit_mg_kg,fssai_basis,codex_status,codex_mrl,eu_status,eu_mrl,who_category,integrity_flagged
+R0011,R0011-02,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P2,False,tolerance,0.1,2.3.2(4) row 5 p.44,MRL,100.0,MRL,100.0,HIA,False
+R0011,R0011-03,survey,False,tetracycline,tetracycline,tetracyclines,milk,P2,False,tolerance,0.1,2.3.2(4) row 5 p.44,MRL,100.0,MRL,100.0,HIA,False
+R0013,R0013-03,survey,False,tetracycline,tetracycline,tetracyclines,eggs,P2,False,tolerance,0.4,2.3.2(4) row 5 p.44,MRL,400.0,MRL,200.0,HIA,False
+R0013,R0013-04,survey,False,chlortetracycline,chlortetracycline,tetracyclines,eggs,P2,False,tolerance,0.4,2.3.2(4) row 5 p.44,MRL,400.0,MRL,200.0,HIA,False
+R0026,R0026-01,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P1b,True,not listed,,,MRL,100.0,MRL,100.0,HIA,False
+R0026,R0026-01,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P2,True,tolerance,0.1,2.3.2(4) row 5 p.44,MRL,100.0,MRL,100.0,HIA,False
+R0026,R0026-04,survey,False,amoxicillin,amoxicillin,beta-lactams,milk,P1b,True,not listed,,,MRL,4.0,MRL,4.0,HIA,False
+R0026,R0026-04,survey,False,amoxicillin,amoxicillin,beta-lactams,milk,P2,True,not listed,,,MRL,4.0,MRL,4.0,HIA,False
+R0032,R0032-01,survey,False,colistin,colistin,polymyxins,poultry_meat,P2,False,tolerance,0.15,2.3.2(4) row 3 p.43,MRL,150.0,MRL,150.0,HPCIA,False
+R0033,R0033-02,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P2,False,tolerance,0.1,2.3.2(4) row 5 p.44,MRL,100.0,MRL,100.0,HIA,False
+R0033,R0033-03,survey,False,enrofloxacin,enrofloxacin,fluoroquinolones,milk,P2,False,not listed,,,no Codex MRL,,MRL,100.0,HPCIA,False
+R0036,R0036-03,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P2,False,tolerance,0.1,2.3.2(4) row 5 p.44,MRL,100.0,MRL,100.0,HIA,False
+R0037,R0037-02,survey,False,enrofloxacin,enrofloxacin,fluoroquinolones,milk,P1b,True,not listed,,,no Codex MRL,,MRL,100.0,HPCIA,False
+R0037,R0037-02,survey,False,enrofloxacin,enrofloxacin,fluoroquinolones,milk,P2,True,not listed,,,no Codex MRL,,MRL,100.0,HPCIA,False
+R0037,R0037-03,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P1b,True,not listed,,,MRL,100.0,MRL,100.0,HIA,False
+R0037,R0037-03,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P2,True,tolerance,0.1,2.3.2(4) row 5 p.44,MRL,100.0,MRL,100.0,HIA,False
+R0037,R0037-04,survey,False,benzylpenicillin,benzylpenicillin,beta-lactams,milk,P1b,True,not listed,,,MRL,4.0,MRL,4.0,HIA,False
+R0037,R0037-04,survey,False,benzylpenicillin,benzylpenicillin,beta-lactams,milk,P2,True,not listed,,,MRL,4.0,MRL,4.0,HIA,False
+R0037,R0037-05,survey,False,sulfamethoxazole,sulfamethoxazole,sulfonamides,milk,P1b,True,not listed,,,no Codex MRL,,MRL,100.0,HIA,False
+R0037,R0037-05,survey,False,sulfamethoxazole,sulfamethoxazole,sulfonamides,milk,P2,True,not listed,,,no Codex MRL,,MRL,100.0,HIA,False
+R0038,R0038-2,survey,False,azithromycin,azithromycin,macrolides,milk,P1b,True,not listed,,,no Codex MRL,,not authorised,,CIA,False
+R0038,R0038-2,survey,False,azithromycin,azithromycin,macrolides,milk,P2,True,not listed,,,no Codex MRL,,not authorised,,CIA,False
+R0038,R0038-3,survey,False,tetracycline,tetracycline,tetracyclines,milk,P1b,True,not listed,,,MRL,100.0,MRL,100.0,HIA,False
+R0038,R0038-3,survey,False,tetracycline,tetracycline,tetracyclines,milk,P2,True,tolerance,0.1,2.3.2(4) row 5 p.44,MRL,100.0,MRL,100.0,HIA,False
+R0040,R0040-1,survey,False,oxytetracycline,oxytetracycline,tetracyclines,fish,P1b,False,tolerance,0.1,2.3.2(1) (tolerance),MRL,200.0,MRL,100.0,HIA,False
+R0047,R0047-4,survey,False,sulfadiazine,sulfadiazine,sulfonamides,shrimp_prawn,P0,True,pre-regulation (P0),,,no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-4,survey,False,sulfadiazine,sulfadiazine,sulfonamides,shrimp_prawn,P1a,True,prohibited_processing_units,,2.3.2(2) (prohibited),no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-5,survey,False,sulfamerazine,sulfamerazine,sulfonamides,shrimp_prawn,P0,True,pre-regulation (P0),,,no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-5,survey,False,sulfamerazine,sulfamerazine,sulfonamides,shrimp_prawn,P1a,True,prohibited_processing_units,,2.3.2(2) (prohibited),no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-6,survey,False,sulfamethazine,sulfamethazine,sulfonamides,shrimp_prawn,P0,True,pre-regulation (P0),,,no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-6,survey,False,sulfamethazine,sulfamethazine,sulfonamides,shrimp_prawn,P1a,True,prohibited_processing_units,,2.3.2(2) (prohibited),no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-7,survey,False,sulfamethoxazole,sulfamethoxazole,sulfonamides,shrimp_prawn,P0,True,pre-regulation (P0),,,no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-7,survey,False,sulfamethoxazole,sulfamethoxazole,sulfonamides,shrimp_prawn,P1a,True,prohibited_processing_units,,2.3.2(2) (prohibited),no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-8,survey,False,sulfapyridine,sulfapyridine,sulfonamides,shrimp_prawn,P0,True,pre-regulation (P0),,,no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-8,survey,False,sulfapyridine,sulfapyridine,sulfonamides,shrimp_prawn,P1a,True,prohibited_processing_units,,2.3.2(2) (prohibited),no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-10,survey,False,sulfadimethoxine,sulfadimethoxine,sulfonamides,shrimp_prawn,P0,True,pre-regulation (P0),,,no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-10,survey,False,sulfadimethoxine,sulfadimethoxine,sulfonamides,shrimp_prawn,P1a,True,not listed,,,no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-11,survey,False,sulfamethizole,sulfamethizole,sulfonamides,shrimp_prawn,P0,True,pre-regulation (P0),,,no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-11,survey,False,sulfamethizole,sulfamethizole,sulfonamides,shrimp_prawn,P1a,True,prohibited_processing_units,,2.3.2(2) (prohibited),no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-12,survey,False,sulfanilamide,sulfanilamide,sulfonamides,shrimp_prawn,P0,True,pre-regulation (P0),,,no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-12,survey,False,sulfanilamide,sulfanilamide,sulfonamides,shrimp_prawn,P1a,True,prohibited_processing_units,,2.3.2(2) (prohibited),no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-13,survey,False,sulfadoxine,sulfadoxine,sulfonamides,shrimp_prawn,P0,True,pre-regulation (P0),,,no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-13,survey,False,sulfadoxine,sulfadoxine,sulfonamides,shrimp_prawn,P1a,True,prohibited_processing_units,,2.3.2(2) (prohibited),no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-14,survey,False,sulfamethoxypyridazine,sulfamethoxypyridazine,sulfonamides,shrimp_prawn,P0,True,pre-regulation (P0),,,no Codex MRL,,MRL,100.0,HIA,False
+R0047,R0047-14,survey,False,sulfamethoxypyridazine,sulfamethoxypyridazine,sulfonamides,shrimp_prawn,P1a,True,prohibited_processing_units,,2.3.2(2) (prohibited),no Codex MRL,,MRL,100.0,HIA,False
+R0062,R0062-1,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P0,False,pre-regulation (P0),,,MRL,100.0,MRL,100.0,HIA,False
+R0070,R0070-3,survey,False,enrofloxacin,enrofloxacin,fluoroquinolones,milk,P1b,True,not listed,,,no Codex MRL,,MRL,100.0,HPCIA,False
+R0070,R0070-3,survey,False,enrofloxacin,enrofloxacin,fluoroquinolones,milk,P2,True,not listed,,,no Codex MRL,,MRL,100.0,HPCIA,False
+R0070,R0070-4,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P1b,True,not listed,,,MRL,100.0,MRL,100.0,HIA,False
+R0070,R0070-4,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P2,True,tolerance,0.1,2.3.2(4) row 5 p.44,MRL,100.0,MRL,100.0,HIA,False
+R0070,R0070-5,survey,False,tetracycline,tetracycline,tetracyclines,milk,P1b,True,not listed,,,MRL,100.0,MRL,100.0,HIA,False
+R0070,R0070-5,survey,False,tetracycline,tetracycline,tetracyclines,milk,P2,True,tolerance,0.1,2.3.2(4) row 5 p.44,MRL,100.0,MRL,100.0,HIA,False
+R0070,R0070-15,survey,False,sulfamethoxazole,sulfamethoxazole,sulfonamides,milk,P1b,True,not listed,,,no Codex MRL,,MRL,100.0,HIA,False
+R0070,R0070-15,survey,False,sulfamethoxazole,sulfamethoxazole,sulfonamides,milk,P2,True,not listed,,,no Codex MRL,,MRL,100.0,HIA,False
+R0071,R0071-4,survey,False,gentamicin,gentamicin,aminoglycosides,milk,P2,False,not listed,,,MRL,200.0,MRL,100.0,CIA,False
+R0202,R0202-04,survey,False,chloramphenicol,chloramphenicol,amphenicols,milk,P2,False,not listed,,,RMR,,prohibited,,HIA,False
+R0202,R0202-05,survey,False,enrofloxacin,enrofloxacin,fluoroquinolones,milk,P2,False,not listed,,,no Codex MRL,,MRL,100.0,HPCIA,False
+R0202,R0202-07,survey,False,streptomycin,streptomycin,aminoglycosides,milk,P2,False,tolerance,0.02,2.3.2(4) row 4 p.43; 2.3.2(4) row 4 p.44,MRL,200.0,MRL,200.0,CIA,False
+R0271,R0271-01,survey,False,sulfamethoxazole,sulfamethoxazole,sulfonamides,poultry_meat,P1b,True,not listed,,,no Codex MRL,,MRL,100.0,HIA,True
+R0271,R0271-01,survey,False,sulfamethoxazole,sulfamethoxazole,sulfonamides,poultry_meat,P2,True,prohibited,0.001,2.3.2(2) (prohibited),no Codex MRL,,MRL,100.0,HIA,True
+R0275,R0275-01,survey,False,oxytetracycline,oxytetracycline,tetracyclines,poultry_meat,P2,False,tolerance,0.2,2.3.2(4) row 5 p.44,MRL,200.0,MRL,100.0,HIA,False
+R0321,R0321-05,survey,False,enrofloxacin,enrofloxacin,fluoroquinolones,poultry_meat,P2,False,tolerance,0.01,2.3.2(4) row 25 p.48,no Codex MRL,,MRL,100.0,HPCIA,False
+R0321,R0321-07,survey,False,ciprofloxacin,ciprofloxacin,fluoroquinolones,poultry_meat,P2,False,not listed,,,no Codex MRL,,not authorised,,HPCIA,False
+R0334,R0334-02,survey,False,ampicillin,ampicillin,beta-lactams,poultry_meat,P2,False,tolerance,0.01,2.3.2(4) row 1 p.42,no Codex MRL,,MRL,50.0,HIA,True
+R0334,R0334-03,survey,False,kanamycin,kanamycin,aminoglycosides,poultry_meat,P2,False,not listed,,,no Codex MRL,,MRL,100.0,CIA,True
+R0334,R0334-05,survey,False,gentamicin,gentamicin,aminoglycosides,poultry_meat,P2,False,not listed,,,no Codex MRL,,not authorised,,CIA,True
+R0334,R0334-06,survey,False,doxycycline,doxycycline,tetracyclines,poultry_meat,P2,False,not listed,,,no Codex MRL,,MRL,100.0,HIA,True
+R0334,R0334-07,survey,False,ciprofloxacin,ciprofloxacin,fluoroquinolones,poultry_meat,P2,False,not listed,,,no Codex MRL,,not authorised,,HPCIA,True
+R0334,R0334-08,survey,False,sulfamethoxazole,sulfamethoxazole,sulfonamides,poultry_meat,P2,False,prohibited,0.001,2.3.2(2) (prohibited),no Codex MRL,,MRL,100.0,HIA,True
+R0334,R0334-09,survey,False,tetracycline,tetracycline,tetracyclines,poultry_meat,P2,False,tolerance,0.2,2.3.2(4) row 5 p.44,MRL,200.0,MRL,100.0,HIA,True
+R0334,R0334-10,survey,False,oxytetracycline,oxytetracycline,tetracyclines,poultry_meat,P2,False,tolerance,0.2,2.3.2(4) row 5 p.44,MRL,200.0,MRL,100.0,HIA,True
+R0334,R0334-11,survey,False,streptomycin,streptomycin,aminoglycosides,poultry_meat,P2,False,tolerance,0.6,2.3.2(4) row 4 p.43,MRL,600.0,not authorised,,CIA,True
+R0483,R0483-01,survey,False,enrofloxacin,enrofloxacin,fluoroquinolones,eggs,P2,False,not listed,,,no Codex MRL,,not authorised,,HPCIA,False
+R0483,R0483-02,survey,False,oxytetracycline,oxytetracycline,tetracyclines,eggs,P2,False,tolerance,0.4,2.3.2(4) row 5 p.44,MRL,400.0,MRL,200.0,HIA,False
+R0639,R0639-04,survey,False,gentamicin,gentamicin,aminoglycosides,milk,P2,False,not listed,,,MRL,200.0,MRL,100.0,CIA,False
+C0366,C0366-01,survey,False,chloramphenicol,chloramphenicol,amphenicols,shrimp_prawn,P0,False,pre-regulation (P0),,,RMR,,prohibited,,HIA,False
+C0366,C0366-03,survey,False,erythromycin,erythromycin,macrolides,shrimp_prawn,P0,False,pre-regulation (P0),,,no Codex MRL,,MRL,200.0,CIA,False
+C0381,C0381-01,survey,False,enrofloxacin,enrofloxacin,fluoroquinolones,milk,P1b,False,not listed,,,no Codex MRL,,MRL,100.0,HPCIA,False
+C0412,C0412-01,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P1b,False,not listed,,,MRL,100.0,MRL,100.0,HIA,False
+C0412,C0412-03,survey,False,tetracycline,tetracycline,tetracyclines,milk,P1b,False,not listed,,,MRL,100.0,MRL,100.0,HIA,False
+C0452,C0452-01,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P1b,True,not listed,,,MRL,100.0,MRL,100.0,HIA,False
+C0452,C0452-01,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P2,True,tolerance,0.1,2.3.2(4) row 5 p.44,MRL,100.0,MRL,100.0,HIA,False
+C0452,C0452-02,survey,False,tetracycline,tetracycline,tetracyclines,milk,P1b,True,not listed,,,MRL,100.0,MRL,100.0,HIA,False
+C0452,C0452-02,survey,False,tetracycline,tetracycline,tetracyclines,milk,P2,True,tolerance,0.1,2.3.2(4) row 5 p.44,MRL,100.0,MRL,100.0,HIA,False
+C0452,C0452-03,survey,False,chlortetracycline,chlortetracycline,tetracyclines,milk,P1b,True,not listed,,,MRL,100.0,MRL,100.0,HIA,False
+C0452,C0452-03,survey,False,chlortetracycline,chlortetracycline,tetracyclines,milk,P2,True,tolerance,0.1,2.3.2(4) row 5 p.44,MRL,100.0,MRL,100.0,HIA,False
+C0988,C0988-03,survey,False,enrofloxacin,enrofloxacin,fluoroquinolones,milk,P2,False,not listed,,,no Codex MRL,,MRL,100.0,HPCIA,False
+C0487,C0487-01,survey,False,oxytetracycline,oxytetracycline,tetracyclines,honey,P1b,False,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))",no Codex MRL,,not authorised,,HIA,False
+C0487,C0487-02,survey,False,erythromycin,erythromycin,macrolides,honey,P1b,False,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))",no Codex MRL,,not authorised,,CIA,False
+C0530,C0530-01,survey,False,oxytetracycline,oxytetracycline,tetracyclines,honey,P2,False,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))",no Codex MRL,,not authorised,,HIA,False
+C0530,C0530-02,survey,False,erythromycin,erythromycin,macrolides,honey,P2,False,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))",no Codex MRL,,not authorised,,CIA,False
+G06,G06-02,survey,False,oxytetracycline,oxytetracycline,tetracyclines,honey,P0,False,pre-regulation (P0),,,no Codex MRL,,not authorised,,HIA,False
+G06,G06-03,survey,False,chloramphenicol,chloramphenicol,amphenicols,honey,P0,False,pre-regulation (P0),,,RMR,,prohibited,,HIA,False
+G06,G06-04,survey,False,ampicillin,ampicillin,beta-lactams,honey,P0,False,pre-regulation (P0),,,no Codex MRL,,not authorised,,HIA,False
+G06,G06-05,survey,False,enrofloxacin,enrofloxacin,fluoroquinolones,honey,P0,False,pre-regulation (P0),,,no Codex MRL,,not authorised,,HPCIA,False
+G06,G06-06,survey,False,ciprofloxacin,ciprofloxacin,fluoroquinolones,honey,P0,False,pre-regulation (P0),,,no Codex MRL,,not authorised,,HPCIA,False
+G06,G06-07,survey,False,erythromycin,erythromycin,macrolides,honey,P0,False,pre-regulation (P0),,,no Codex MRL,,not authorised,,CIA,False
+C0529,C0529-01,survey,False,enrofloxacin,enrofloxacin,fluoroquinolones,poultry_meat,P1b,True,not listed,,,no Codex MRL,,MRL,100.0,HPCIA,False
+C0529,C0529-01,survey,False,enrofloxacin,enrofloxacin,fluoroquinolones,poultry_meat,P2,True,tolerance,0.01,2.3.2(4) row 25 p.48,no Codex MRL,,MRL,100.0,HPCIA,False
+C0529,C0529-06,survey,False,ciprofloxacin,ciprofloxacin,fluoroquinolones,poultry_meat,P1b,True,not listed,,,no Codex MRL,,not authorised,,HPCIA,False
+C0529,C0529-06,survey,False,ciprofloxacin,ciprofloxacin,fluoroquinolones,poultry_meat,P2,True,not listed,,,no Codex MRL,,not authorised,,HPCIA,False
+C0847,C0847-06,survey,False,oxytetracycline,oxytetracycline,tetracyclines,meat,P2,False,tolerance,0.2,2.3.2(4) row 5 p.44,MRL,200.0,MRL,100.0,HIA,False
+C0980,C0980-02,survey,False,chlortetracycline,chlortetracycline,tetracyclines,eggs,P2,False,tolerance,0.4,2.3.2(4) row 5 p.44,MRL,400.0,MRL,200.0,HIA,False
+C0980,C0980-03,survey,False,oxytetracycline,oxytetracycline,tetracyclines,eggs,P2,False,tolerance,0.4,2.3.2(4) row 5 p.44,MRL,400.0,MRL,200.0,HIA,False
+C0980,C0980-04,survey,False,spectinomycin,spectinomycin,aminoglycosides,eggs,P2,False,tolerance,2.0,2.3.2(4) row 11 p.47,MRL,2000.0,not authorised,,IA,False
+G01,G01-40,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P2,False,tolerance,0.1,2.3.2(4) row 5 p.44,MRL,100.0,MRL,100.0,HIA,False
+G02,G02-06,survey,False,sulfamethazine,sulfamethazine,sulfonamides,milk,P2,False,tolerance,0.025,2.3.2(4) row 32 p.50,MRL,25.0,MRL,100.0,HIA,False
+G05,G05-02,survey,False,oxytetracycline,oxytetracycline,tetracyclines,poultry_meat,P1a,False,not listed,,,MRL,200.0,MRL,100.0,HIA,False
+G05,G05-03,survey,False,chlortetracycline,chlortetracycline,tetracyclines,poultry_meat,P1a,False,not listed,,,MRL,200.0,MRL,100.0,HIA,False
+G05,G05-04,survey,False,doxycycline,doxycycline,tetracyclines,poultry_meat,P1a,False,not listed,,,no Codex MRL,,MRL,100.0,HIA,False
+G05,G05-05,survey,False,enrofloxacin,enrofloxacin,fluoroquinolones,poultry_meat,P1a,False,not listed,,,no Codex MRL,,MRL,100.0,HPCIA,False
+G05,G05-06,survey,False,ciprofloxacin,ciprofloxacin,fluoroquinolones,poultry_meat,P1a,False,not listed,,,no Codex MRL,,not authorised,,HPCIA,False
+C0973,C0973-01,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P2,True,tolerance,0.1,2.3.2(4) row 5 p.44,MRL,100.0,MRL,100.0,HIA,False
+C0973,C0973-01,survey,False,oxytetracycline,oxytetracycline,tetracyclines,milk,P3,True,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20,MRL,100.0,MRL,100.0,HIA,False
+C0544,C0544-02,export_evidence,False,nitrofurantoin,nitrofurantoin,nitrofurans,shrimp_prawn,P1b,False,prohibited_processing_units,,2.3.2(2) (prohibited),RMR,,prohibited,,IA,False
+R0051,R0051-2,survey,True,furazolidone,nitrofurans (class),nitrofurans,shrimp_prawn,P0,True,pre-regulation (P0),,,RMR,,prohibited,,IA,False
+R0051,R0051-2,survey,True,furazolidone,nitrofurans (class),nitrofurans,shrimp_prawn,P1a,True,prohibited_processing_units,,2.3.2(2) (prohibited),RMR,,prohibited,,IA,False
+R0071,R0071-7,survey,True,enrofloxacin,quinolones (class),quinolones,milk,P2,False,not listed,,,no Codex MRL,,MRL,100.0,HPCIA,False
+R0639,R0639-01,survey,True,enrofloxacin,fluoroquinolones (class),fluoroquinolones,milk,P2,False,not listed,,,no Codex MRL,,MRL,100.0,HPCIA,False
+C0366,C0366-02,survey,True,sulfadiazine,sulfonamides (class),sulfonamides,shrimp_prawn,P0,False,pre-regulation (P0),,,no Codex MRL,,MRL,100.0,HIA,False
+C0366,C0366-10,survey,True,amoxicillin,beta-lactams (class),beta-lactams,shrimp_prawn,P0,False,pre-regulation (P0),,,no Codex MRL,,MRL,50.0,HIA,False
+C0366,C0366-12,survey,True,tetracycline,tetracyclines (class),tetracyclines,shrimp_prawn,P0,False,pre-regulation (P0),,,MRL,200.0,MRL,100.0,HIA,False
+C0218,C0218-01,survey,True,tetracycline,tetracyclines (class),tetracyclines,milk,P1a,False,not listed,,,MRL,100.0,MRL,100.0,HIA,False
+C0544,C0544-03,export_evidence,True,enrofloxacin,fluoroquinolones (class),fluoroquinolones,shrimp_prawn,P1b,False,prohibited_processing_units,,2.3.2(2) (prohibited),no Codex MRL,,MRL,100.0,HPCIA,False

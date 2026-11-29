@@ -1,0 +1,45 @@
+{
+ "notifications": 35,
+ "years": "2020-2026",
+ "by_year": {
+  "2020": 4,
+  "2021": 5,
+  "2022": 1,
+  "2023": 6,
+  "2024": 5,
+  "2025": 10,
+  "2026": 4
+ },
+ "by_product": {
+  "shrimp/prawn": 31,
+  "other": 2,
+  "feed": 1,
+  "meat products": 1
+ },
+ "by_substance_group": {
+  "nitrofurans": 25,
+  "amphenicols": 2,
+  "nitroimidazoles": 1,
+  "fluoroquinolones": 0,
+  "tetracyclines": 1,
+  "sulfonamides": 0,
+  "dyes (non-antibacterial)": 4
+ },
+ "antibacterial_notifications": 29,
+ "antibacterial_by_year": {
+  "2020": 4,
+  "2021": 4,
+  "2022": 1,
+  "2023": 5,
+  "2024": 4,
+  "2025": 8,
+  "2026": 3
+ },
+ "classification": {
+  "border rejection notification": 27,
+  "information notification for attention": 5,
+  "information notification for follow-up": 2,
+  "alert notification": 1
+ },
+ "note": "RASFF Window public data start in 2020; earlier border findings come from EU audit reports (G09, G10)."
+}

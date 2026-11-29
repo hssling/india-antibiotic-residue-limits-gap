@@ -1,0 +1,346 @@
+{
+ "A1_trajectories": {
+  "still not listed": 10,
+  "unchanged (tolerance)": 9,
+  "closed by tolerance limit": 8,
+  "processing-unit ban lapsed, now not listed": 6,
+  "honey: use prohibited from 2025 (MRPL 5 -> 10 ug/kg)": 5,
+  "pre-regulation (P0) -> now mixed": 3,
+  "closed by prohibition": 3,
+  "tolerance replaced by prohibition": 3,
+  "unchanged (prohibited)": 2,
+  "processing-unit ban -> tolerance limit": 2,
+  "coverage lost": 1,
+  "pre-regulation (P0) -> now not listed": 1,
+  "honey: use prohibited from 2025 (limit unchanged)": 1,
+  "pre-regulation (P0) -> now prohibited": 1,
+  "unchanged (mixed)": 1
+ },
+ "A1_coverage_lost": [
+  {
+   "drug_inn": "enrofloxacin",
+   "food": "poultry_meat",
+   "studies_detecting": 3
+  }
+ ],
+ "A1_still_not_listed": [
+  {
+   "drug_inn": "enrofloxacin",
+   "food": "milk",
+   "studies_detecting": 6
+  },
+  {
+   "drug_inn": "ciprofloxacin",
+   "food": "poultry_meat",
+   "studies_detecting": 4
+  },
+  {
+   "drug_inn": "doxycycline",
+   "food": "poultry_meat",
+   "studies_detecting": 2
+  },
+  {
+   "drug_inn": "azithromycin",
+   "food": "milk",
+   "studies_detecting": 1
+  },
+  {
+   "drug_inn": "enrofloxacin",
+   "food": "eggs",
+   "studies_detecting": 1
+  },
+  {
+   "drug_inn": "fluoroquinolones (class)",
+   "food": "milk",
+   "studies_detecting": 1
+  },
+  {
+   "drug_inn": "gentamicin",
+   "food": "poultry_meat",
+   "studies_detecting": 1
+  },
+  {
+   "drug_inn": "kanamycin",
+   "food": "poultry_meat",
+   "studies_detecting": 1
+  },
+  {
+   "drug_inn": "quinolones (class)",
+   "food": "milk",
+   "studies_detecting": 1
+  },
+  {
+   "drug_inn": "sulfadimethoxine",
+   "food": "shrimp_prawn",
+   "studies_detecting": 1
+  }
+ ],
+ "A2": {
+  "pairs_certain_period": 32,
+  "rows_all_periods": 64,
+  "benchmark_dependent_certain": 0,
+  "note": "EU enrofloxacin MRL is the sum of enrofloxacin and ciprofloxacin; lowest tissue limit within a food",
+  "fssai_at_sampling": {
+   "pairs_with_benchmark": 12,
+   "max_exceeds": 12
+  },
+  "fssai_P3": {
+   "pairs_with_benchmark": 25,
+   "max_exceeds": 21
+  },
+  "codex": {
+   "pairs_with_benchmark": 14,
+   "max_exceeds": 11
+  },
+  "eu": {
+   "pairs_with_benchmark": 19,
+   "max_exceeds": 14
+  }
+ },
+ "A3_k": 39,
+ "A3": [
+  {
+   "model": "univariable",
+   "term": "confirmatory",
+   "OR": 0.501,
+   "lo": 0.127,
+   "hi": 1.979,
+   "p": 0.315,
+   "k": 39,
+   "tau2": 4.103
+  },
+  {
+   "model": "univariable",
+   "term": "milk",
+   "OR": 0.652,
+   "lo": 0.164,
+   "hi": 2.594,
+   "p": 0.534,
+   "k": 39,
+   "tau2": 4.195
+  },
+  {
+   "model": "univariable",
+   "term": "period_early",
+   "OR": 2.34,
+   "lo": 0.357,
+   "hi": 15.339,
+   "p": 0.363,
+   "k": 31,
+   "tau2": 5.364
+  },
+  {
+   "model": "univariable",
+   "term": "setting_retail_vs_farm",
+   "OR": 1.133,
+   "lo": 0.117,
+   "hi": 10.96,
+   "p": 0.91,
+   "k": 23,
+   "tau2": 5.378
+  },
+  {
+   "model": "univariable",
+   "term": "setting_mixed_vs_farm",
+   "OR": 0.715,
+   "lo": 0.169,
+   "hi": 3.026,
+   "p": 0.638,
+   "k": 32,
+   "tau2": 3.698
+  },
+  {
+   "model": "univariable",
+   "term": "arm_db",
+   "OR": 1.413,
+   "lo": 0.339,
+   "hi": 5.894,
+   "p": 0.626,
+   "k": 39,
+   "tau2": 4.217
+  },
+  {
+   "model": "univariable",
+   "term": "quality_score",
+   "OR": 0.703,
+   "lo": 0.433,
+   "hi": 1.139,
+   "p": 0.148,
+   "k": 39,
+   "tau2": 3.948
+  }
+ ],
+ "A4_top": [
+  {
+   "drug_inn": "oxytetracycline",
+   "studies_testing": 22,
+   "studies_detecting": 19,
+   "who_category": "HIA",
+   "detection_yield": 0.86
+  },
+  {
+   "drug_inn": "enrofloxacin",
+   "studies_testing": 11,
+   "studies_detecting": 10,
+   "who_category": "HPCIA",
+   "detection_yield": 0.91
+  },
+  {
+   "drug_inn": "tetracyclines (class)",
+   "studies_testing": 9,
+   "studies_detecting": 7,
+   "who_category": "HIA",
+   "detection_yield": 0.78
+  },
+  {
+   "drug_inn": "chloramphenicol",
+   "studies_testing": 9,
+   "studies_detecting": 3,
+   "who_category": "HIA",
+   "detection_yield": 0.33
+  },
+  {
+   "drug_inn": "tetracycline",
+   "studies_testing": 8,
+   "studies_detecting": 7,
+   "who_category": "HIA",
+   "detection_yield": 0.88
+  },
+  {
+   "drug_inn": "sulfonamides (class)",
+   "studies_testing": 6,
+   "studies_detecting": 4,
+   "who_category": "HIA",
+   "detection_yield": 0.67
+  },
+  {
+   "drug_inn": "ciprofloxacin",
+   "studies_testing": 5,
+   "studies_detecting": 5,
+   "who_category": "HPCIA",
+   "detection_yield": 1.0
+  },
+  {
+   "drug_inn": "chlortetracycline",
+   "studies_testing": 5,
+   "studies_detecting": 4,
+   "who_category": "HIA",
+   "detection_yield": 0.8
+  },
+  {
+   "drug_inn": "sulfamethoxazole",
+   "studies_testing": 5,
+   "studies_detecting": 5,
+   "who_category": "HIA",
+   "detection_yield": 1.0
+  },
+  {
+   "drug_inn": "beta-lactams (class)",
+   "studies_testing": 5,
+   "studies_detecting": 4,
+   "who_category": "mixed (HIA/HPCIA)",
+   "detection_yield": 0.8
+  },
+  {
+   "drug_inn": "erythromycin",
+   "studies_testing": 4,
+   "studies_detecting": 4,
+   "who_category": "CIA",
+   "detection_yield": 1.0
+  },
+  {
+   "drug_inn": "streptomycin",
+   "studies_testing": 4,
+   "studies_detecting": 2,
+   "who_category": "CIA",
+   "detection_yield": 0.5
+  },
+  {
+   "drug_inn": "doxycycline",
+   "studies_testing": 4,
+   "studies_detecting": 2,
+   "who_category": "HIA",
+   "detection_yield": 0.5
+  },
+  {
+   "drug_inn": "neomycin",
+   "studies_testing": 3,
+   "studies_detecting": 0,
+   "who_category": "CIA",
+   "detection_yield": 0.0
+  },
+  {
+   "drug_inn": "sulfadiazine",
+   "studies_testing": 3,
+   "studies_detecting": 1,
+   "who_category": "HIA",
+   "detection_yield": 0.33
+  }
+ ],
+ "A4_export_vs_domestic": {
+  "domestic_studies_testing_nitrofurans": 1,
+  "domestic_studies_testing_chloramphenicol": 9,
+  "rasff_by_substance_group": {
+   "nitrofurans": 25,
+   "amphenicols": 2,
+   "nitroimidazoles": 1,
+   "fluoroquinolones": 0,
+   "tetracyclines": 1,
+   "sulfonamides": 0,
+   "dyes (non-antibacterial)": 4
+  },
+  "rasff_notifications": 35
+ },
+ "A5_priority": [
+  {
+   "drug_inn": "ciprofloxacin",
+   "food": "poultry_meat",
+   "who_category": "HPCIA",
+   "fssai_status_now": "not listed",
+   "studies_detecting": 4,
+   "evidence_sources": 4,
+   "evidence_sources_excl_integrity_flagged": 3,
+   "studies": "C0529;G05;R0321;R0334",
+   "pooled_detection": NaN,
+   "pooled_lo": NaN,
+   "pooled_hi": NaN,
+   "pooled_k": NaN,
+   "priority_flag": true
+  },
+  {
+   "drug_inn": "enrofloxacin",
+   "food": "milk",
+   "who_category": "HPCIA",
+   "fssai_status_now": "not listed",
+   "studies_detecting": 6,
+   "evidence_sources": 4,
+   "evidence_sources_excl_integrity_flagged": 4,
+   "studies": "C0381;C0988;R0033;R0037;R0070;R0202",
+   "pooled_detection": NaN,
+   "pooled_lo": NaN,
+   "pooled_hi": NaN,
+   "pooled_k": NaN,
+   "priority_flag": true
+  },
+  {
+   "drug_inn": "enrofloxacin",
+   "food": "poultry_meat",
+   "who_category": "HPCIA",
+   "fssai_status_now": "not listed",
+   "studies_detecting": 3,
+   "evidence_sources": 3,
+   "evidence_sources_excl_integrity_flagged": 3,
+   "studies": "C0529;G05;R0321",
+   "pooled_detection": NaN,
+   "pooled_lo": NaN,
+   "pooled_hi": NaN,
+   "pooled_k": NaN,
+   "priority_flag": true
+  }
+ ],
+ "A6": {
+  "states": 36,
+  "states_below_299": 27,
+  "median_n": 94.0
+ }
+}

@@ -1,31 +1,54 @@
 # Regulated versus detected: India's antibiotic residue limits against residues reported in food
 
-Code and derived outputs for a study by Siddalingaiah H S.
+Analysis plan, search, digitised regulations, extracted study-level data and analysis code for a systematic review
+by Siddalingaiah H S: *Regulated versus detected: a systematic review of antibiotic residues in Indian food against
+India's residue limits*.
 
-**Status:** analysis plan v1.0 (`docs/ANALYSIS_PLAN.md`) and search strategy (`docs/SEARCH_STRATEGY.md`) written on
-29 November 2026 after a feasibility check that used record counts only (`docs/FEASIBILITY.md`); no record had been
-screened and no residue result extracted. The plan is released as v0.1.0 with a Zenodo DOI before searching.
+**Status:** v1.0.0 is the version reported in the submitted paper. The analysis plan (v1.0, `docs/ANALYSIS_PLAN.md`)
+and search strategy (`docs/SEARCH_STRATEGY.md`) were frozen on 29 November 2026 before any record was screened and
+released as v0.1.0. Every departure from the plan is dated and justified in `docs/DEVIATIONS.md` (D1–D11), each
+logged before the affected analysis was run.
 
-**Archived:** analysis plan v0.1.0, doi:[10.5281/zenodo.24646273](https://doi.org/10.5281/zenodo.24646273) (concept DOI: [10.5281/zenodo.24646272](https://doi.org/10.5281/zenodo.24646272)).
+**Archived:** concept DOI [10.5281/zenodo.24646272](https://doi.org/10.5281/zenodo.24646272) (resolves to the latest
+version); analysis plan v0.1.0, [10.5281/zenodo.24646273](https://doi.org/10.5281/zenodo.24646273).
 
-## Data
-
-FSSAI regulations (official texts), Codex and EU veterinary drug limits, the WHO List of Medically Important Antimicrobials (2024), and published Indian studies of antibiotic residues in food. Full texts of copyrighted studies are not redistributed; extracted study-level data are released with the paper.
-Only code and aggregate outputs are kept here.
-
-## Layout
+## What is here
 
 | Folder | Content |
 |---|---|
-| `docs/` | Analysis plan and data notes |
-| `src/` | Analysis code |
-| `outputs/` | Aggregate results tables (no unit-level data) |
-| `tests/` | Checks of the data build and of the results |
+| `docs/` | Analysis plan, search strategy, feasibility check, deviations log, full-text screening guide, extraction schema |
+| `search/` | Search and screening logs (record IDs, decisions and reasons), PRISMA counts, reliability statistics, grey-literature sources |
+| `regulatory/` | FSSAI residue limits and lists digitised from the official texts for each regulatory period (P1a–P4), the drug × food × period status lookup, sampling periods assigned to each study, WHO MIA categories, Codex and EU comparators |
+| `data/extracted/` | The extracted, author-checked study-level dataset: study characteristics, risk-of-bias ratings and every result row (food, drug, samples tested, positive, above limit, benchmark, method, location in the source) |
+| `outputs/` | Results reported in the paper: detected drug–food pairs, study estimates, pooled estimates, subgroups, sensitivity analyses, exploratory analyses A1–A6 (`outputs/advanced/`), RASFF notifications, figures |
+| `src/` | The pipeline, numbered in run order |
+| `tests/` | Checks of the regulatory lookup |
+
+The verbatim source quotations used during extraction and checking are not released, because they are copyrighted
+text. Each result row keeps its `location` (page, table or figure), so every value can be traced to its source. Full
+texts, abstracts and downloaded documents are not redistributed.
+
+## Reproducing the results
+
+```
+pip install pandas numpy scipy statsmodels matplotlib pyyaml openpyxl
+python -X utf8 -I src/13_regulatory_status.py   # status of each drug-food pair in each period
+python -X utf8 -I src/16_comparators.py         # Codex, EU and WHO comparators
+python -X utf8 -I src/14_analysis.py            # coverage, prevalence, exceedance, sensitivity
+python -X utf8 -I src/21_advanced.py            # exploratory analyses A1-A6
+python -X utf8 -I -m pytest -q tests
+```
+
+`src/14_analysis.py` reads `data/extracted/` when the private working folder `data_local/` is absent. Run from the
+public dataset, it reproduces `outputs/` exactly, apart from the binomial GLMM sensitivity estimates, which differ
+after the sixth decimal place (optimiser tolerance). Outputs are written to `data_local/outputs/`. The RASFF Window
+export used by `src/17_export_evidence.py` is not redistributed; its processed result is in `outputs/rasff_*.csv|json`,
+which `src/21_advanced.py` (A4) reads when no local export exists.
 
 ## Licence
 
-Code: MIT (`LICENSE`). Derived aggregate outputs: CC BY 4.0 (`LICENSE-DATA`).
+Code: MIT (`LICENSE`). Data, regulatory datasets and outputs: CC BY 4.0 (`LICENSE-DATA`).
 
 ## Citation
 
-See `CITATION.cff`. The DOI is added at the first release.
+See `CITATION.cff`. Please cite the version you used, or the concept DOI above.

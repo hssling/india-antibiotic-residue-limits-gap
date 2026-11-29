@@ -1,0 +1,48 @@
+drug_inn,food,who_category,fssai_status_now,studies_detecting,evidence_sources,evidence_sources_excl_integrity_flagged,studies,pooled_detection,pooled_lo,pooled_hi,pooled_k,priority_flag
+ciprofloxacin,poultry_meat,HPCIA,not listed,4,4,3,C0529;G05;R0321;R0334,,,,,True
+enrofloxacin,milk,HPCIA,not listed,6,4,4,C0381;C0988;R0033;R0037;R0070;R0202,,,,,True
+enrofloxacin,poultry_meat,HPCIA,not listed,3,3,3,C0529;G05;R0321,,,,,True
+oxytetracycline,milk,HIA,tolerance,10,8,8,C0412;C0452;C0973;G01;R0011;R0026;R0033;R0036;R0037;R0070,0.091,0.043,0.182,7.0,False
+tetracycline,milk,HIA,tolerance,5,5,5,C0412;C0452;R0011;R0038;R0070,0.022,0.015,0.034,4.0,False
+oxytetracycline,poultry_meat,HIA,tolerance,3,3,2,G05;R0275;R0334,,,,,False
+chlortetracycline,eggs,HIA,tolerance,2,2,2,C0980;R0013,,,,,False
+doxycycline,poultry_meat,HIA,not listed,2,2,1,G05;R0334,,,,,False
+gentamicin,milk,CIA,tolerance,2,2,2,R0071;R0639,,,,,False
+oxytetracycline,eggs,HIA,tolerance,2,2,2,C0980;R0483,,,,,False
+sulfamethoxazole,poultry_meat,HIA,prohibited,2,2,0,R0271;R0334,,,,,False
+amoxicillin,milk,HIA,tolerance,1,1,1,R0026,,,,,False
+ampicillin,poultry_meat,HIA,tolerance,1,1,0,R0334,,,,,False
+azithromycin,milk,CIA,not listed,1,1,1,R0038,,,,,False
+benzylpenicillin,milk,HIA,tolerance,1,1,1,R0037,,,,,False
+chloramphenicol,milk,HIA,prohibited,1,1,1,R0202,0.015,0.001,0.139,3.0,False
+chlortetracycline,milk,HIA,tolerance,1,1,1,C0452,,,,,False
+chlortetracycline,poultry_meat,HIA,tolerance,1,1,1,G05,,,,,False
+colistin,poultry_meat,HPCIA,prohibited,1,1,1,R0032,,,,,False
+enrofloxacin,eggs,HPCIA,not listed,1,1,1,R0483,,,,,False
+erythromycin,honey,CIA,prohibited,2,1,1,C0487;C0530,,,,,False
+fluoroquinolones (class),milk,HPCIA,not listed,1,1,1,R0639,,,,,False
+gentamicin,poultry_meat,CIA,not listed,1,1,0,R0334,,,,,False
+kanamycin,poultry_meat,CIA,not listed,1,1,0,R0334,,,,,False
+nitrofurans (class),shrimp_prawn,IA,prohibited,1,1,1,R0051,,,,,False
+oxytetracycline,fish,HIA,tolerance,1,1,1,R0040,,,,,False
+oxytetracycline,honey,HIA,prohibited,2,1,1,C0487;C0530,,,,,False
+oxytetracycline,meat,HIA,tolerance,1,1,1,C0847,,,,,False
+quinolones (class),milk,HPCIA,not listed,1,1,1,R0071,,,,,False
+spectinomycin,eggs,IA,tolerance,1,1,1,C0980,,,,,False
+streptomycin,milk,CIA,prohibited,1,1,1,R0202,,,,,False
+streptomycin,poultry_meat,CIA,prohibited,1,1,0,R0334,,,,,False
+sulfadiazine,shrimp_prawn,HIA,tolerance,1,1,1,R0047,,,,,False
+sulfadimethoxine,shrimp_prawn,HIA,not listed,1,1,1,R0047,,,,,False
+sulfadoxine,shrimp_prawn,HIA,not listed,1,1,1,R0047,,,,,False
+sulfamerazine,shrimp_prawn,HIA,not listed,1,1,1,R0047,,,,,False
+sulfamethazine,milk,HIA,tolerance,1,1,1,G02,,,,,False
+sulfamethazine,shrimp_prawn,HIA,not listed,1,1,1,R0047,,,,,False
+sulfamethizole,shrimp_prawn,HIA,not listed,1,1,1,R0047,,,,,False
+sulfamethoxazole,milk,HIA,prohibited,2,1,1,R0037;R0070,,,,,False
+sulfamethoxazole,shrimp_prawn,HIA,prohibited,1,1,1,R0047,,,,,False
+sulfamethoxypyridazine,shrimp_prawn,HIA,not listed,1,1,1,R0047,,,,,False
+sulfanilamide,shrimp_prawn,HIA,tolerance,1,1,1,R0047,,,,,False
+sulfapyridine,shrimp_prawn,HIA,not listed,1,1,1,R0047,,,,,False
+tetracycline,eggs,HIA,tolerance,1,1,1,R0013,,,,,False
+tetracycline,poultry_meat,HIA,tolerance,1,1,0,R0334,,,,,False
+tetracyclines (class),milk,HIA,tolerance,1,1,1,C0218,,,,,False
