@@ -1,0 +1,59 @@
+{
+ "records": 27,
+ "records_missing_pass2": [],
+ "rows_pass1": 161,
+ "rows_pass2": 253,
+ "paired_rows": 146,
+ "unpaired_pass1": 15,
+ "unpaired_pass2": 107,
+ "fields": {
+  "n_tested": {
+   "compared": 142,
+   "exact_agreement": 133
+  },
+  "n_positive": {
+   "compared": 127,
+   "exact_agreement": 118
+  },
+  "n_above_limit": {
+   "compared": 96,
+   "exact_agreement": 80
+  },
+  "limit_value": {
+   "compared": 100,
+   "exact_agreement": 80
+  },
+  "conc_mean": {
+   "compared": 49,
+   "exact_agreement": 48
+  },
+  "conc_median": {
+   "compared": 17,
+   "exact_agreement": 17
+  },
+  "conc_min": {
+   "compared": 55,
+   "exact_agreement": 52
+  },
+  "conc_max": {
+   "compared": 59,
+   "exact_agreement": 57
+  }
+ },
+ "overall_exact_agreement": "585/645 (90.7%)",
+ "records_with_any_mismatch_or_unpaired": [
+  "R0013",
+  "R0028",
+  "R0032",
+  "R0037",
+  "R0038",
+  "R0040",
+  "R0047",
+  "R0070",
+  "R0071",
+  "R0116",
+  "R0271",
+  "R0321",
+  "R0334"
+ ]
+}
