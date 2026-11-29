@@ -38,3 +38,14 @@ extracted from its abstract (and from a linked thesis or report where one is ope
 (`fulltext_status = not_retrieved`). Their abstract-level counts (samples tested, positive, above limit) enter the
 synthesis only where reported. They are counted in PRISMA as "reports not retrieved" and assessed on the abstract, and
 a sensitivity analysis excludes them.
+
+## D4. AI-assisted full-text screening and double extraction (29 November 2026, logged before any extracted result was seen)
+
+The plan specifies one reviewer screening full texts and extracting every numeric value twice on separate occasions.
+In practice: (1) an AI-assisted first pass proposes the full-text decision (exclusion codes E1-E7, applied in order,
+`docs/FULLTEXT_SCREENING_GUIDE.md`), a reason with a verbatim quote, and a draft extraction in which every number carries
+its verbatim supporting quote and location; (2) the author makes every full-text decision; (3) for included studies, a
+second, independent AI-assisted extraction, blind to the first, is run and compared field by field by script, and
+discrepancies are resolved against the source document; (4) the author checks every value in the final dataset against
+the quoted source. Counts are never inferred; values derived from percentages are flagged. Agreement between the two
+extractions (exact match by numeric field) is reported.
