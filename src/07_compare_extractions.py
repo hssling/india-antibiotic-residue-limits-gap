@@ -8,9 +8,10 @@ Outputs:
   data_local/EXTRACTION_RECONCILIATION.xlsx  pairs (both values and quotes, mismatch marks), unpaired rows
   search/extraction_agreement.json           agreement statistics (no copyrighted text; committed)
 
-Usage:  python -X utf8 -I src/07_compare_extractions.py
+Usage:  python -X utf8 -I src/07_compare_extractions.py [round2]
 """
 import glob
+import sys
 import json
 import os
 import re
@@ -77,9 +78,11 @@ def score(a, b):
 
 
 def main():
-    inc = set(pd.read_csv(os.path.join(REPO, "search", "included_studies.csv"), dtype=str)["record_id"])
-    p1 = load(os.path.join(LOCAL, "ft_screen", "batch_*.json"), inc)
-    p2 = load(os.path.join(LOCAL, "extraction_pass2", "batch_*.json"), inc)
+    rnd = sys.argv[1] if len(sys.argv) > 1 else ""            # "round2" -> citation + grey records
+    sfx, pat = (f"_{rnd}", f"{rnd}_*.json") if rnd else ("", "batch_*.json")
+    inc = set(pd.read_csv(os.path.join(REPO, "search", f"included_studies{sfx}.csv"), dtype=str)["record_id"])
+    p1 = load(os.path.join(LOCAL, "ft_screen", pat), inc)
+    p2 = load(os.path.join(LOCAL, "extraction_pass2", pat), inc)
     missing2 = sorted(inc - set(p2["record_id"])) if len(p2) else sorted(inc)
     pairs, un1, un2 = [], [], []
     for rid in sorted(inc):
@@ -119,10 +122,10 @@ def main():
     stats["overall_exact_agreement"] = f"{tot_agree}/{tot_n}" + (f" ({100 * tot_agree / tot_n:.1f}%)" if tot_n else "")
     stats["records_with_any_mismatch_or_unpaired"] = sorted(set(P.loc[(P.filter(like="_match") == "MISMATCH").any(axis=1), "record_id"]) if len(P) else set()
                                                            | {u["record_id"] for u in un1 + un2})
-    with pd.ExcelWriter(os.path.join(LOCAL, "EXTRACTION_RECONCILIATION.xlsx"), engine="openpyxl") as w:
+    with pd.ExcelWriter(os.path.join(LOCAL, f"EXTRACTION_RECONCILIATION{sfx}.xlsx"), engine="openpyxl") as w:
         P.to_excel(w, sheet_name="pairs", index=False)
         pd.DataFrame(un1 + un2).to_excel(w, sheet_name="unpaired", index=False)
-    json.dump(stats, open(os.path.join(REPO, "search", "extraction_agreement.json"), "w"), indent=1)
+    json.dump(stats, open(os.path.join(REPO, "search", f"extraction_agreement{sfx}.json"), "w"), indent=1)
     print(json.dumps(stats, indent=1))
 
 
