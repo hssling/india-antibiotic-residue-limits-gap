@@ -86,3 +86,6 @@ regulation's scope phrases. They are applied literally (`src/13_regulatory_statu
   sulfonamides in seafood processing) apply to every member of the class.
 
 A sensitivity analysis reads "all edible animal tissues" narrowly, as terrestrial meat only.
+- (Added 29 November 2026, before results were interpreted.) The 2011 clause (2) prohibits use only "in any unit
+  processing sea foods". Detections in P1 seafood sampled outside processing units are therefore classified
+  separately, as "prohibited in processing units", not as prohibited.

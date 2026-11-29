@@ -9,6 +9,7 @@ Scope rules (deviation D7; the regulation's own words are applied literally):
     Milk row is given); chicken, poultry, turkey, duck, quail -> poultry meat (muscle/offal) and eggs (if listed);
     finfish, trout, fish -> fish; giant prawn -> shrimp/prawn. "Species not specified" -> by tissue.
   - A drug in a prohibited list for that food in that period is "prohibited" even if a tolerance row also exists.
+  - P1 clause (2) prohibited use only "in any unit processing sea foods": status "prohibited_processing_units".
   - Food categories follow docs/EXTRACTION_SCHEMA.md; milk_product follows milk; liver/kidney count with the species meat.
 Output: regulatory/fssai_status_lookup.csv  (period, drug_inn, food_cat, status, limit_mg_kg (lowest applicable), basis)
 
@@ -135,6 +136,8 @@ def list_rows():
                        "sulfonamides and metabolites": CLASS_MEMBERS["sulfonamides"],
                        "nitrofurans and metabolites": CLASS_MEMBERS["nitrofurans"]}.get(s, [s.split(" (")[0]])
         kind = "prohibited" if (r["kind"] in ("prohibited", "MRPL")) else "tolerance"
+        if p == "P1" and r["clause"] == "2.3.2(2)":
+            kind = "prohibited_processing_units"          # 2011 text: use prohibited 'in any unit processing sea foods'
         val = float(r["limit_value"]) if r["limit_value"] else None
         if val is not None and r["limit_unit"] == "ug/kg":
             val = val / 1000
@@ -152,7 +155,7 @@ def main():
     A = pd.DataFrame(rows)
     # P4 omits clause (1): drop clause-(1) tolerance rows from P4 (the 2026 table additions are in fssai_lists as P4 rows)
     A = A[~((A["period"] == "P4") & A["basis"].str.startswith("2.3.2(1)"))]
-    rank = {"prohibited": 0, "tolerance": 1}
+    rank = {"prohibited": 0, "prohibited_processing_units": 1, "tolerance": 2}
     A["r"] = A["status"].map(rank)
     out = (A.sort_values(["r", "limit_mg_kg"]).groupby(["period", "drug_inn", "food_cat"], as_index=False)
            .agg(status=("status", "first"), limit_mg_kg=("limit_mg_kg", "first"), basis=("basis", lambda x: "; ".join(sorted(set(x))))))
