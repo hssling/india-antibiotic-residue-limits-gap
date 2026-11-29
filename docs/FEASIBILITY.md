@@ -37,3 +37,12 @@ records that mention residues; it is used here only as a completeness check for 
 ## Decision
 
 GO, conditional on obtaining the official texts of the 2024 and 2026 amendments before the regulatory map is extracted.
+
+## Addendum (29 November 2026, after the freeze; no residue result extracted)
+
+The official gazette texts of the 2024 First Amendment (notified 17 October 2024, published 18 October 2024, in force
+1 April 2025) and the 2026 Amendment (notified 14 May 2026, published 19 May 2026, in force 1 December 2026) were
+obtained (`regulatory/sources.csv`), so the condition for GO is met. Unlike the secondary summaries, the 2026 Amendment
+also omits clause 2.3.2(1), the 2011 seafood table, and moves trimethoprim (seafood 0.05 mg/kg) and oxolinic acid
+(seafood 0.3 mg/kg) into the main tolerance table. The 2018 and 2020 amendments are taken from the FSSAI consolidated
+compendium (Version V), as the plan allows.

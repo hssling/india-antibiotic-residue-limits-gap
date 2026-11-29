@@ -1,0 +1,34 @@
+{
+ "verification_rows": 257,
+ "percent_agreement_all": 98.1,
+ "cohen_kappa_all_3cat": 0.924,
+ "crosstab_ai_by_author": {
+  "exclude": {
+   "exclude": 219,
+   "export_evidence": 0,
+   "include": 0,
+   "maybe": 2
+  },
+  "include": {
+   "exclude": 0,
+   "export_evidence": 2,
+   "include": 21,
+   "maybe": 3
+  },
+  "maybe": {
+   "exclude": 0,
+   "export_evidence": 0,
+   "include": 0,
+   "maybe": 10
+  }
+ },
+ "exclude_sample": {
+  "n": 219,
+  "author_also_excluded": 219,
+  "author_disagreed": 0,
+  "missed_rate_upper95_one_sided": 0.0136,
+  "unverified_ai_excludes": 877,
+  "implied_max_missed_records_upper95": 11.9
+ },
+ "decision_entry": "author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)"
+}

@@ -20,3 +20,21 @@ planned intra-rater re-screen. Author decisions are recorded in `search/screenin
 agents also used as growth promoters, and nitrofurans, nitroimidazoles and chloramphenicol). Studies that tested only
 anthelmintics or other antiparasitic drugs are excluded; antiparasitic or other drugs tested alongside antibacterials
 are extracted but reported separately, as the plan already does for non-antimicrobial veterinary drugs.
+
+**D1 outcome (29 November 2026).** The author verified 257 records (all 38 proposed candidates and 219 randomly sampled
+proposed excludes). The author made each decision; on the author's instruction the decisions were typed into the
+verification sheet with a spreadsheet tool. Agreement with the AI-assisted pass was 98.1% (Cohen's kappa 0.92 over
+include/maybe/exclude). The author also excluded all 219 sampled excludes (one-sided 95% upper bound on the miss rate
+1.4%, or at most about 12 eligible records among the 877 unverified excludes). Of the 15 proposed maybes, the author
+included 3, kept 10 as maybe and excluded 2. The 2 export-evidence records were included and are analysed separately.
+Result: 26 includes and 10 maybes go to full-text screening (`search/fulltext_set.csv`; statistics in
+`search/screening_reliability.json`).
+
+## D3. Records whose full text could not be obtained are assessed on the abstract (29 November 2026, before full-text screening; no residue result extracted)
+
+The plan does not say how to handle unretrievable full texts. On the author's instruction, a candidate whose full text
+cannot be obtained after open-access sources, author-supplied copies and a web search is screened and, if eligible,
+extracted from its abstract (and from a linked thesis or report where one is openly available). Such records are flagged
+(`fulltext_status = not_retrieved`). Their abstract-level counts (samples tested, positive, above limit) enter the
+synthesis only where reported. They are counted in PRISMA as "reports not retrieved" and assessed on the abstract, and
+a sensitivity analysis excludes them.

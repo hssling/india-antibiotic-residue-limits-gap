@@ -1,0 +1,39 @@
+record_id,status,file,source_url
+R0004,not_retrieved,,
+R0005,not_retrieved,,https://pmc.ncbi.nlm.nih.gov/articles/PMC13543763/pdf/JSFA-106-7807.pdf;https://pmc.ncbi.nlm.nih.gov/articles/PMC13543763/pdf/JSFA-106-7807.pdf;https://pmc.ncbi.nlm.nih.gov/articles/PMC13543763/pdf/JSFA-106-7807.pdf
+R0006,downloaded_oa,R0006_oa.xml,europepmc fullTextXML
+R0007,not_retrieved,,https://www.journalofdairyscience.org/article/S0022-0302(25)00994-4/pdf;https://www.journalofdairyscience.org/article/S0022-0302(25)00994-4/pdf;https://www.journalofdairyscience.org/article/S0022-0302(25)00994-4/pdf
+R0011,not_retrieved,,https://pmc.ncbi.nlm.nih.gov/articles/PMC11914597/pdf/13197_2024_Article_6048.pdf;https://pmc.ncbi.nlm.nih.gov/articles/PMC11914597/pdf/13197_2024_Article_6048.pdf;https://pmc.ncbi.nlm.nih.gov/articles/PMC11914597/pdf/13197_2024_Article_6048.pdf
+R0013,not_retrieved,,https://doi.org/10.1016/j.jfp.2025.100449
+R0026,not_retrieved,,https://pmc.ncbi.nlm.nih.gov/articles/PMC8758827/
+R0028,downloaded_oa,R0028_oa.xml,europepmc fullTextXML
+R0031,downloaded_oa,R0031_oa.xml,europepmc fullTextXML
+R0032,downloaded_oa,R0032_oa.pdf,https://www.mdpi.com/1660-4601/18/5/2651/pdf?version=1615200451
+R0033,supplied_by_author,R0033_jindal2021.pdf,
+R0036,downloaded_oa,R0036_oa.xml,europepmc fullTextXML
+R0037,not_retrieved,,https://pmc.ncbi.nlm.nih.gov/articles/PMC6828985/
+R0038,downloaded_oa,R0038_oa.pdf,https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0223475&type=printable
+R0040,supplied_by_author,R0040_moumita2019.pdf,
+R0041,supplied_by_author,R0041_saxena2018.pdf,
+R0046,supplied_by_author,R0046_kodimalar2014.pdf,
+R0047,supplied_by_author,R0047_palaniyappan2013_FACB.pdf,
+R0049,downloaded_oa,R0049_oa.pdf,https://www.mdpi.com/1660-4601/11/1/403/pdf?version=1403141724
+R0051,supplied_by_author,R0051_palaniyappan2013_FACA.pdf,
+R0062,supplied_by_author,R0062_sudershan1995.pdf,
+R0065,downloaded_oa,R0065_oa.pdf,https://assets-eu.researchsquare.com/files/rs-11555778/v1_covered_72e61edf-ee44-486c-a664-2753e61da343.pdf?c=1794122697
+R0069,not_retrieved,,
+R0070,supplied_by_author,R0070_moudgil2019.pdf,
+R0071,not_retrieved,,https://www.preprints.org/manuscript/202101.0050/v1/download;https://www.preprints.org/manuscript/202101.0050/v1/download;https://www.preprints.org/manuscript/202101.0050/v1/download
+R0116,downloaded_oa,R0116_oa.pdf,https://terra-docs.s3.us-east-2.amazonaws.com/IJHSR/Articles/volume5-issue3/IJHSR_2023_53_p73.pdf
+R0202,downloaded_oa,R0202_oa.pdf,https://epubs.icar.org.in/index.php/IJAnS/article/download/126855/52850
+R0259,not_retrieved,,
+R0271,not_retrieved,,https://doi.org/10.33289/ijrpc.10.3.2020.10(73);https://doi.org/10.33289/ijrpc.10.3.2020.10(73);https://doi.org/10.33289/ijrpc.10.3.2020.10(73)
+R0275,not_retrieved,,https://journalair.com/index.php/AIR/article/download/1285/2729;https://journalair.com/index.php/AIR/article/download/1285/2729;https://journalair.com/index.php/AIR/article/download/1285/2729
+R0321,downloaded_oa,R0321_oa.pdf,https://www.biochemjournal.com/archives/2025/vol9issue6S/PartC/S-9-6-7-958.pdf
+R0334,not_retrieved,,https://journalejnfs.com/index.php/EJNFS/article/download/1284/2569;https://journalejnfs.com/index.php/EJNFS/article/download/1284/2569;https://journalejnfs.com/index.php/EJNFS/article/download/1284/2569
+R0483,downloaded_oa,R0483_oa.pdf,https://sciencescholar.us/journal/index.php/ijhs/article/download/6022/2223
+R0563,not_retrieved,,http://www.journalofchemistry.org/579/download-research-paper;http://www.journalofchemistry.org/579/download-research-paper;http://www.journalofchemistry.org/579/download-research-paper
+R0580,not_retrieved,,https://doi.org/10.25259/gjmpbu_32_2025_095
+R0590,downloaded_oa,R0590_oa.pdf,https://ijrti.org/papers/IJRTI2610038.pdf
+R0639,downloaded_oa,R0639_oa.pdf,https://arccarticles.s3.amazonaws.com/OnlinePublish/Final-article-attachemnt-with-doi-R-2335-6089603e9087340b9bdcbbb1.pdf
+R0967,not_retrieved,,
