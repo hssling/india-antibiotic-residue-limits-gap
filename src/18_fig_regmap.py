@@ -88,7 +88,7 @@ def main():
     ax.set_xlim(-0.2, x)
     ax.set_ylim(-y - 0.2, 3.2)
     ax.axis("off")
-    note = "Periods: " + "; ".join(f"{p} {PERIOD_TXT[p].replace(chr(10), ' ')}" for p in PERIODS)
+    note = "Periods: " + "; ".join(f"{p} {PERIOD_TXT[p].replace("-" + chr(10), "–").replace(chr(10), " ")}" for p in PERIODS)
     handles = [Patch(facecolor=STYLE[k][0], edgecolor="#bbbbbb", label=f"{STYLE[k][1] or '(blank)'}  {LABEL[k]}") for k in STYLE]
     ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, 0.0), ncol=2, frameon=False, fontsize=7, title=note, title_fontsize=6.5)
     fig.tight_layout()
