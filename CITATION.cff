@@ -1,16 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this code, its outputs or its analysis plan, please cite it as below."
-title: "Regulated versus detected: India's antibiotic residue limits against residues reported in food"
+title: "Regulated versus detected: India's antibiotic residue limits against residues reported in food (analysis plan)"
 type: software
 version: "0.0.0"
 authors:
   - family-names: "Siddalingaiah"
     given-names: "H S"
     orcid: "https://orcid.org/0000-0002-4771-8285"
-    affiliation: "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India"
-  - family-names: "Masali"
-    given-names: "Preethi Ashok"
-    orcid: "https://orcid.org/0009-0009-8996-0027"
     affiliation: "Shridevi Institute of Medical Sciences and Research Hospital, Tumkur, Karnataka, India"
 license: MIT
 repository-code: "https://github.com/hssling/india-antibiotic-residue-limits-gap"
