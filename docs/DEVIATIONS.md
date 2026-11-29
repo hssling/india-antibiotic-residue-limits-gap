@@ -173,3 +173,27 @@ below, and the headline figures will change. The pre-correction outputs are kept
    - A3 codes setting at three levels and leaves uncertain periods out of the period moderator. Its multivariable model needs at least 10 estimates per parameter, intercept included. Knapp-Hartung is stated as truncated at 1.
    - A5 uses each study's prevalence rows (numerator and denominator from the same row), leaves out sequential re-test rows, and counts related records as one evidence source.
 8. **Reporting.** Coverage is reported as shares of distinct drug x food pairs and of studies, as well as of study-pairs.
+
+## D11. Second verification round (29 November 2026; logged before the corrected analyses were run)
+
+A second independent reviewer checked the D10 fixes. The remaining problems are corrected as follows:
+
+1. **GLMM sensitivity analysis.** It is estimated by MAP/Laplace (`fit_map`) instead of variational Bayes, whose intervals were far too narrow.
+2. **A5.**
+   - Pooled detection uses one estimate per study, selected as in the main analysis (all-sample row, blocks, one muscle tissue).
+   - Related records (taken from the `related_records` field) contribute their largest study only.
+   - Pooling needs at least 3 studies.
+3. **Subgroups.**
+   - Pooling needs at least 3 studies.
+   - A setting described as "not reported" is classed as mixed/other before any other keyword is tested.
+4. **FSSAI-benchmark stratum.** A study counts only if every contributing exceedance row names FSSAI as its sole benchmark, the study's period is certain, and that period had an FSSAI limit for each drug-food row. Multi-source benchmarks are excluded.
+5. **A1 labels.**
+   - Class pairs whose members differ in status in a period are labelled "mixed".
+   - Honey labels state each drug's own limit change.
+   - A branch is added for pairs that moved from the processing-unit ban to a tolerance limit.
+6. **G01.** The author's P2 assignment stands. A sensitivity analysis places G01 in P1b.
+7. **Period rule.**
+   - C0366 (received 39 days after 5 Aug 2011) is P0 by the same reasoning as R0321: sampling, analysis and writing cannot fit in 39 days. Its abstract dates sampling to about 2006-07.
+   - The publication-year fallback (publication year minus 1, used when neither sampling nor received date is available) is stated as part of the rule.
+8. **C0366 estimate.** The P. monodon block of C0366, which reports one drug only, is not used as a denominator for any-antibiotic positivity. C0412 keeps the author-approved drug-row estimate (round-2 decision 3).
+9. **Housekeeping.** The A2 row count is renamed `rows_all`.

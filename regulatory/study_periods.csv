@@ -27,7 +27,7 @@ R0334,P2,TRUE,sampling_date,Sep 2022
 R0483,P2,TRUE,received_date,submitted 27 Feb 2022
 R0639,P2,TRUE,sampling_date,Nov 2018-Jan 2019
 C0218,P1a,TRUE,sampling_date,May 2013
-C0366,P0;P1a,FALSE,received_date,received 13 Sep 2011 (within 12 months after 5 Aug 2011)
+C0366,P0,TRUE,received_date_minus_processing (D11),"received 13 Sep 2011 (39 days after 5 Aug 2011: sampling, analysis and writing precede it); abstract dates sampling to about 2006-07"
 C0381,P1b,TRUE,sampling_date,Jan-Apr 2015
 C0412,P1b,TRUE,received_date,thesis submitted Aug 2016
 C0452,P1b;P2,FALSE,duplicate_received_date (R2 decision 4),same samples as C0533 received 27 Nov 2018

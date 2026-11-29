@@ -87,7 +87,7 @@ def load():
         raise SystemExit(f"no period assignment for {sorted(missing)}")
     S = S.merge(P[["record_id", "periods", "certain"]], on="record_id", how="left")
     S["period_certain"] = S["certain"].str.upper().eq("TRUE")
-    R = R.merge(S[["record_id", "evidence_type", "periods", "period_certain", "basis"]], on="record_id", how="left")
+    R = R.merge(S[["record_id", "evidence_type", "periods", "period_certain", "basis", "related_records"]], on="record_id", how="left")
     for c in ("n_tested", "n_positive", "n_above_limit", "conc_mean", "conc_max"):
         R[c] = num(R[c])
     R["food"] = R["food_cat"].replace({"milk_product": "milk"})
@@ -177,6 +177,11 @@ MUSCLE = re.compile(r"muscle|breast|thigh|leg|meat", re.I)
 TISSUE = re.compile(r"liver|kidney|fat|muscle|breast|thigh|leg|gizzard", re.I)
 
 
+def fssai_only(src):
+    s = str(src or "").lower()
+    return "fssai" in s and not any(t in s for t in ("|", ";", " and ", "eu", "codex", "fda", "jecfa", "kit", "other", "eic"))
+
+
 def pick(g):
     """Choose one row from a block: the 'any' row if present, else the drug/class row with most positives."""
     a = g[g["level"] == "any"]
@@ -185,8 +190,11 @@ def pick(g):
     else:
         r, basis = g.sort_values("n_positive", ascending=False, na_position="last").iloc[0], "max_single_drug_lower_bound"
     nab = r["n_above_limit"] if basis == "any" else (g["n_above_limit"].max() if g["n_above_limit"].notna().any() else np.nan)
-    lsrc = r.get("limit_source") if basis == "any" else "; ".join(sorted(set(g["limit_source"].dropna().astype(str))))
-    return r, basis, nab, lsrc
+    contrib = g if basis != "any" else g[g["level"] == "any"]
+    contrib = contrib[contrib["n_above_limit"].notna()]
+    lsrc = "; ".join(sorted(set(contrib["limit_source"].dropna().astype(str))))
+    fs_ok = len(contrib) > 0 and all(fssai_only(x) for x in contrib["limit_source"])
+    return r, basis, nab, lsrc, fs_ok
 
 
 def study_estimates(R):
@@ -207,9 +215,11 @@ def study_estimates(R):
             rule = "blocks summed"
         blocks = []
         for _, b in g.groupby(["sub", g["species"].fillna(""), g["n_tested"]]):
-            r, basis, nab, lsrc = pick(b)
+            if rid == "C0366" and b["drug_inn"].notna().sum() + b["drug_class"].notna().sum() <= 2 and b["n_tested"].iloc[0] == 11:
+                continue                                       # D11.8: single-drug block, not an any-antibiotic denominator
+            r, basis, nab, lsrc, fs_ok = pick(b)
             blocks.append({"n_tested": r["n_tested"], "n_positive": r["n_positive"], "n_above_limit": nab,
-                           "basis": basis, "method": r["method_type"], "lsrc": lsrc})
+                           "basis": basis, "method": r["method_type"], "lsrc": lsrc, "fs_ok": fs_ok})
         B = pd.DataFrame(blocks)
         if rule != "blocks summed":
             B = B.sort_values("n_tested", ascending=False).head(1)
@@ -220,9 +230,35 @@ def study_estimates(R):
                     "basis_row": ";".join(sorted(set(B["basis"]))),
                     "method_type": "confirmatory" if (B["method"] == "confirmatory").all() else
                     ("screening" if (B["method"] == "screening").all() else "mixed/unknown"),
-                    "limit_source": lsrc, "benchmark_fssai": bool(lsrc) and all("fssai" in s.lower() for s in lsrc.split("; ") if s)})
+                    "limit_source": lsrc, "fssai_rows_ok": bool(B["fs_ok"].all())})
     A = pd.DataFrame(out)
+    # D11.4: FSSAI benchmark only if every contributing row names FSSAI alone, the period is certain, and FSSAI had a
+    # limit for each contributing drug-food row in that period
+    per = R.drop_duplicates("record_id").set_index("record_id")
+    L = pd.read_csv(os.path.join(REPO, "regulatory", "fssai_status_lookup.csv")).set_index(["period", "drug_inn", "food_cat"])["status"]
+    ok = []
+    for _, a in A.iterrows():
+        cert = bool(per.loc[a["record_id"], "period_certain"])
+        p = str(per.loc[a["record_id"], "periods"])
+        rows = R[(R["record_id"] == a["record_id"]) & (R["food"] == a["food"]) & (R["level"] == "drug") & R["n_above_limit"].notna()]
+        lim_ok = all((p, d, f) in L.index and L.loc[(p, d, f)] == "tolerance" for d, f in zip(rows["drug_inn"], rows["food_cat"]))
+        ok.append(bool(a["fssai_rows_ok"] and cert and p != "P0" and lim_ok))
+    A["benchmark_fssai"] = ok
     return A
+
+
+def setting3(s):
+    """D11.3: 'not reported' first; then farm-level vs retail/market; otherwise mixed/other."""
+    s = str(s or "").lower()
+    if s.startswith("not reported") or not s:
+        return "mixed/other"
+    farm = re.search(r"farm|collection|producer|individual|apiar", s)
+    retail = re.search(r"retail|market|shop|vendor|outlet|supermarket|booth", s)
+    if farm and not retail:
+        return "farm"
+    if retail and not farm:
+        return "retail/market"
+    return "mixed/other"
 
 
 def glmm_sensitivity(A, food):
@@ -236,7 +272,7 @@ def glmm_sensitivity(A, food):
         k, n = int(r.n_positive), int(r.n_tested)
         rows += [{"y": 1, "study": i}] * k + [{"y": 0, "study": i}] * (n - k)
     D = pd.DataFrame(rows)
-    m = BinomialBayesMixedGLM.from_formula("y ~ 1", {"study": "0 + C(study)"}, D).fit_vb()
+    m = BinomialBayesMixedGLM.from_formula("y ~ 1", {"study": "0 + C(study)"}, D).fit_map()   # D11.1: MAP/Laplace
     b, sd = float(m.fe_mean[0]), float(m.fe_sd[0])
     ex = lambda z: float(1 / (1 + np.exp(-z)))  # noqa: E731
     return {"pooled": ex(b), "lo": ex(b - 1.96 * sd), "hi": ex(b + 1.96 * sd), "k_studies": len(g)}
@@ -281,6 +317,8 @@ def main():
     summ = {
         "coverage_primary": coverage_summary(G, "primary (certain periods, P1a-P4)"),
         "coverage_excluding_integrity_flagged": coverage_summary(G[~G["integrity_flagged"]], "excluding R0334, R0271"),
+        "coverage_G01_in_P1b": coverage_summary(gap_pairs(R.assign(periods=R["periods"].where(R["record_id"] != "G01", "P1b")), L),
+                                                "G01 assigned to P1b"),
         "coverage_uncertain_periods_each": G[(G["evidence_type"] != "export_evidence") & G["period_uncertain"]]
         .groupby(["period", "status"]).size().unstack(fill_value=0).to_dict("index"),
         "p0_pairs": G[G["period"] == "P0"][["record_id", "drug_inn", "food"]].drop_duplicates().to_dict("records"),
@@ -301,16 +339,14 @@ def main():
 
     # planned subgroups (positive): setting and period (certain periods only)
     st = S.set_index("record_id")
-    A["setting3"] = A["record_id"].map(st["setting"]).fillna("").str.lower().map(
-        lambda s: "farm" if re.search(r"farm|collection|producer|individual|apiar", s) and not re.search(r"retail|market|shop|vendor|outlet", s)
-        else ("retail/market" if re.search(r"retail|market|shop|vendor|outlet|supermarket|booth", s) else "mixed/other"))
+    A["setting3"] = A["record_id"].map(st["setting"]).fillna("").str.lower().map(setting3)
     A["period1"] = A["record_id"].map(st["periods"])
     A["period_certain"] = A["record_id"].map(st["period_certain"])
     sub = []
     for var in ("setting3", "period1"):
         base = A if var == "setting3" else A[A["period_certain"]]
         for (food, lev), g in base.groupby(["food", var]):
-            p = pooled(g, "n_positive", "n_tested", 2)
+            p = pooled(g, "n_positive", "n_tested", MIN_K)
             if p:
                 sub.append({"subgroup_var": var, "food": food, "level": lev, **p})
     pd.DataFrame(sub).to_csv(os.path.join(OUT, "subgroups.csv"), index=False)

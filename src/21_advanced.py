@@ -42,15 +42,28 @@ def a1_responsiveness(G, L):
     PER = ("P1a", "P1b", "P2", "P3", "P4")
     pre = G[(G["evidence_type"] != "export_evidence") & G["period"].isin(["P0", "P1a", "P1b", "P2"])]
     look = L.set_index(["period", "drug_inn", "food_cat"])["status"].to_dict()
+    lim = L.set_index(["period", "drug_inn", "food_cat"])["limit_mg_kg"].to_dict()
     rows = []
     for (d, f), g in pre.groupby(["drug_inn", "food"]):
         ld = g["lookup_drug"].iloc[0]                                   # D10: class pairs via a member drug
-        st = {p: look.get((p, ld, f), "not listed") for p in PER}
+        cls = d.replace(" (class)", "") if d.endswith("(class)") else None
+        if cls and cls in an.CLASS_MEMBERS:                              # D11.5: class uniform in each period, else mixed
+            st = {}
+            for p in PER:
+                vals = {look.get((p, m, f), "not listed") for m in an.CLASS_MEMBERS[cls]}
+                st[p] = vals.pop() if len(vals) == 1 else "mixed"
+        else:
+            st = {p: look.get((p, ld, f), "not listed") for p in PER}
         at = sorted(set(g["status"]))
         now = st["P4"]
         had_limit = "tolerance" in at or st["P2"] == "tolerance"
         if f == "honey" and now == "prohibited" and had_limit:
-            traj = "honey: use prohibited from 2025 (MRPL 5 -> 10 ug/kg)"
+            l2, l3 = lim.get(("P2", ld, f)), lim.get(("P3", ld, f))
+            chg = (f"MRPL {l2 * 1000:g} -> {l3 * 1000:g} ug/kg" if l2 and l3 and abs(l2 - l3) > 1e-12
+                   else "limit unchanged" if l2 and l3 else "no numeric limit")
+            traj = f"honey: use prohibited from 2025 ({chg})"
+        elif "prohibited_processing_units" in at and now == "tolerance":
+            traj = "processing-unit ban -> tolerance limit"
         elif had_limit and now == "not listed":
             traj = "coverage lost"
         elif set(at) <= {"pre-regulation (P0)"}:
@@ -105,7 +118,7 @@ def a2_benchmarks(R, G, L):
     A = pd.DataFrame(rows)
     A.to_csv(os.path.join(OUT, "A2_benchmarks.csv"), index=False)
     prim = A[~A["period_uncertain"]]
-    summ = {"pairs_certain_period": len(prim), "pairs_all": len(A),
+    summ = {"pairs_certain_period": len(prim), "rows_all_periods": len(A),
             "benchmark_dependent_certain": int(prim["benchmark_dependent"].sum()),
             "note": "EU enrofloxacin MRL is the sum of enrofloxacin and ciprofloxacin; lowest tissue limit within a food"}
     for k in ("fssai_at_sampling", "fssai_P3", "codex", "eu"):
@@ -233,12 +246,21 @@ def a5_priority(G, R, L):
     dom = G[(G["evidence_type"] != "export_evidence") & (G["period"] != "P0")]
     pr = R[an.truthy(R["use_prevalence"]) & (R["level"] == "drug") & R["drug_inn"].notna() & R["n_tested"].notna()
            & R["n_positive"].notna() & (R["evidence_type"] != "export_evidence")]
+    rel = {}
+    for x in R.drop_duplicates("record_id").itertuples():
+        grp = frozenset(str(getattr(x, "related_records", "") or "").replace(" ", "").split("|")) - {"", "nan"}
+        if len(grp) > 1:
+            rel[x.record_id] = grp
     rows = []
     for (drug, food), g in dom.groupby(["drug_inn", "food"]):
         ids = sorted(set(g["record_id"]))
         ids_clean = [i for i in ids if i not in an.INTEGRITY_FLAGGED]
-        gg = pr[(pr["drug_inn"] == drug) & (pr["food"] == food)].groupby("record_id", as_index=False)[["n_positive", "n_tested"]].sum()
-        p = an.pooled(gg, "n_positive", "n_tested", 2)
+        sub = pr[(pr["drug_inn"] == drug) & (pr["food"] == food)]
+        est = an.study_estimates(sub.assign(level="drug")) if len(sub) else pd.DataFrame()   # D11.2: same selection rules
+        if len(est):                                                      # related records: keep the largest study
+            est["grp"] = est["record_id"].map(lambda r: min(rel.get(r, {r})))
+            est = est.sort_values("n_tested", ascending=False).drop_duplicates("grp")
+        p = an.pooled(est, "n_positive", "n_tested", an.MIN_K) if len(est) else None
         cat = g["who_category"].iloc[0]
         now = look.get(("P4", g["lookup_drug"].iloc[0], food), "not listed")
         src, src_clean = evidence_sources(ids), evidence_sources(ids_clean)
