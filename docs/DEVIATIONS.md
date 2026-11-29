@@ -122,3 +122,12 @@ reinterpret the planned estimates. The code is in `src/21_advanced.py`.
   the probability of detecting at least one non-compliant sample if the true prevalence were 1% (1 - 0.99^n), and the
   half-width of the 95% Clopper-Pearson interval for the observed proportion. Report the number of States sampled below
   n = 299 (the size needed to detect a 1% prevalence with 95% probability).
+
+## D9. Class-level detections in the regulatory coverage measure (29 November 2026, found while checking A4; before any write-up)
+
+The coverage measure counted only drug-level rows. One study (R0051) reports nitrofuran metabolites only as a class,
+quantified at up to 40 ng/g in farmed prawns from Andhra Pradesh and Karnataka. Class-level detections now count as a
+detected pair when every member of the class has the same FSSAI status for that food and period (nitrofurans,
+nitroimidazoles). Only quantified detections count: positives, above-limit counts or concentrations. Mixed-status
+classes (tetracyclines, sulfonamides, beta-lactams) are not counted at class level. Effect: 77 to 78 detected pairs,
+plus one more prohibited-in-processing-units pair (P1). Testing counts in A4 include class-level rows.

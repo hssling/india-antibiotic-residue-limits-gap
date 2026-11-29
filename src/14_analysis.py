@@ -61,6 +61,10 @@ def periods(p):
     return ["P1", "P2"] if str(p).startswith("unknown") else [p]
 
 
+UNIFORM_CLASSES = {"nitrofurans": ["furazolidone", "nitrofurazone", "furaltadone", "nitrofurantoin"],
+                   "nitroimidazoles": ["metronidazole", "dimetridazole", "ronidazole", "ipronidazole"]}
+
+
 def gap_pairs(R, L):
     d = R[truthy(R["use_detection_pair"]) & (R["level"] == "drug") & R["drug_inn"].notna()].copy()
     # detected: positives counted, or samples above a limit, or concentrations reported; or (no counts or
@@ -70,27 +74,45 @@ def gap_pairs(R, L):
                      | (d["n_positive"].isna() & ((d["conc_mean"] > 0) | (d["conc_max"] > 0))) | no_data)
     d = d[d["detected"]]
     look = L.set_index(["period", "drug_inn", "food_cat"])[["status", "limit_mg_kg", "basis"]]
+    # D9: class-level detections count when every member of the class has the same FSSAI status for that food and
+    # period (nitrofurans, nitroimidazoles); quantified detections only (positives, above-limit counts or concentrations)
+    c = R[truthy(R["use_detection_pair"]) & (R["level"] == "class") & R["drug_class"].isin(list(UNIFORM_CLASSES))].copy()
+    c = c[(c["n_positive"] > 0) | (c["n_above_limit"] > 0) | (c["conc_mean"] > 0) | (c["conc_max"] > 0)]
+    keep = []
+    for _, r in c.iterrows():
+        mem = UNIFORM_CLASSES[r["drug_class"]]
+        ok = all(len({(look.loc[(p_, m, r["food"]), "status"] if (p_, m, r["food"]) in look.index else "not listed") for m in mem}) == 1
+                 for p_ in periods(r["sampling_period_assigned"]))
+        if ok:
+            r = r.copy()
+            r["drug_inn"] = mem[0]                       # status lookup via a member; reported as the class below
+            r["class_level_pair"] = r["drug_class"]
+            keep.append(r)
+    if keep:
+        d = pd.concat([d, pd.DataFrame(keep)], ignore_index=True)
     rows = []
     for _, r in d.iterrows():
         for p in periods(r["sampling_period_assigned"]):
             k = (p, r["drug_inn"], r["food"])
             st = look.loc[k] if k in look.index else None
+            cls = r.get("class_level_pair") if isinstance(r.get("class_level_pair"), str) else None
             rows.append({"record_id": r["record_id"], "row_id": r["row_id"], "evidence_type": r["evidence_type"],
+                         "class_level": bool(cls), "lookup_drug": r["drug_inn"],
                          "period": p, "period_uncertain": len(periods(r["sampling_period_assigned"])) > 1,
-                         "drug_inn": r["drug_inn"], "drug_class": r["drug_class"], "food": r["food"],
+                         "drug_inn": (cls + " (class)") if cls else r["drug_inn"], "drug_class": r["drug_class"], "food": r["food"],
                          "status": st["status"] if st is not None else "not listed",
                          "fssai_limit_mg_kg": st["limit_mg_kg"] if st is not None else None,
                          "fssai_basis": st["basis"] if st is not None else ""})
     G = pd.DataFrame(rows)
     # one pair per study x drug x food x period (subgroups collapse)
-    G = G.drop_duplicates(["record_id", "drug_inn", "food", "period"])
+    G = G.drop_duplicates(["record_id", "drug_inn", "food", "period"]).copy()
     C = pd.read_csv(os.path.join(REPO, "regulatory", "comparator_lookup.csv"))[
         ["drug_inn", "food_cat", "codex_status", "codex_mrl", "eu_status", "eu_mrl"]]
-    G = G.merge(C.rename(columns={"food_cat": "food"}), how="left", on=["drug_inn", "food"])
+    G = G.merge(C.rename(columns={"food_cat": "food", "drug_inn": "lookup_drug"}), how="left", on=["lookup_drug", "food"])
     G["codex_status"] = G["codex_status"].fillna("no Codex MRL")
     G["eu_status"] = G["eu_status"].fillna("not authorised")
     W = pd.read_csv(os.path.join(REPO, "regulatory", "who_mia_map.csv"))[["drug_inn", "who_category"]]
-    G = G.merge(W, how="left", on="drug_inn")
+    G = G.merge(W.rename(columns={"drug_inn": "lookup_drug"}), how="left", on="lookup_drug")
     by_class = {"tetracyclines": "HIA", "sulfonamides": "HIA", "diaminopyrimidines": "HIA", "fluoroquinolones": "HPCIA",
                 "quinolones": "HPCIA", "aminoglycosides": "CIA", "amphenicols": "HIA", "nitrofurans": "IA",
                 "nitroimidazoles": "HIA", "macrolides": "CIA", "polymyxins": "HPCIA"}       # WHO MIA 2024 class level
