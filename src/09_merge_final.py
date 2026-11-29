@@ -26,7 +26,21 @@ FOODS = {"milk", "milk_product", "meat", "poultry_meat", "eggs", "fish", "shrimp
 CLASSES = {"tetracyclines", "fluoroquinolones", "quinolones", "sulfonamides", "diaminopyrimidines", "beta-lactams",
            "aminoglycosides", "amphenicols", "nitrofurans", "nitroimidazoles", "macrolides", "polymyxins", "any_antibiotic"}
 
-DECISIONS_R2 = []   # filled after round-2 adjudication: (record, question, adjudicated value, recommendation)
+DECISIONS_R2 = [  # round 2 (citation search + grey literature): (record, question, adjudicated value, recommendation)
+    ("C0366", "25 rows report concentrations for detected residues but no count; in 18 the minimum is above 0, so every sample in that group had the residue", "counts null (only 'not detected' zeros enter prevalence)", "derive n_positive = n_tested for the 18 rows with minimum > 0 (count_derived, flagged); sensitivity without them"),
+    ("C0366", "Charm II 'Tetracycline' is a group assay", "coded as tetracyclines class", "accept"),
+    ("C0412", "'Any' 200/20/16 from the Summary may double-count a sample (18 OTC + 2 TC)", "kept as prevalence row", "use_prevalence = false for the 'any' row; use the drug rows (OTC 18/200 is the lower bound)"),
+    ("C0452", "No received date; period taken from the duplicate C0533 (received 27 Nov 2018), so sampling may fall in P1", "P2", "unknown_P1_P2 (evaluated in both, like R0037)"),
+    ("C0988", "Charm tests run on the 14 MIA positives: n_tested 14", "14, detection pairs only", "accept"),
+    ("G01|G02", "Prevalence rows report samples above limit only (n_positive not reported)", "above-limit pooling only", "accept"),
+    ("G02", "21 per-drug zero rows not stated explicitly (drugs listed only as parameters)", "dropped", "accept; the tested-drug list is kept in quality_notes"),
+    ("C0973", "Raw milk and dahi as two subgroups, pooled under milk and milk products", "two subgroups", "accept"),
+    ("C0544", "LC-MS/MS fluoroquinolone 0/1 for the India sample is inferred (the only reported FQ confirmation is a Thailand sample)", "kept", "drop the inferred row"),
+    ("C0530", "Printed SD 69.3 +/- 5.7 impossible for range 4.8-204", "SD null, quote kept", "accept"),
+    ("C0529", "Abstract 45.17%/50.28% above MRL contradicts tables (19.69%/19.91%); enro and cipro compared separately with the EU sum limit", "tables used; flagged", "accept; offal rows dropped in a sensitivity analysis"),
+    ("C0847|C0487|C0530|G06", "Q2 for 'randomly collected' without a described method: 'yes' in C0847, 'unclear' in the others", "inconsistent", "'unclear' for all four"),
+    ("C0980", "Farm group n = 15 by subtraction; above-limit 0 from 'far below the MRL'", "derived", "accept (abstract-only, D3)"),
+]
 DECISIONS = [  # (record, question, adjudicator's value, recommendation)
     ("R0006", "Sampling period: no dates; received-date rule gives P3 (received Jan 2026), but ethics approval 2020 and 'same time period' as EU 2021-22 data", "P3", "P2, period_basis = text_evidence"),
     ("R0006", "Method: LC-MS/MS described by the authors as a semi-quantitative screen without confirmation", "confirmatory", "screening (the authors' own description; conservative)"),
@@ -83,7 +97,7 @@ def main():
     errors += [f"{rid}: n_positive > n_tested" for rid in R.loc[npos > nt, "row_id"]]
     errors += [f"{rid}: n_above_limit > n_tested" for rid in R.loc[nab > nt, "row_id"]]
     prev = R["use_prevalence"].astype(str).str.lower() == "true"
-    errors += [f"{rid}: use_prevalence without counts" for rid in R.loc[prev & (nt.isna() | npos.isna()), "row_id"]]
+    errors += [f"{rid}: use_prevalence without counts" for rid in R.loc[prev & (nt.isna() | (npos.isna() & nab.isna())), "row_id"]]
     errors += [f"{rid}: duplicate row_id" for rid in R.loc[R["row_id"].duplicated(), "row_id"]]
     if errors:
         print("VALIDATION ERRORS:\n" + "\n".join(errors))

@@ -63,7 +63,11 @@ def periods(p):
 
 def gap_pairs(R, L):
     d = R[truthy(R["use_detection_pair"]) & (R["level"] == "drug") & R["drug_inn"].notna()].copy()
-    d["detected"] = (d["n_positive"] > 0) | (d["n_positive"].isna() & ((d["conc_mean"] > 0) | (d["conc_max"] > 0)))
+    # detected: positives counted, or samples above a limit, or concentrations reported; or (no counts or
+    # concentrations at all) the source names the drug as detected - adjudicators set use_detection_pair only then
+    no_data = d[["n_tested", "n_positive", "n_above_limit", "conc_mean", "conc_max"]].isna().all(axis=1)
+    d["detected"] = ((d["n_positive"] > 0) | (d["n_above_limit"] > 0)
+                     | (d["n_positive"].isna() & ((d["conc_mean"] > 0) | (d["conc_max"] > 0))) | no_data)
     d = d[d["detected"]]
     look = L.set_index(["period", "drug_inn", "food_cat"])[["status", "limit_mg_kg", "basis"]]
     rows = []
