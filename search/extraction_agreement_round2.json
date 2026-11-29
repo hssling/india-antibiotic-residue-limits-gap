@@ -1,0 +1,56 @@
+{
+ "records": 18,
+ "records_missing_pass2": [],
+ "rows_pass1": 167,
+ "rows_pass2": 244,
+ "paired_rows": 130,
+ "unpaired_pass1": 37,
+ "unpaired_pass2": 114,
+ "fields": {
+  "n_tested": {
+   "compared": 130,
+   "exact_agreement": 127
+  },
+  "n_positive": {
+   "compared": 104,
+   "exact_agreement": 102
+  },
+  "n_above_limit": {
+   "compared": 55,
+   "exact_agreement": 46
+  },
+  "limit_value": {
+   "compared": 47,
+   "exact_agreement": 45
+  },
+  "conc_mean": {
+   "compared": 37,
+   "exact_agreement": 36
+  },
+  "conc_median": {
+   "compared": 0,
+   "exact_agreement": 0
+  },
+  "conc_min": {
+   "compared": 54,
+   "exact_agreement": 52
+  },
+  "conc_max": {
+   "compared": 56,
+   "exact_agreement": 53
+  }
+ },
+ "overall_exact_agreement": "461/483 (95.4%)",
+ "records_with_any_mismatch_or_unpaired": [
+  "C0412",
+  "C0452",
+  "C0487",
+  "C0529",
+  "C0544",
+  "C0847",
+  "C0980",
+  "C0988",
+  "G01",
+  "G02"
+ ]
+}
