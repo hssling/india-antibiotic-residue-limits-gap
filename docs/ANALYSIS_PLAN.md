@@ -1,6 +1,6 @@
 # Analysis plan: regulated versus detected - India's antibiotic residue limits against residues reported in food
 
-Version 1.0 (draft for freezing). Author: Siddalingaiah H S (Shridevi Institute of Medical Sciences and Research
+Version 1.0, frozen 29 November 2026. Author: Siddalingaiah H S (Shridevi Institute of Medical Sciences and Research
 Hospital, Tumkur, India). Target journal: Food Control. Any departure from this plan will be reported in
 `docs/DEVIATIONS.md` with its date and whether results had been seen.
 

@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code, its outputs or its analysis plan, please cite it as below."
 title: "Regulated versus detected: India's antibiotic residue limits against residues reported in food (analysis plan)"
 type: software
-version: "0.0.0"
+version: "0.1.0"
 authors:
   - family-names: "Siddalingaiah"
     given-names: "H S"
