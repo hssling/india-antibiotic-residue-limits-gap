@@ -1,0 +1,19 @@
+record_id,basis,first_author,year,author_ft_decision,author_note
+C0218,full_text,Gaurav A,2014,include,
+C0366,full_text,Swapna KM,2012,include,Include as an eligible field survey despite contradictory results; flag source inconsistency and retain table values.
+C0381,full_text,Nirala RK,2017,include,
+C0412,full_text,Kumar P (Praveen Kumar),2016,include,"Observational field milk survey, not a withdrawal-period experiment. Retain and flag possible treated-animal samples; separate if source permits, otherwise sensitivity analysis."
+C0452,full_text,Chauhan SL,2019,include,
+C0487,full_text,Kumar A,2019,include,Link to C0530 as a related study; different commercial versus apiary samples.
+C0529,full_text,Verma MK,2020,include,Keep liver and kidney under poultry_meat for consistency with R0321; sensitivity analysis excludes offal.
+C0530,full_text,Kumar A,2020,include,Link to C0487 as a related study; different commercial versus apiary samples.
+C0544,full_text,Khan M,2020,export_evidence,"India-origin shrimp tested in the USA; retain as export evidence, using India-specific screening results only."
+C0689,full_text,Kumar A,2023,include,Follow Results for the analyte-class discrepancy and flag it; either interpretation gives 0/300 positives.
+C0847,full_text,Debbarma P,2025,include,
+C0973,full_text,Dhanda P,2026,include,
+C0980,abstract,Kachave NA,2025,include,Include on abstract basis (D3); keep per-source counts as derived.
+C0988,full_text,Asif MH,2020,include,"Use P2 by received-date rule; link to R0036, with possible partial overlap flagged."
+G01,full_text,Food Safety and Standards Authority of India (FSSAI); survey executed by VIMTA Labs Ltd,2019,include,Assign P2; retain P1 sensitivity for the May–July 2018 portion.
+G02,full_text,Food Safety and Standards Authority of India (FSSAI); executed by National Commodities Management Services Ltd (NCML),2023,include,
+G05,full_text,"Centre for Science and Environment (CSE), Pollution Monitoring Laboratory (Sahu R, Saxena P)",2014,include,Count residue detections/positivity; do not code exceedances because no Indian limits were applied.
+G06,full_text,"Centre for Science and Environment (CSE), Pollution Monitoring Laboratory (Johnson S, Jadon N)",2010,include,"Include Indian-origin brands only; count detections/positivity, and describe EIC action-level exceedances separately (not Indian MRL exceedances)."

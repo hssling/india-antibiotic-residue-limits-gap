@@ -1,0 +1,15 @@
+record,question,recommendation,author_decision
+C0366,Shrimp Charm II data with internal inconsistencies (abstract says tetracycline/beta-lactams never detected; Table 1 reports them),include; data-quality flag; table values used,accept
+C0412,Thesis records treatment history; some MRL violations attributed to milk from animals under treatment,"include; check whether treated-animal samples can be separated, otherwise keep and flag",accept
+C0388,"Same samples and numbers as R0070 (PhD thesis); adds LOD/LOQ and farm counts, no sampling dates",exclude E7; link as supplementary to R0070,accept
+C0533,Same 100 Hisar samples as C0452; reports only dietary intake (strict order would give E6),"exclude E7 (duplicate of C0452), noting E6 also applies",exclude E6 (E7 also applies; E6 is first under the guide’s order)
+C0526,"South Gujarat milk, same group, dates and kits as R0639; percentages only",exclude E7 (duplicate of R0639),accept
+C0544,"US imported shrimp: India-origin 12 samples screened (nitrofuran 8/12, fluoroquinolone 1/12); no India positive confirmed","export_evidence, screening results only",accept
+C0689,"Andaman milk: Methods say tetracyclines and sulfonamides, Results say tetracycline and aminoglycoside",follow Results (aminoglycosides) and flag; 0/300 positive either way,accept
+C0529,Broiler liver and kidney rows: offal coded as poultry meat (same rule as R0321 in round 1),"keep, coded poultry_meat for consistency with R0321; sensitivity drops offal",accept
+C0487|C0530,"Same Ludhiana group, identical validation table; commercial 2016-17 vs raw apiary honey",both include; link as related records,accept
+C0946,Title only (Springer login; no abstract anywhere); co-authors overlap the C0412 thesis committee,"record as 'report not retrieved' (PRISMA), not included; note possible duplicate of C0412",accept
+G01,"FSSAI milk survey sampled 7 May-31 Oct 2018, straddling the 20 Jul 2018 boundary (P1/P2); limits used were the 2018 amendment's",assign P2 (the survey tested against the 2018 limits); sensitivity in P1,accept
+C0988,"Palakkad milk: received Aug 2019, sampling dates not stated; not a duplicate of R0036 (different societies and n)",include; period P2 by rule; related record to R0036,accept
+G05|G06,CSE reports: detections only (no Indian limits then; honey compared with EIC export action levels),"include; detections used for detection pairs and positivity, not exceedance (G06 EIC exceedance reported descriptively)",accept
+C0980,Abstract only; per-source group sizes derived from percentages,include on abstract (D3),accept

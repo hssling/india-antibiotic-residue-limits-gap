@@ -1,26 +1,26 @@
-record_id,basis,first_author,year,proposed_ft_decision,exclusion_code,duplicate_of,n_result_rows,author_ft_decision,author_ft_code
-C0218,full_text,Gaurav A,2014,include,,,1,,
-C0362,full_text,Naik L,2017,exclude,E5,,0,,
-C0366,full_text,Swapna KM,2012,include,,,54,,
-C0381,full_text,Nirala RK,2017,include,,,6,,
-C0388,full_text,Pallavi,2017,exclude,E7,R0070,28,,
-C0412,full_text,Kumar P (Praveen Kumar),2016,include,,,9,,
-C0442,full_text,Moudgil P,2018,exclude,E6,,0,,
-C0452,full_text,Chauhan SL,2019,include,,,12,,
-C0475,full_text,Sharma S,2019,exclude,E3,,0,,
-C0487,full_text,Kumar A,2019,include,,,9,,
-C0526,full_text,Patel NM,2020,exclude,E7,R0639,0,,
-C0529,full_text,Verma MK,2020,include,,,10,,
-C0530,full_text,Kumar A,2020,include,,,3,,
-C0533,full_text,Chauhan SL,2019,exclude,E7,C0452,0,,
-C0544,full_text,Khan M,2020,export_evidence,,,7,,
-C0689,full_text,Kumar A,2023,include,,,2,,
-C0847,full_text,Debbarma P,2025,include,,,5,,
-C0946,abstract,Kumar (Crossref; initials not available),2026,unresolved,,,0,,
-C0973,full_text,Dhanda P,2026,include,,,2,,
-C0980,abstract,Kachave NA,2025,include,,,5,,
-C0988,full_text,Asif MH,2020,include,,,3,,
-G01,full_text,Food Safety and Standards Authority of India (FSSAI); survey executed by VIMTA Labs Ltd,2019,include,,,17,,
-G02,full_text,Food Safety and Standards Authority of India (FSSAI); executed by National Commodities Management Services Ltd (NCML),2023,include,,,6,,
-G05,full_text,"Centre for Science and Environment (CSE), Pollution Monitoring Laboratory (Sahu R, Saxena P)",2014,include,,,9,,
-G06,full_text,"Centre for Science and Environment (CSE), Pollution Monitoring Laboratory (Johnson S, Jadon N)",2010,include,,,7,,
+record_id,basis,first_author,year,proposed_ft_decision,exclusion_code,duplicate_of,n_result_rows,author_ft_decision,author_ft_code,author_note,report_not_retrieved,decision_entry
+C0218,full_text,Gaurav A,2014,include,,,1,include,,,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0362,full_text,Naik L,2017,exclude,E5,,0,exclude,E5,,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0366,full_text,Swapna KM,2012,include,,,54,include,,Include as an eligible field survey despite contradictory results; flag source inconsistency and retain table values.,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0381,full_text,Nirala RK,2017,include,,,6,include,,,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0388,full_text,Pallavi,2017,exclude,E7,R0070,28,exclude,E7,Duplicate samples/results of R0070; link as supplementary report.,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0412,full_text,Kumar P (Praveen Kumar),2016,include,,,9,include,,"Observational field milk survey, not a withdrawal-period experiment. Retain and flag possible treated-animal samples; separate if source permits, otherwise sensitivity analysis.",False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0442,full_text,Moudgil P,2018,exclude,E6,,0,exclude,E6,,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0452,full_text,Chauhan SL,2019,include,,,12,include,,,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0475,full_text,Sharma S,2019,exclude,E3,,0,exclude,E3,,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0487,full_text,Kumar A,2019,include,,,9,include,,Link to C0530 as a related study; different commercial versus apiary samples.,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0526,full_text,Patel NM,2020,exclude,E7,R0639,0,exclude,E7,,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0529,full_text,Verma MK,2020,include,,,10,include,,Keep liver and kidney under poultry_meat for consistency with R0321; sensitivity analysis excludes offal.,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0530,full_text,Kumar A,2020,include,,,3,include,,Link to C0487 as a related study; different commercial versus apiary samples.,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0533,full_text,Chauhan SL,2019,exclude,E7,C0452,0,exclude,E6,"Same samples as C0452, so duplicate (E7) also applies; E6 is the first applicable code under the guide’s ordered exclusion criteria.",False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0544,full_text,Khan M,2020,export_evidence,,,7,export_evidence,,"India-origin shrimp tested in the USA; retain as export evidence, using India-specific screening results only.",False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0689,full_text,Kumar A,2023,include,,,2,include,,Follow Results for the analyte-class discrepancy and flag it; either interpretation gives 0/300 positives.,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0847,full_text,Debbarma P,2025,include,,,5,include,,,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0946,abstract,Kumar (Crossref; initials not available),2026,unresolved,,,0,exclude,E6,Full text/report not retrieved (PRISMA: report not retrieved); eligibility and possible duplication with C0412 remain unverified. E6 is used for the required exclusion-code field because no counts/results are available.,True,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0973,full_text,Dhanda P,2026,include,,,2,include,,,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0980,abstract,Kachave NA,2025,include,,,5,include,,Include on abstract basis (D3); keep per-source counts as derived.,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+C0988,full_text,Asif MH,2020,include,,,3,include,,"Use P2 by received-date rule; link to R0036, with possible partial overlap flagged.",False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+G01,full_text,Food Safety and Standards Authority of India (FSSAI); survey executed by VIMTA Labs Ltd,2019,include,,,17,include,,Assign P2; retain P1 sensitivity for the May–July 2018 portion.,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+G02,full_text,Food Safety and Standards Authority of India (FSSAI); executed by National Commodities Management Services Ltd (NCML),2023,include,,,6,include,,,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+G05,full_text,"Centre for Science and Environment (CSE), Pollution Monitoring Laboratory (Sahu R, Saxena P)",2014,include,,,9,include,,Count residue detections/positivity; do not code exceedances because no Indian limits were applied.,False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
+G06,full_text,"Centre for Science and Environment (CSE), Pollution Monitoring Laboratory (Johnson S, Jadon N)",2010,include,,,7,include,,"Include Indian-origin brands only; count detections/positivity, and describe EIC action-level exceedances separately (not Indian MRL exceedances).",False,author decision; typed into the sheet with a spreadsheet tool on the author's instruction (29 Nov 2026)
