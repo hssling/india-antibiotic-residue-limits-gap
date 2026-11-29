@@ -1,19 +1,19 @@
 record_id,status,file,source_url
-C0218,not_retrieved,,https://www.veterinaryworld.org/Vol.7/Jan-2014/7.pdf;https://www.veterinaryworld.org/Vol.7/Jan-2014/7.pdf
-C0362,not_retrieved,,
-C0366,not_retrieved,,
-C0381,not_retrieved,,"https://www.ijcmas.com/6-3-2017/Ramesh Kumar Nirala, et al.pdf;https://www.ijcmas.com/6-3-2017/Ramesh Kumar Nirala, et al.pdf"
-C0388,not_retrieved,,
-C0412,not_retrieved,,
-C0442,not_retrieved,,
-C0452,not_retrieved,,"https://www.ijcmas.com/8-2-2019/Sneh Lata Chauhan, et al.pdf;https://www.ijcmas.com/8-2-2019/Sneh Lata Chauhan, et al.pdf"
+C0218,supplied_by_author,C0218_gaurav2014.pdf,https://www.veterinaryworld.org/Vol.7/Jan-2014/7.pdf;https://www.veterinaryworld.org/Vol.7/Jan-2014/7.pdf
+C0362,supplied_by_author,C0362_naik2017.pdf,
+C0366,downloaded_oa,C0366_oa.pdf,https://nopr.niscpr.res.in/bitstream/123456789/14549/1/IJMS%2041%284%29%20344-347.pdf
+C0381,supplied_by_author,C0381_nirala2017.pdf,"https://www.ijcmas.com/6-3-2017/Ramesh Kumar Nirala, et al.pdf;https://www.ijcmas.com/6-3-2017/Ramesh Kumar Nirala, et al.pdf"
+C0388,downloaded_oa,C0388_pallavi2017_thesis.pdf,Krishikosh DSpace REST API bitstream
+C0412,downloaded_oa,C0412_kumar2016_thesis.pdf,Krishikosh DSpace REST API bitstream
+C0442,supplied_by_author,C0442_moudgil2018.pdf,
+C0452,supplied_by_author,C0452_chauhan2019_IJCMAS.pdf,"https://www.ijcmas.com/8-2-2019/Sneh Lata Chauhan, et al.pdf;https://www.ijcmas.com/8-2-2019/Sneh Lata Chauhan, et al.pdf"
 C0475,downloaded_oa,C0475_oa.pdf,https://www.entomoljournal.com/archives/2019/vol7issue2/PartE/7-1-238-373.pdf
-C0487,not_retrieved,,
+C0487,supplied_by_author,C0487_kumar2019_honey.pdf,
 C0526,downloaded_oa,C0526_oa.pdf,https://www.entomoljournal.com/archives/2020/vol8issue4/PartAC/8-4-84-212.pdf
-C0529,not_retrieved,,
+C0529,supplied_by_author,C0529_verma2020.pdf,
 C0530,downloaded_oa,C0530_oa.pdf,https://real.mtak.hu/128773/1/article-p314.pdf
-C0533,not_retrieved,,
-C0544,not_retrieved,,https://www.sciencedirect.com/science/article/pii/S2352513420306190/pdf;https://www.sciencedirect.com/science/article/pii/S2352513420306190/pdf
+C0533,supplied_by_author,C0533_chauhan2019_IJCS.pdf,
+C0544,supplied_by_author,C0544_khan2020.pdf,https://www.sciencedirect.com/science/article/pii/S2352513420306190/pdf;https://www.sciencedirect.com/science/article/pii/S2352513420306190/pdf
 C0689,downloaded_oa,C0689_oa.pdf,https://www.mdpi.com/2071-1050/15/1/206/pdf?version=1671778365
 C0847,downloaded_oa,C0847_oa.pdf,https://arccarticles.s3.amazonaws.com/OnlinePublish/Final-article-attachemnt-with-doi-DR-2255-6089603e9087340b9bdcbbb1.pdf
 C0946,not_retrieved,,
