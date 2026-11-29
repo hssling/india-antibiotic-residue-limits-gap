@@ -59,3 +59,16 @@ The plan's periods used approximate dates. They are now fixed from the texts in 
 - P4 runs from 1 December 2026.
 
 Two facts from the official texts that secondary summaries miss are also recorded. The 2018 prohibited list (2.3.2(2)) did not cover milk; milk was added in 2024. In P1, clause (2) prohibited use only in units processing seafood.
+
+## D6. Citation searching by OpenAlex instead of hand-searching reference lists (29 November 2026, after full-text screening of database records)
+
+The plan states that reference lists of included studies are hand-searched, with citing works checked through Crossref.
+Instead, every work referenced by, or citing, the 27 included records was retrieved from OpenAlex, which gives a
+complete listing that can be repeated (`src/11_citation_chasing.py`; 1,021 unique works). Works already in the
+database pool were removed. The rest passed the same keyword gates (283 on topic), and records with any India signal
+(author country, India or Indian, or an Indian State or city) received an AI-assisted proposal. The author verifies
+all of those plus a seeded random 20% of the proposed excludes without an India signal (D1 procedure). The yield is
+reported separately in the PRISMA diagram ("records identified from citation searching"). It is notable: the citation
+search found Indian surveys, including two of honey, that the database searches missed. Many are in Indian journals
+that PubMed and Europe PMC do not index, and the Discussion reports this as a limit on the sensitivity of the
+database search.
