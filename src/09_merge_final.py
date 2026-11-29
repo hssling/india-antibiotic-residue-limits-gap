@@ -14,6 +14,10 @@ import os
 
 import pandas as pd
 
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from xlsafe import guard_author_file, safe_frame  # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 LOCAL = os.path.join(REPO, "data_local")
@@ -92,12 +96,13 @@ def main():
               "the pooled estimates; check those first.",
               "3. Sheet adjudication_log: how each disagreement between the two extractions was resolved.",
               "The AI never fills author_decision or author_check."]
+    guard_author_file(os.path.join(LOCAL, "EXTRACTION_CHECK_for_author.xlsx"), "results", ["author_check"])
     with pd.ExcelWriter(os.path.join(LOCAL, "EXTRACTION_CHECK_for_author.xlsx"), engine="openpyxl") as w:
-        pd.DataFrame({"Instructions": readme}).to_excel(w, sheet_name="READ_ME", index=False)
-        D.to_excel(w, sheet_name="decisions_needed", index=False)
-        S.to_excel(w, sheet_name="studies", index=False)
-        R2.to_excel(w, sheet_name="results", index=False)
-        L.to_excel(w, sheet_name="adjudication_log", index=False)
+        safe_frame(pd.DataFrame({"Instructions": readme})).to_excel(w, sheet_name="READ_ME", index=False)
+        safe_frame(D).to_excel(w, sheet_name="decisions_needed", index=False)
+        safe_frame(S).to_excel(w, sheet_name="studies", index=False)
+        safe_frame(R2).to_excel(w, sheet_name="results", index=False)
+        safe_frame(L).to_excel(w, sheet_name="adjudication_log", index=False)
     summ = {"studies": len(S), "result_rows": len(R), "rows_use_prevalence": int(prev.sum()),
             "rows_detection_pair": int((R["use_detection_pair"].astype(str).str.lower() == "true").sum()),
             "adjudicated_discrepancies": len(L), "validation_errors": len(errors),

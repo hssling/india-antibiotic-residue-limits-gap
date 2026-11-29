@@ -12,6 +12,10 @@ import re
 
 import pandas as pd
 
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from xlsafe import guard_author_file, safe_frame  # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 SEED = 20261129
@@ -93,9 +97,10 @@ def main():
               "Type include, exclude or maybe in author_decision for every row (same eligibility as before).",
               "Rows marked 'India signal' are all candidates that could be Indian; the rest are a random 20% of proposed "
               "'no India signal' excludes (agreement gives the reliability figure).", "The AI never fills author_decision."]
+    guard_author_file(os.path.join(REPO, "data_local", "CITATION_SCREENING_for_author.xlsx"), "verify", ["author_decision"])
     with pd.ExcelWriter(os.path.join(REPO, "data_local", "CITATION_SCREENING_for_author.xlsx"), engine="openpyxl") as w:
-        pd.DataFrame({"Instructions": readme}).to_excel(w, sheet_name="READ_ME", index=False)
-        v[keep[:9] + ["abstract"] + keep[9:]].to_excel(w, sheet_name="verify", index=False)
+        safe_frame(pd.DataFrame({"Instructions": readme})).to_excel(w, sheet_name="READ_ME", index=False)
+        safe_frame(v[keep[:9] + ["abstract"] + keep[9:]]).to_excel(w, sheet_name="verify", index=False)
     print("on-topic candidates:", len(c), "| proposals:", c["ai_decision"].value_counts().to_dict(), "| to verify:", len(v))
 
 

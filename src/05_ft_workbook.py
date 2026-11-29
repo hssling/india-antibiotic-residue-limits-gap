@@ -17,6 +17,10 @@ import os
 
 import pandas as pd
 
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from xlsafe import guard_author_file, safe_frame  # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 LOCAL = os.path.join(REPO, "data_local")
@@ -60,11 +64,12 @@ def main():
                           **{f"{k}_quote": (v or {}).get("quote") for k, v in (r.get("quality") or {}).items()}} for r in recs])
 
     out = os.path.join(LOCAL, "FULLTEXT_VERIFICATION_for_author.xlsx")
+    guard_author_file(out, "decisions", ["author_ft_decision", "author_ft_code"])
     with pd.ExcelWriter(out, engine="openpyxl") as w:
-        pd.DataFrame({"Instructions": READ_ME}).to_excel(w, sheet_name="READ_ME", index=False)
-        dec.to_excel(w, sheet_name="decisions", index=False)
-        ext.to_excel(w, sheet_name="extraction_pass1", index=False)
-        qual.to_excel(w, sheet_name="quality", index=False)
+        safe_frame(pd.DataFrame({"Instructions": READ_ME})).to_excel(w, sheet_name="READ_ME", index=False)
+        safe_frame(dec).to_excel(w, sheet_name="decisions", index=False)
+        safe_frame(ext).to_excel(w, sheet_name="extraction_pass1", index=False)
+        safe_frame(qual).to_excel(w, sheet_name="quality", index=False)
     ext.to_csv(os.path.join(LOCAL, "extraction_pass1.csv"), index=False)
     dec[["record_id", "basis", "first_author", "year", "proposed_ft_decision", "exclusion_code", "reason",
          "n_result_rows", "author_ft_decision", "author_ft_code"]].to_csv(os.path.join(REPO, "search", "screening_fulltext.csv"), index=False)
