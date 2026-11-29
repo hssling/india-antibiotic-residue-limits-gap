@@ -17,3 +17,9 @@ submission/
 __pycache__/
 .pytest_cache/
 .venv/
+
+# Search files that contain abstracts (copyrighted) stay local
+search/raw/
+search/pool.csv
+search/pool_enriched.csv
+search/pool_gated.csv
