@@ -9,16 +9,17 @@ _TRIGGERS = ("=", "+", "-", "@", "\t", "\r")
 
 
 def safe_cell(v):
-    if isinstance(v, str) and v.startswith(_TRIGGERS):
+    if isinstance(v, str) and v.lstrip(" ").startswith(_TRIGGERS):
         return "'" + v
     return v
 
 
 def safe_frame(df: pd.DataFrame) -> pd.DataFrame:
+    """Every value is checked whatever the column dtype (object, string, categorical); headers are cleaned too."""
     out = df.copy()
     for c in out.columns:
-        if out[c].dtype == object:
-            out[c] = out[c].map(safe_cell)
+        out[c] = out[c].astype(object).map(safe_cell)
+    out.columns = [safe_cell(str(c)) for c in out.columns]
     return out
 
 
