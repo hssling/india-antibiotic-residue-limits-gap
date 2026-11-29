@@ -33,14 +33,17 @@ texts, abstracts and downloaded documents are not redistributed.
 ```
 pip install pandas numpy scipy statsmodels matplotlib pyyaml openpyxl
 python -X utf8 -I src/13_regulatory_status.py   # status of each drug-food pair in each period
-python -X utf8 -I src/16_comparators.py         # Codex, EU and WHO comparators
 python -X utf8 -I src/14_analysis.py            # coverage, prevalence, exceedance, sensitivity
 python -X utf8 -I src/21_advanced.py            # exploratory analyses A1-A6
 python -X utf8 -I -m pytest -q tests
 ```
 
+The WHO, Codex and EU comparator tables (`regulatory/comparator_lookup.csv`, `who_mia_map.csv`,
+`regmap_comparison.csv`) were parsed from the official documents by `src/comparators/` and `src/16_comparators.py`;
+the documents themselves are not redistributed (sources and versions in `regulatory/comparator_sources.json`).
+
 `src/14_analysis.py` reads `data/extracted/` when the private working folder `data_local/` is absent. Run from the
-public dataset, it reproduces `outputs/` exactly, apart from the binomial GLMM sensitivity estimates, which differ
+public dataset in a fresh clone, the steps above reproduce `outputs/` and `outputs/advanced/` exactly, apart from the binomial GLMM sensitivity estimates, which differ
 after the sixth decimal place (optimiser tolerance). Outputs are written to `data_local/outputs/`. The RASFF Window
 export used by `src/17_export_evidence.py` is not redistributed; its processed result is in `outputs/rasff_*.csv|json`,
 which `src/21_advanced.py` (A4) reads when no local export exists.
