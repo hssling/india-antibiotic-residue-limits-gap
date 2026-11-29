@@ -1,0 +1,54 @@
+{
+ "database": {
+  "records_identified": {
+   "crossref": 1500,
+   "europepmc": 76,
+   "pubmed": 62
+  },
+  "duplicates_removed": 504,
+  "records_screened": 1134,
+  "records_excluded_title_abstract": 1098,
+  "reports_sought": 36,
+  "reports_not_retrieved_assessed_on_abstract": 4,
+  "reports_excluded_by_reason": {
+   "E2": 1,
+   "E3": 1,
+   "E5": 2,
+   "E6": 5
+  },
+  "studies_included": 26,
+  "export_evidence_included": 1
+ },
+ "citation": {
+  "works_identified": 1021,
+  "already_in_database_pool": 60,
+  "off_topic_by_gate": 678,
+  "screened_on_topic": 283,
+  "excluded_title_abstract": 262,
+  "reports_sought": 21,
+  "reports_not_retrieved": 1,
+  "assessed_on_abstract": 1,
+  "excluded_full_text": {
+   "E7": 2,
+   "E6": 2,
+   "E5": 1,
+   "E3": 1
+  },
+  "included": 13,
+  "export_evidence": 1,
+  "assessed_on_abstract_ids": [
+   "C0980"
+  ],
+  "not_retrieved_ids": [
+   "C0946"
+  ]
+ },
+ "grey": {
+  "sources_searched": 12,
+  "not_found": 2,
+  "excluded": 2,
+  "export_evidence_reports": 4,
+  "included_surveys": 4
+ },
+ "total_included_surveys": 43
+}
