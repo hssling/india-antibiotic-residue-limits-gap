@@ -1,151 +1,265 @@
 period,drug_inn,food_cat,status,limit_mg_kg,basis
-P1,ampicillin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,aristolochia spp,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,aristolochia spp,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,avoparcin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,avoparcin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,chloramphenicol,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,chloramphenicol,honey,tolerance,0.0003,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,chloramphenicol,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,chloroform,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,chloroform,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,chlorpromazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,chlorpromazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,chlortetracycline,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,ciprofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,ciprofloxacin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,ciprofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,clenbuterol,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,clenbuterol,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,colchicine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,colchicine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,danofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,danofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,dapsone,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,dapsone,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,diethylstilbestrol,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,diethylstilbestrol,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,difloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,difloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,dimetridazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,dimetridazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,enoxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,enoxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,enrofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,enrofloxacin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,enrofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,erythromycin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,furaltadone,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,furaltadone,honey,tolerance,0.0005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,furaltadone,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,furazolidone,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,furazolidone,honey,tolerance,0.0005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,furazolidone,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,ipronidazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,ipronidazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,levofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,levofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,lomefloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,lomefloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,marbofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,marbofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,metronidazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,metronidazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,nalidixic acid,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,nalidixic acid,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,neomycin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,neomycin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,nifursol,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,nifursol,honey,tolerance,0.0005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,nifursol,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,nitrofurantoin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,nitrofurantoin,honey,tolerance,0.0005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,nitrofurantoin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,nitrofurazone,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,nitrofurazone,honey,tolerance,0.0005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,nitrofurazone,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,norfloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,norfloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,ofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,ofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,orbifloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,orbifloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,other nitroimidazoles,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,other nitroimidazoles,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,oxolinic acid,fish,tolerance,0.3,2.3.2(1) (tolerance)
-P1,oxolinic acid,shrimp_prawn,tolerance,0.3,2.3.2(1) (tolerance)
-P1,oxytetracycline,fish,tolerance,0.1,2.3.2(1) (tolerance)
-P1,oxytetracycline,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,oxytetracycline,shrimp_prawn,tolerance,0.1,2.3.2(1) (tolerance)
-P1,pefloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,pefloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,ronidazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,ronidazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sarafloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sarafloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,streptomycin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfabenzamide,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfabenzamide,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfabenzamide,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfachlorpyridazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfachlorpyridazine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfachlorpyridazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfaclozine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfaclozine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfaclozine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfadiazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfadiazine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfadiazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfadimethoxine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfadoxine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfadoxine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfadoxine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfafurazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfafurazole,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfafurazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfaguanidine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfaguanidine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfaguanidine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfamerazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfamerazine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfamerazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfamethazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfamethazine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfamethazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfamethizole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfamethizole,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfamethizole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfamethoxazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfamethoxazole,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfamethoxazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfamethoxypyridazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfamethoxypyridazine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfamethoxypyridazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfamoxole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfamoxole,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfamoxole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfanilamide,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfanilamide,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfanilamide,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfapyridine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfapyridine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfapyridine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfaquinoxaline,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfaquinoxaline,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfaquinoxaline,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfathiazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,sulfathiazole,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,sulfathiazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,teicoplanin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,teicoplanin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,tetracycline,fish,tolerance,0.1,2.3.2(1) (tolerance)
-P1,tetracycline,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,tetracycline,shrimp_prawn,tolerance,0.1,2.3.2(1) (tolerance)
-P1,trimethoprim,fish,tolerance,0.05,2.3.2(1) (tolerance)
-P1,trimethoprim,shrimp_prawn,tolerance,0.05,2.3.2(1) (tolerance)
-P1,tylosin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,vancomycin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,vancomycin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,aristolochia spp,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,aristolochia spp,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,avoparcin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,avoparcin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,chloramphenicol,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,chloramphenicol,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,chloroform,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,chloroform,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,chlorpromazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,chlorpromazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,ciprofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,ciprofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,clenbuterol,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,clenbuterol,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,colchicine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,colchicine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,danofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,danofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,dapsone,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,dapsone,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,diethylstilbestrol,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,diethylstilbestrol,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,difloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,difloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,dimetridazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,dimetridazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,enoxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,enoxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,enrofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,enrofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,furaltadone,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,furaltadone,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,furazolidone,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,furazolidone,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,ipronidazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,ipronidazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,levofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,levofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,lomefloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,lomefloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,marbofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,marbofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,metronidazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,metronidazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,nalidixic acid,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,nalidixic acid,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,neomycin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,neomycin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,nifursol,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,nifursol,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,nitrofurantoin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,nitrofurantoin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,nitrofurazone,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,nitrofurazone,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,norfloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,norfloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,ofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,ofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,orbifloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,orbifloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,other nitroimidazoles,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,other nitroimidazoles,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,oxolinic acid,fish,tolerance,0.3,2.3.2(1) (tolerance)
+P1a,oxolinic acid,shrimp_prawn,tolerance,0.3,2.3.2(1) (tolerance)
+P1a,oxytetracycline,fish,tolerance,0.1,2.3.2(1) (tolerance)
+P1a,oxytetracycline,shrimp_prawn,tolerance,0.1,2.3.2(1) (tolerance)
+P1a,pefloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,pefloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,ronidazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,ronidazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sarafloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sarafloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfabenzamide,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfabenzamide,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfachlorpyridazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfachlorpyridazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfaclozine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfaclozine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfadiazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfadiazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfadoxine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfadoxine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfafurazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfafurazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfaguanidine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfaguanidine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfamerazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfamerazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfamethazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfamethazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfamethizole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfamethizole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfamethoxazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfamethoxazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfamethoxypyridazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfamethoxypyridazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfamoxole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfamoxole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfanilamide,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfanilamide,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfapyridine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfapyridine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfaquinoxaline,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfaquinoxaline,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfathiazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,sulfathiazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,teicoplanin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,teicoplanin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,tetracycline,fish,tolerance,0.1,2.3.2(1) (tolerance)
+P1a,tetracycline,shrimp_prawn,tolerance,0.1,2.3.2(1) (tolerance)
+P1a,trimethoprim,fish,tolerance,0.05,2.3.2(1) (tolerance)
+P1a,trimethoprim,shrimp_prawn,tolerance,0.05,2.3.2(1) (tolerance)
+P1a,vancomycin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1a,vancomycin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,ampicillin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,aristolochia spp,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,aristolochia spp,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,avoparcin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,avoparcin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,chloramphenicol,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,chloramphenicol,honey,tolerance,0.0003,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,chloramphenicol,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,chloroform,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,chloroform,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,chlorpromazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,chlorpromazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,chlortetracycline,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,ciprofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,ciprofloxacin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,ciprofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,clenbuterol,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,clenbuterol,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,colchicine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,colchicine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,danofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,danofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,dapsone,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,dapsone,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,diethylstilbestrol,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,diethylstilbestrol,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,difloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,difloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,dimetridazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,dimetridazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,enoxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,enoxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,enrofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,enrofloxacin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,enrofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,erythromycin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,furaltadone,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,furaltadone,honey,tolerance,0.0005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,furaltadone,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,furazolidone,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,furazolidone,honey,tolerance,0.0005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,furazolidone,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,ipronidazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,ipronidazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,levofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,levofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,lomefloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,lomefloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,marbofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,marbofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,metronidazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,metronidazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,nalidixic acid,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,nalidixic acid,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,neomycin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,neomycin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,nifursol,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,nifursol,honey,tolerance,0.0005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,nifursol,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,nitrofurantoin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,nitrofurantoin,honey,tolerance,0.0005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,nitrofurantoin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,nitrofurazone,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,nitrofurazone,honey,tolerance,0.0005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,nitrofurazone,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,norfloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,norfloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,ofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,ofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,orbifloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,orbifloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,other nitroimidazoles,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,other nitroimidazoles,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,oxolinic acid,fish,tolerance,0.3,2.3.2(1) (tolerance)
+P1b,oxolinic acid,shrimp_prawn,tolerance,0.3,2.3.2(1) (tolerance)
+P1b,oxytetracycline,fish,tolerance,0.1,2.3.2(1) (tolerance)
+P1b,oxytetracycline,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,oxytetracycline,shrimp_prawn,tolerance,0.1,2.3.2(1) (tolerance)
+P1b,pefloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,pefloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,ronidazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,ronidazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sarafloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sarafloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,streptomycin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfabenzamide,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfabenzamide,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfabenzamide,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfachlorpyridazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfachlorpyridazine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfachlorpyridazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfaclozine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfaclozine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfaclozine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfadiazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfadiazine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfadiazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfadimethoxine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfadoxine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfadoxine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfadoxine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfafurazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfafurazole,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfafurazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfaguanidine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfaguanidine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfaguanidine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfamerazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfamerazine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfamerazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfamethazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfamethazine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfamethazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfamethizole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfamethizole,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfamethizole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfamethoxazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfamethoxazole,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfamethoxazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfamethoxypyridazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfamethoxypyridazine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfamethoxypyridazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfamoxole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfamoxole,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfamoxole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfanilamide,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfanilamide,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfanilamide,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfapyridine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfapyridine,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfapyridine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfaquinoxaline,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfaquinoxaline,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfaquinoxaline,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfathiazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,sulfathiazole,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,sulfathiazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,teicoplanin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,teicoplanin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,tetracycline,fish,tolerance,0.1,2.3.2(1) (tolerance)
+P1b,tetracycline,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,tetracycline,shrimp_prawn,tolerance,0.1,2.3.2(1) (tolerance)
+P1b,trimethoprim,fish,tolerance,0.05,2.3.2(1) (tolerance)
+P1b,trimethoprim,shrimp_prawn,tolerance,0.05,2.3.2(1) (tolerance)
+P1b,tylosin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
+P1b,vancomycin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
+P1b,vancomycin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
 P2,acepromazine,fish,tolerance,0.01,2.3.2(4) row 37 p.51
 P2,acepromazine,meat,tolerance,0.01,2.3.2(4) row 37 p.51
 P2,acepromazine,milk,tolerance,0.01,2.3.2(4) row 37 p.51
@@ -256,12 +370,12 @@ P2,cefapirin,milk,tolerance,0.01,2.3.2(4) row 22 p.48
 P2,cefapirin,milk_product,tolerance,0.01,2.3.2(4) row 22 p.48
 P2,cefapirin,poultry_meat,tolerance,0.01,2.3.2(4) row 22 p.48
 P2,cefapirin,shrimp_prawn,tolerance,0.01,2.3.2(4) row 22 p.48
-P2,cefquinone,fish,tolerance,0.01,2.3.2(4) row 48 p.52
-P2,cefquinone,meat,tolerance,0.01,2.3.2(4) row 48 p.52
-P2,cefquinone,milk,tolerance,0.01,2.3.2(4) row 48 p.52
-P2,cefquinone,milk_product,tolerance,0.01,2.3.2(4) row 48 p.52
-P2,cefquinone,poultry_meat,tolerance,0.01,2.3.2(4) row 48 p.52
-P2,cefquinone,shrimp_prawn,tolerance,0.01,2.3.2(4) row 48 p.52
+P2,cefquinome,fish,tolerance,0.01,2.3.2(4) row 48 p.52
+P2,cefquinome,meat,tolerance,0.01,2.3.2(4) row 48 p.52
+P2,cefquinome,milk,tolerance,0.01,2.3.2(4) row 48 p.52
+P2,cefquinome,milk_product,tolerance,0.01,2.3.2(4) row 48 p.52
+P2,cefquinome,poultry_meat,tolerance,0.01,2.3.2(4) row 48 p.52
+P2,cefquinome,shrimp_prawn,tolerance,0.01,2.3.2(4) row 48 p.52
 P2,ceftiofur,meat,tolerance,1.0,2.3.2(4) row 21 p.48
 P2,ceftiofur,milk,tolerance,0.1,2.3.2(4) row 21 p.48
 P2,ceftiofur,milk_product,tolerance,0.1,2.3.2(4) row 21 p.48
@@ -845,12 +959,16 @@ P3,albendazole,meat,tolerance,0.1,2.3.2(4) row 4 p.19
 P3,albendazole,milk,tolerance,0.1,2.3.2(4) row 4 p.19
 P3,albendazole,milk_product,tolerance,0.1,2.3.2(4) row 4 p.19
 P3,albendazole,poultry_meat,tolerance,0.1,2.3.2(4) row 4 p.19
+P3,aldesulfone sodium,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,amikacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,aminosalicylate calcium,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,amoxicillin,fish,tolerance,0.05,2.3.2(4) row 5 p.19
+P3,amoxicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,amoxicillin,meat,tolerance,0.05,2.3.2(4) row 5 p.19
 P3,amoxicillin,milk,tolerance,0.004,2.3.2(4) row 5 p.19
 P3,amoxicillin,milk_product,tolerance,0.004,2.3.2(4) row 5 p.19
 P3,ampicillin,fish,tolerance,0.01,2.3.2(4) row 1 p.18
-P3,ampicillin,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,ampicillin,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,ampicillin,meat,tolerance,0.01,2.3.2(4) row 1 p.18
 P3,ampicillin,milk,tolerance,0.01,2.3.2(4) row 1 p.18
 P3,ampicillin,milk_product,tolerance,0.01,2.3.2(4) row 1 p.18
@@ -859,11 +977,14 @@ P3,ampicillin,shrimp_prawn,tolerance,0.01,2.3.2(4) row 1 p.18
 P3,amprolium,eggs,tolerance,7.0,2.3.2(4) row 2 p.18
 P3,amprolium,meat,tolerance,0.5,2.3.2(4) row 2 p.18
 P3,amprolium,poultry_meat,tolerance,0.5,2.3.2(4) row 2 p.18
-P3,apramycin,fish,tolerance,0.01,2.3.2(4) row 3 p.19
+P3,apramycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,apramycin,meat,tolerance,0.01,2.3.2(4) row 3 p.19
 P3,apramycin,milk,tolerance,0.01,2.3.2(4) row 3 p.19
 P3,apramycin,milk_product,tolerance,0.01,2.3.2(4) row 3 p.19
 P3,apramycin,poultry_meat,tolerance,0.01,2.3.2(4) row 3 p.19
+P3,arbekacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,astromicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,avilamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,avoparcin,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,avoparcin,fish,prohibited,0.001,2.3.2(2) (prohibited)
 P3,avoparcin,meat,prohibited,0.001,2.3.2(2) (prohibited)
@@ -871,41 +992,111 @@ P3,avoparcin,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,avoparcin,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,avoparcin,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,avoparcin,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
-P3,bacitracin,fish,tolerance,0.01,2.3.2(4) row 49 p.27
+P3,azidocillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,azithromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,azlocillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,aztreonam,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,bacampicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,bacitracin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,bacitracin,meat,tolerance,0.01,2.3.2(4) row 49 p.27
 P3,bacitracin,poultry_meat,tolerance,0.01,2.3.2(4) row 49 p.27
+P3,bambermycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,bedaquiline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,bekanamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,benzylpenicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,benzylpenicillin,meat,tolerance,0.05,2.3.2(4) row 34 p.25
 P3,benzylpenicillin,milk,tolerance,0.004,2.3.2(4) row 34 p.25
 P3,benzylpenicillin,milk_product,tolerance,0.004,2.3.2(4) row 34 p.25
 P3,benzylpenicillin,poultry_meat,tolerance,0.05,2.3.2(4) row 34 p.25
+P3,besifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,biapenem,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,bicozamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,brodimoprim,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cadazolid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,capreomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,carbadox,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,carbadox,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P3,carbadox,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,carbadox,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,carbadox,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,carbadox,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,carbadox,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,carbadox,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
-P3,cefacetrile,fish,tolerance,0.01,2.3.2(4) row 12 p.20
+P3,carbenicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,carindacillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,carumonam,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefacetrile,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,cefacetrile,meat,tolerance,0.01,2.3.2(4) row 12 p.20
 P3,cefacetrile,milk,tolerance,0.125,2.3.2(4) row 12 p.20
 P3,cefacetrile,milk_product,tolerance,0.125,2.3.2(4) row 12 p.20
 P3,cefacetrile,poultry_meat,tolerance,0.01,2.3.2(4) row 12 p.20
-P3,cefalexin,fish,tolerance,0.01,2.3.2(4) row 13 p.20
+P3,cefaclor,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefadroxil,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefalexin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,cefalexin,meat,tolerance,0.01,2.3.2(4) row 13 p.20
 P3,cefalexin,milk,tolerance,0.1,2.3.2(4) row 13 p.20
 P3,cefalexin,milk_product,tolerance,0.1,2.3.2(4) row 13 p.20
 P3,cefalexin,poultry_meat,tolerance,0.01,2.3.2(4) row 13 p.20
-P3,cefapirin,fish,tolerance,0.01,2.3.2(4) row 9 p.20
+P3,cefalonium,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefaloridine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefalotin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefamandole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefapirin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,cefapirin,meat,tolerance,0.01,2.3.2(4) row 9 p.20
 P3,cefapirin,milk,tolerance,0.06,2.3.2(4) row 9 p.20
 P3,cefapirin,milk_product,tolerance,0.06,2.3.2(4) row 9 p.20
 P3,cefapirin,poultry_meat,tolerance,0.01,2.3.2(4) row 9 p.20
+P3,cefatrizine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefazedone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefazolin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefbuperazone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefcapene,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefdinir,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefditoren,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefepime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefetamet,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefiderocol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefixime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefmenoxime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefmetazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefminox,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefodizime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefonicid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefoperazone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ceforanide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefoselis,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefotaxime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefotetan,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefotiam,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefovecin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefoxitin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefozopran,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefpiramide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefpirome,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefpodoxime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefprozil,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefquinome,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefradine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefroxadine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefsulodin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ceftaroline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ceftazidime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefteram pivoxil,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ceftezole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ceftibuten,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ceftiofur,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,ceftiofur,meat,tolerance,1.0,2.3.2(4) row 8 p.20
 P3,ceftiofur,milk,tolerance,0.1,2.3.2(4) row 8 p.20
 P3,ceftiofur,milk_product,tolerance,0.1,2.3.2(4) row 8 p.20
+P3,ceftizoxime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ceftobiprole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ceftolozane,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ceftriaxone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cefuroxime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,cethromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,chloramphenicol,eggs,prohibited,0.0003,2.3.2(2) (prohibited)
 P3,chloramphenicol,fish,prohibited,0.0003,2.3.2(2) (prohibited)
-P3,chloramphenicol,honey,prohibited,0.0003,2.3.2(3) (MRPL)
+P3,chloramphenicol,honey,prohibited,0.0003,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,chloramphenicol,meat,prohibited,0.0003,2.3.2(2) (prohibited)
 P3,chloramphenicol,milk,prohibited,0.0003,2.3.2(2) (prohibited)
 P3,chloramphenicol,milk_product,prohibited,0.0003,2.3.2(2) (prohibited)
@@ -919,13 +1110,15 @@ P3,chlorpromazine,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,chlorpromazine,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,chlorpromazine,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
 P3,chlortetracycline,eggs,tolerance,0.4,2.3.2(4) row 7 p.19
-P3,chlortetracycline,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,chlortetracycline,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,chlortetracycline,meat,tolerance,0.2,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P3,chlortetracycline,milk,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P3,chlortetracycline,milk_product,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P3,chlortetracycline,poultry_meat,tolerance,0.2,2.3.2(4) row 7 p.19
 P3,chlortetracycline,shrimp_prawn,tolerance,0.2,2.3.2(4) row 7 p.19
-P3,ciprofloxacin,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,cinoxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ciprofloxacin,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
+P3,clarithromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,clenbuterol,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,clenbuterol,fish,prohibited,0.001,2.3.2(2) (prohibited)
 P3,clenbuterol,meat,prohibited,0.001,2.3.2(2) (prohibited)
@@ -933,13 +1126,18 @@ P3,clenbuterol,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,clenbuterol,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,clenbuterol,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,clenbuterol,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
-P3,clopidol,fish,tolerance,0.01,2.3.2(4) row 10 p.20
+P3,clindamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,clofazimine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,clofoctol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,clometocillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,clomocycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,clopidol,meat,tolerance,0.01,2.3.2(4) row 10 p.20
 P3,clopidol,poultry_meat,tolerance,0.01,2.3.2(4) row 10 p.20
 P3,closantel,meat,tolerance,1.0,2.3.2(4) row 11 p.20
 P3,closantel,milk,tolerance,0.045,2.3.2(4) row 11 p.20
 P3,closantel,milk_product,tolerance,0.045,2.3.2(4) row 11 p.20
 P3,cloxacillin,fish,tolerance,0.01,2.3.2(4) row 6 p.19
+P3,cloxacillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,cloxacillin,meat,tolerance,0.01,2.3.2(4) row 6 p.19
 P3,cloxacillin,milk,tolerance,0.03,2.3.2(4) row 6 p.19
 P3,cloxacillin,milk_product,tolerance,0.03,2.3.2(4) row 6 p.19
@@ -947,6 +1145,7 @@ P3,cloxacillin,poultry_meat,tolerance,0.01,2.3.2(4) row 6 p.19
 P3,cloxacillin,shrimp_prawn,tolerance,0.01,2.3.2(4) row 6 p.19
 P3,colistin,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,colistin,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P3,colistin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,colistin,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,colistin,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,colistin,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
@@ -959,10 +1158,22 @@ P3,crystal violet,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,crystal violet,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,crystal violet,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,crystal violet,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P3,cycloserine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,dalbavancin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,danofloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,danofloxacin,meat,tolerance,0.05,2.3.2(4) row 14 p.20
 P3,danofloxacin,poultry_meat,tolerance,0.1,2.3.2(4) row 14 p.20
+P3,dapsone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,daptomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,delafloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,delamanid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,demeclocycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,dibekacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,dicloxacillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,difloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,dihydrostreptomycin,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,dihydrostreptomycin,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P3,dihydrostreptomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,dihydrostreptomycin,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,dihydrostreptomycin,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,dihydrostreptomycin,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
@@ -970,6 +1181,7 @@ P3,dihydrostreptomycin,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,dihydrostreptomycin,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
 P3,dimetridazole,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,dimetridazole,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P3,dimetridazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,dimetridazole,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,dimetridazole,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,dimetridazole,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
@@ -978,59 +1190,112 @@ P3,dimetridazole,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
 P3,diminazene,meat,tolerance,0.5,2.3.2(4) row 16 p.21
 P3,diminazene,milk,tolerance,0.15,2.3.2(4) row 16 p.21
 P3,diminazene,milk_product,tolerance,0.15,2.3.2(4) row 16 p.21
+P3,dirithromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,doramectin,meat,tolerance,0.005,2.3.2(4) row 15 p.21
 P3,doramectin,milk,tolerance,0.015,2.3.2(4) row 15 p.21
 P3,doramectin,milk_product,tolerance,0.015,2.3.2(4) row 15 p.21
-P3,enrofloxacin,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,doripenem,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,doxycycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,enoxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,enramycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,enrofloxacin,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
+P3,epicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,eravacycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ertapenem,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,erythromycin,eggs,tolerance,0.05,2.3.2(4) row 17 p.21
-P3,erythromycin,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,erythromycin,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,erythromycin,poultry_meat,tolerance,0.1,2.3.2(4) row 17 p.21
+P3,ethambutol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ethionamide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,faropenem,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,febantel,meat,tolerance,0.1,2.3.2(4) row 20 p.21; 2.3.2(4) row 20 p.22
 P3,febantel,milk,tolerance,0.1,2.3.2(4) row 20 p.21; 2.3.2(4) row 20 p.22
 P3,febantel,milk_product,tolerance,0.1,2.3.2(4) row 20 p.21; 2.3.2(4) row 20 p.22
+P3,fidaxomicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,flavophospholipol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,fleroxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,flomoxef,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,florfenicol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,flucloxacillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,flumequine,fish,tolerance,0.5,2.3.2(4) row 18 p.21
+P3,flumequine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,flumequine,meat,tolerance,0.5,2.3.2(4) row 18 p.21
 P3,flumequine,poultry_meat,tolerance,0.5,2.3.2(4) row 18 p.21
-P3,flunixin,fish,tolerance,0.01,2.3.2(4) row 19 p.21
 P3,flunixin,meat,tolerance,0.01,2.3.2(4) row 19 p.21
 P3,flunixin,milk,tolerance,0.01,2.3.2(4) row 19 p.21
 P3,flunixin,milk_product,tolerance,0.01,2.3.2(4) row 19 p.21
 P3,flunixin,poultry_meat,tolerance,0.01,2.3.2(4) row 19 p.21
+P3,flurithromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,formosulfathiazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,fosfomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,framycetin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,furaltadone,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,furaltadone,fish,prohibited,0.001,2.3.2(2) (prohibited)
-P3,furaltadone,honey,prohibited,0.001,2.3.2(3) (MRPL)
+P3,furaltadone,honey,prohibited,0.001,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,furaltadone,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,furaltadone,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,furaltadone,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,furaltadone,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,furaltadone,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P3,furazidine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,furazolidone,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,furazolidone,fish,prohibited,0.001,2.3.2(2) (prohibited)
-P3,furazolidone,honey,prohibited,0.001,2.3.2(3) (MRPL)
+P3,furazolidone,honey,prohibited,0.001,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,furazolidone,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,furazolidone,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,furazolidone,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,furazolidone,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,furazolidone,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P3,fusidic acid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,gamithromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,garenoxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,gatifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,gemifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,gentamicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,gentamicin,meat,tolerance,0.1,2.3.2(4) row 21 p.22
 P3,gentamicin,milk,tolerance,0.2,2.3.2(4) row 21 p.22
 P3,gentamicin,milk_product,tolerance,0.2,2.3.2(4) row 21 p.22
+P3,grepafloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,halquinol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,hetacillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ibafloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,iclaprim,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,imipenem,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,ipronidazole,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,ipronidazole,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P3,ipronidazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,ipronidazole,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,ipronidazole,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,ipronidazole,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,ipronidazole,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,ipronidazole,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P3,isepamicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,isoniazid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,ivermectin,meat,tolerance,0.015,2.3.2(4) row 22 p.22
 P3,ivermectin,milk,tolerance,0.01,2.3.2(4) row 22 p.22
 P3,ivermectin,milk_product,tolerance,0.01,2.3.2(4) row 22 p.22
+P3,josamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,kanamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,kitasamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,laidlomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,lasalocid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,lascufloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,latamoxef,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,lefamulin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,levamisole,meat,tolerance,0.01,2.3.2(4) row 24 p.22; 2.3.2(4) row 24 p.23
 P3,levamisole,poultry_meat,tolerance,0.01,2.3.2(4) row 24 p.23
+P3,levofloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,levonadifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,lincomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,lincomycin,meat,tolerance,0.1,2.3.2(4) row 23 p.22
 P3,lincomycin,milk,tolerance,0.15,2.3.2(4) row 23 p.22
 P3,lincomycin,milk_product,tolerance,0.15,2.3.2(4) row 23 p.22
 P3,lincomycin,poultry_meat,tolerance,0.1,2.3.2(4) row 23 p.22
+P3,linezolid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,lomefloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,loracarbef,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,lymecycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,maduramicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,malachite green,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,malachite green,fish,prohibited,0.001,2.3.2(2) (prohibited)
 P3,malachite green,meat,prohibited,0.001,2.3.2(2) (prohibited)
@@ -1038,27 +1303,54 @@ P3,malachite green,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,malachite green,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,malachite green,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,malachite green,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P3,marbofloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,mecillinam,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,meloxicam,meat,tolerance,0.02,2.3.2(4) row 27 p.24
 P3,meloxicam,milk,tolerance,0.015,2.3.2(4) row 27 p.24
 P3,meloxicam,milk_product,tolerance,0.015,2.3.2(4) row 27 p.24
+P3,meropenem,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,metacycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,metampicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,methenamine hippurate,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,methenamine mandelate,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,meticillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,metronidazole,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,metronidazole,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P3,metronidazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,metronidazole,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,metronidazole,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,metronidazole,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,metronidazole,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,metronidazole,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P3,mezlocillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,micronomicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,midecamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,minocycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,miocamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,moenomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,monensin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,monensin,meat,tolerance,0.01,2.3.2(4) row 25 p.23
 P3,monensin,milk,tolerance,0.002,2.3.2(4) row 25 p.23
 P3,monensin,milk_product,tolerance,0.002,2.3.2(4) row 25 p.23
 P3,monensin,poultry_meat,tolerance,0.01,2.3.2(4) row 25 p.23
+P3,morinamide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,moxidectin,meat,tolerance,0.02,2.3.2(4) row 26 p.23; 2.3.2(4) row 26 p.24
+P3,moxifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,mupirocin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,nadifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,nafcillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,nalidixic acid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,narasin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,nemonoxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,neomycin,eggs,tolerance,0.5,2.3.2(4) row 28 p.24
+P3,neomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,neomycin,meat,tolerance,0.5,2.3.2(4) row 28 p.24
 P3,neomycin,milk,tolerance,1.5,2.3.2(4) row 28 p.24
 P3,neomycin,milk_product,tolerance,1.5,2.3.2(4) row 28 p.24
 P3,neomycin,poultry_meat,tolerance,0.5,2.3.2(4) row 28 p.24
+P3,netilmicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,nicarbazin,poultry_meat,tolerance,0.2,2.3.2(4) row 29 p.24
+P3,nifuroxazide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,nifursol,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nifursol,fish,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nifursol,honey,prohibited,0.001,2.3.2(3) (MRPL)
@@ -1067,9 +1359,12 @@ P3,nifursol,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nifursol,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nifursol,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nifursol,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P3,nifurtoinol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,nitarsone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,nitrofural,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,nitrofurantoin,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nitrofurantoin,fish,prohibited,0.001,2.3.2(2) (prohibited)
-P3,nitrofurantoin,honey,prohibited,0.001,2.3.2(3) (MRPL)
+P3,nitrofurantoin,honey,prohibited,0.001,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,nitrofurantoin,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nitrofurantoin,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nitrofurantoin,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
@@ -1077,51 +1372,115 @@ P3,nitrofurantoin,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nitrofurantoin,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nitrofurazone,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nitrofurazone,fish,prohibited,0.001,2.3.2(2) (prohibited)
-P3,nitrofurazone,honey,prohibited,0.001,2.3.2(3) (MRPL)
+P3,nitrofurazone,honey,prohibited,0.001,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,nitrofurazone,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nitrofurazone,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nitrofurazone,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nitrofurazone,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,nitrofurazone,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P3,nitroxoline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,norfloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,novobiocin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ofloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,olaquindox,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,oleandomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,omadacycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,orbifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,oritavancin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ormetoprim,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ornidazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,oxacillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,oxolinic acid,fish,tolerance,0.3,2.3.2(1) (tolerance)
+P3,oxolinic acid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,oxolinic acid,shrimp_prawn,tolerance,0.3,2.3.2(1) (tolerance)
-P3,oxybendazole,fish,tolerance,0.01,2.3.2(4) row 30 p.24
 P3,oxybendazole,meat,tolerance,0.01,2.3.2(4) row 30 p.24
 P3,oxybendazole,poultry_meat,tolerance,0.01,2.3.2(4) row 30 p.24
-P3,oxyclozanide,fish,tolerance,0.01,2.3.2(4) row 31 p.24
 P3,oxyclozanide,meat,tolerance,0.01,2.3.2(4) row 31 p.24
 P3,oxyclozanide,milk,tolerance,0.01,2.3.2(4) row 31 p.24
 P3,oxyclozanide,milk_product,tolerance,0.01,2.3.2(4) row 31 p.24
 P3,oxyclozanide,poultry_meat,tolerance,0.01,2.3.2(4) row 31 p.24
 P3,oxytetracycline,eggs,tolerance,0.4,2.3.2(4) row 7 p.19
 P3,oxytetracycline,fish,tolerance,0.1,2.3.2(1) (tolerance); 2.3.2(4) row 7 p.20
-P3,oxytetracycline,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,oxytetracycline,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,oxytetracycline,meat,tolerance,0.2,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P3,oxytetracycline,milk,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P3,oxytetracycline,milk_product,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P3,oxytetracycline,poultry_meat,tolerance,0.2,2.3.2(4) row 7 p.19
 P3,oxytetracycline,shrimp_prawn,tolerance,0.1,2.3.2(1) (tolerance); 2.3.2(4) row 7 p.19
-P3,parbendazole,fish,tolerance,0.01,2.3.2(4) row 32 p.24
+P3,ozenoxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,panipenem,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,parbendazole,meat,tolerance,0.01,2.3.2(4) row 32 p.24
 P3,parbendazole,milk,tolerance,0.01,2.3.2(4) row 32 p.24
 P3,parbendazole,milk_product,tolerance,0.01,2.3.2(4) row 32 p.24
 P3,parbendazole,poultry_meat,tolerance,0.01,2.3.2(4) row 32 p.24
+P3,paromomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,pazufloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,pefloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,penamecillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,penethamate hydriodide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,penimepicycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,pheneticillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,phenoxymethylpenicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,phthalylsulfathiazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,pipemidic acid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,piperacillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,pirlimycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,piromidic acid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,pivampicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,pivmecillinam,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,plazomicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,polymyxin b,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,pradofloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,praziquantel,fish,tolerance,0.05,2.3.2(4) row 33 p.25
 P3,praziquantel,meat,tolerance,0.01,2.3.2(4) row 33 p.25
 P3,praziquantel,poultry_meat,tolerance,0.01,2.3.2(4) row 33 p.25
 P3,praziquantel,shrimp_prawn,tolerance,0.05,2.3.2(4) row 33 p.25
+P3,pretomanid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,pristinamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,procaine benzylpenicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,propicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,protionamide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,prulifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,pyrazinamide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,pyrimethamine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,radezolid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ramoplanin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,retapamulin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ribostamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,rifabutin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,rifampicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,rifamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,rifapentine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,rifaximin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,rokitamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,rolitetracycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,ronidazole,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,ronidazole,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P3,ronidazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,ronidazole,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,ronidazole,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,ronidazole,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,ronidazole,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,ronidazole,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P3,rosoxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,roxarsone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,roxithromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,rufloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,salinomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,sarecycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,secnidazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,semduramicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,sisomicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,sitafloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,sodium aminosalicylate,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,sparfloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,spectinomycin,eggs,tolerance,2.0,2.3.2(4) row 35 p.25
+P3,spectinomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,spectinomycin,meat,tolerance,0.5,2.3.2(4) row 35 p.25
 P3,spectinomycin,milk,tolerance,0.2,2.3.2(4) row 35 p.25
 P3,spectinomycin,milk_product,tolerance,0.2,2.3.2(4) row 35 p.25
 P3,spectinomycin,poultry_meat,tolerance,0.5,2.3.2(4) row 35 p.25
+P3,spiramycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,steroids,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,steroids,fish,prohibited,0.001,2.3.2(2) (prohibited)
 P3,steroids,meat,prohibited,0.001,2.3.2(2) (prohibited)
@@ -1136,114 +1495,149 @@ P3,stilbenes,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,stilbenes,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,stilbenes,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,stilbenes,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P3,streptoduocin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,streptomycin,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,streptomycin,fish,prohibited,0.001,2.3.2(2) (prohibited)
-P3,streptomycin,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,streptomycin,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,streptomycin,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,streptomycin,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,streptomycin,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,streptomycin,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,streptomycin,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P3,sulbenicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,sulfabenzamide,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P3,sulfachlorpyridazine,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P3,sulfaclozine,fish,tolerance,0.01,2.3.2(4) row 40 p.26
+P3,sulfachlorpyridazine,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,sulfaclozine,honey,prohibited,0.01,2.3.2(3) (MRPL)
 P3,sulfaclozine,meat,tolerance,0.01,2.3.2(4) row 40 p.26
 P3,sulfaclozine,milk,tolerance,0.01,2.3.2(4) row 40 p.26
 P3,sulfaclozine,milk_product,tolerance,0.01,2.3.2(4) row 40 p.26
 P3,sulfaclozine,poultry_meat,tolerance,0.01,2.3.2(4) row 40 p.26
 P3,sulfadiazine,fish,tolerance,0.01,2.3.2(4) row 36 p.25
-P3,sulfadiazine,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,sulfadiazine,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,sulfadiazine,meat,tolerance,0.01,2.3.2(4) row 36 p.25
 P3,sulfadiazine,milk,tolerance,0.01,2.3.2(4) row 36 p.25
 P3,sulfadiazine,milk_product,tolerance,0.01,2.3.2(4) row 36 p.25
 P3,sulfadiazine,poultry_meat,tolerance,0.01,2.3.2(4) row 36 p.25
 P3,sulfadiazine,shrimp_prawn,tolerance,0.01,2.3.2(4) row 36 p.25
-P3,sulfadimethoxine,fish,tolerance,0.01,2.3.2(4) row 42 p.26
-P3,sulfadimethoxine,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,sulfadimethoxine,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,sulfadimethoxine,meat,tolerance,0.01,2.3.2(4) row 42 p.26
 P3,sulfadimethoxine,milk,tolerance,0.01,2.3.2(4) row 42 p.26
 P3,sulfadimethoxine,milk_product,tolerance,0.01,2.3.2(4) row 42 p.26
 P3,sulfadimethoxine,poultry_meat,tolerance,0.01,2.3.2(4) row 42 p.26
+P3,sulfadimidine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,sulfadoxine,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P3,sulfafurazole,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,sulfafurazole,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
+P3,sulfaguanidin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,sulfaguanidine,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P3,sulfamerazine,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P3,sulfamethazine,fish,tolerance,0.01,2.3.2(4) row 41 p.26
-P3,sulfamethazine,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,sulfaisodimidine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,sulfalene,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,sulfamazone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,sulfamerazine,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
+P3,sulfamethazine,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,sulfamethazine,meat,tolerance,0.01,2.3.2(4) row 39 p.25; 2.3.2(4) row 39 p.26; 2.3.2(4) row 41 p.26
 P3,sulfamethazine,milk,tolerance,0.025,2.3.2(4) row 39 p.25
 P3,sulfamethazine,milk_product,tolerance,0.025,2.3.2(4) row 39 p.25
 P3,sulfamethazine,poultry_meat,tolerance,0.01,2.3.2(4) row 39 p.25; 2.3.2(4) row 39 p.26; 2.3.2(4) row 41 p.26
-P3,sulfamethizole,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,sulfamethizole,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,sulfamethoxazole,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,sulfamethoxazole,fish,prohibited,0.001,2.3.2(2) (prohibited)
-P3,sulfamethoxazole,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,sulfamethoxazole,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,sulfamethoxazole,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,sulfamethoxazole,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,sulfamethoxazole,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,sulfamethoxazole,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,sulfamethoxazole,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
-P3,sulfamethoxypyridazine,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P3,sulfamoxole,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,sulfamethoxypyridazine,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
+P3,sulfametomidine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,sulfametoxydiazine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,sulfametrole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,sulfamoxole,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,sulfanilamide,fish,tolerance,0.01,2.3.2(4) row 37 p.25
-P3,sulfanilamide,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,sulfanilamide,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,sulfanilamide,meat,tolerance,0.01,2.3.2(4) row 37 p.25
 P3,sulfanilamide,milk,tolerance,0.01,2.3.2(4) row 37 p.25
 P3,sulfanilamide,milk_product,tolerance,0.01,2.3.2(4) row 37 p.25
 P3,sulfanilamide,poultry_meat,tolerance,0.01,2.3.2(4) row 37 p.25
 P3,sulfanilamide,shrimp_prawn,tolerance,0.01,2.3.2(4) row 37 p.25
-P3,sulfapyridine,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P3,sulfaquinoxaline,fish,tolerance,0.01,2.3.2(4) row 38 p.25
-P3,sulfaquinoxaline,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,sulfaperin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,sulfaphenazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,sulfapyridine,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
+P3,sulfaquinoxaline,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,sulfaquinoxaline,meat,tolerance,0.01,2.3.2(4) row 38 p.25
 P3,sulfaquinoxaline,milk,tolerance,0.01,2.3.2(4) row 38 p.25
 P3,sulfaquinoxaline,milk_product,tolerance,0.01,2.3.2(4) row 38 p.25
 P3,sulfaquinoxaline,poultry_meat,tolerance,0.01,2.3.2(4) row 38 p.25
-P3,sulfathiazole,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,sulfathiazole,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
+P3,sulfathiourea,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,sultamicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,talampicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,tedizolid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,teicoplanin,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,teicoplanin,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P3,teicoplanin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,teicoplanin,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,teicoplanin,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,teicoplanin,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,teicoplanin,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,teicoplanin,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P3,telavancin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,telithromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,temafloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,temocillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,terizidone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,tetracycline,eggs,tolerance,0.4,2.3.2(4) row 7 p.19
 P3,tetracycline,fish,tolerance,0.1,2.3.2(1) (tolerance)
-P3,tetracycline,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,tetracycline,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,tetracycline,meat,tolerance,0.2,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P3,tetracycline,milk,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P3,tetracycline,milk_product,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P3,tetracycline,poultry_meat,tolerance,0.2,2.3.2(4) row 7 p.19
 P3,tetracycline,shrimp_prawn,tolerance,0.1,2.3.2(1) (tolerance); 2.3.2(4) row 7 p.19
+P3,tetroxoprim,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,thiabendazole,meat,tolerance,0.1,2.3.2(4) row 43 p.26
 P3,thiabendazole,milk,tolerance,0.1,2.3.2(4) row 43 p.26
 P3,thiabendazole,milk_product,tolerance,0.1,2.3.2(4) row 43 p.26
+P3,thiamphenicol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,tiamulin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,ticarcillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,tigecycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,tildipirosin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,tilmicosin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,tinidazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,tiocarlide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,tobramycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,triclabendazole,meat,tolerance,0.1,2.3.2(4) row 44 p.26
 P3,triclabendazole,milk,tolerance,0.01,2.3.2(4) row 44 p.26
 P3,triclabendazole,milk_product,tolerance,0.01,2.3.2(4) row 44 p.26
-P3,trimethoprim,fish,tolerance,0.01,2.3.2(1) (tolerance); 2.3.2(4) row 45 p.26
+P3,trimethoprim,fish,tolerance,0.05,2.3.2(1) (tolerance)
+P3,trimethoprim,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,trimethoprim,meat,tolerance,0.01,2.3.2(4) row 45 p.26
 P3,trimethoprim,milk,tolerance,0.05,2.3.2(4) row 45 p.26
 P3,trimethoprim,milk_product,tolerance,0.05,2.3.2(4) row 45 p.26
 P3,trimethoprim,poultry_meat,tolerance,0.01,2.3.2(4) row 45 p.26
 P3,trimethoprim,shrimp_prawn,tolerance,0.05,2.3.2(1) (tolerance)
+P3,troleandomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,trovafloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,tulathromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,tylosin,eggs,tolerance,0.3,2.3.2(4) row 46 p.27
-P3,tylosin,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P3,tylosin,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P3,tylosin,meat,tolerance,0.1,2.3.2(4) row 46 p.26; 2.3.2(4) row 46 p.27
 P3,tylosin,milk,tolerance,0.1,2.3.2(4) row 46 p.26
 P3,tylosin,milk_product,tolerance,0.1,2.3.2(4) row 46 p.26
 P3,tylosin,poultry_meat,tolerance,0.1,2.3.2(4) row 46 p.27
+P3,tylvalosin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P3,valnemulin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,vancomycin,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,vancomycin,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P3,vancomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,vancomycin,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,vancomycin,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P3,vancomycin,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,vancomycin,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,vancomycin,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
 P3,virginiamycin,eggs,tolerance,0.01,2.3.2(4) row 47 p.27
+P3,virginiamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P3,virginiamycin,poultry_meat,tolerance,0.01,2.3.2(4) row 47 p.27
-P3,xylazine,fish,tolerance,0.01,2.3.2(4) row 48 p.27
 P3,xylazine,meat,tolerance,0.01,2.3.2(4) row 48 p.27
 P3,xylazine,poultry_meat,tolerance,0.01,2.3.2(4) row 48 p.27
 P4,albendazole,fish,tolerance,0.1,2.3.2(4) row 4 p.19
@@ -1251,12 +1645,16 @@ P4,albendazole,meat,tolerance,0.1,2.3.2(4) row 4 p.19
 P4,albendazole,milk,tolerance,0.1,2.3.2(4) row 4 p.19
 P4,albendazole,milk_product,tolerance,0.1,2.3.2(4) row 4 p.19
 P4,albendazole,poultry_meat,tolerance,0.1,2.3.2(4) row 4 p.19
+P4,aldesulfone sodium,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,amikacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,aminosalicylate calcium,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,amoxicillin,fish,tolerance,0.05,2.3.2(4) row 5 p.19
+P4,amoxicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,amoxicillin,meat,tolerance,0.05,2.3.2(4) row 5 p.19
 P4,amoxicillin,milk,tolerance,0.004,2.3.2(4) row 5 p.19
 P4,amoxicillin,milk_product,tolerance,0.004,2.3.2(4) row 5 p.19
 P4,ampicillin,fish,tolerance,0.01,2.3.2(4) row 1 p.18
-P4,ampicillin,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,ampicillin,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,ampicillin,meat,tolerance,0.01,2.3.2(4) row 1 p.18
 P4,ampicillin,milk,tolerance,0.01,2.3.2(4) row 1 p.18
 P4,ampicillin,milk_product,tolerance,0.01,2.3.2(4) row 1 p.18
@@ -1265,11 +1663,14 @@ P4,ampicillin,shrimp_prawn,tolerance,0.01,2.3.2(4) row 1 p.18
 P4,amprolium,eggs,tolerance,7.0,2.3.2(4) row 2 p.18
 P4,amprolium,meat,tolerance,0.5,2.3.2(4) row 2 p.18
 P4,amprolium,poultry_meat,tolerance,0.5,2.3.2(4) row 2 p.18
-P4,apramycin,fish,tolerance,0.01,2.3.2(4) row 3 p.19
+P4,apramycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,apramycin,meat,tolerance,0.01,2.3.2(4) row 3 p.19
 P4,apramycin,milk,tolerance,0.01,2.3.2(4) row 3 p.19
 P4,apramycin,milk_product,tolerance,0.01,2.3.2(4) row 3 p.19
 P4,apramycin,poultry_meat,tolerance,0.01,2.3.2(4) row 3 p.19
+P4,arbekacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,astromicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,avilamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,avoparcin,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,avoparcin,fish,prohibited,0.001,2.3.2(2) (prohibited)
 P4,avoparcin,meat,prohibited,0.001,2.3.2(2) (prohibited)
@@ -1277,41 +1678,111 @@ P4,avoparcin,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,avoparcin,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,avoparcin,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,avoparcin,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
-P4,bacitracin,fish,tolerance,0.01,2.3.2(4) row 49 p.27
+P4,azidocillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,azithromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,azlocillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,aztreonam,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,bacampicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,bacitracin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,bacitracin,meat,tolerance,0.01,2.3.2(4) row 49 p.27
 P4,bacitracin,poultry_meat,tolerance,0.01,2.3.2(4) row 49 p.27
+P4,bambermycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,bedaquiline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,bekanamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,benzylpenicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,benzylpenicillin,meat,tolerance,0.05,2.3.2(4) row 34 p.25
 P4,benzylpenicillin,milk,tolerance,0.004,2.3.2(4) row 34 p.25
 P4,benzylpenicillin,milk_product,tolerance,0.004,2.3.2(4) row 34 p.25
 P4,benzylpenicillin,poultry_meat,tolerance,0.05,2.3.2(4) row 34 p.25
+P4,besifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,biapenem,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,bicozamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,brodimoprim,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cadazolid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,capreomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,carbadox,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,carbadox,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P4,carbadox,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,carbadox,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,carbadox,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,carbadox,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,carbadox,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,carbadox,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
-P4,cefacetrile,fish,tolerance,0.01,2.3.2(4) row 12 p.20
+P4,carbenicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,carindacillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,carumonam,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefacetrile,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,cefacetrile,meat,tolerance,0.01,2.3.2(4) row 12 p.20
 P4,cefacetrile,milk,tolerance,0.125,2.3.2(4) row 12 p.20
 P4,cefacetrile,milk_product,tolerance,0.125,2.3.2(4) row 12 p.20
 P4,cefacetrile,poultry_meat,tolerance,0.01,2.3.2(4) row 12 p.20
-P4,cefalexin,fish,tolerance,0.01,2.3.2(4) row 13 p.20
+P4,cefaclor,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefadroxil,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefalexin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,cefalexin,meat,tolerance,0.01,2.3.2(4) row 13 p.20
 P4,cefalexin,milk,tolerance,0.1,2.3.2(4) row 13 p.20
 P4,cefalexin,milk_product,tolerance,0.1,2.3.2(4) row 13 p.20
 P4,cefalexin,poultry_meat,tolerance,0.01,2.3.2(4) row 13 p.20
-P4,cefapirin,fish,tolerance,0.01,2.3.2(4) row 9 p.20
+P4,cefalonium,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefaloridine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefalotin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefamandole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefapirin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,cefapirin,meat,tolerance,0.01,2.3.2(4) row 9 p.20
 P4,cefapirin,milk,tolerance,0.06,2.3.2(4) row 9 p.20
 P4,cefapirin,milk_product,tolerance,0.06,2.3.2(4) row 9 p.20
 P4,cefapirin,poultry_meat,tolerance,0.01,2.3.2(4) row 9 p.20
+P4,cefatrizine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefazedone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefazolin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefbuperazone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefcapene,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefdinir,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefditoren,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefepime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefetamet,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefiderocol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefixime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefmenoxime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefmetazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefminox,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefodizime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefonicid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefoperazone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ceforanide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefoselis,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefotaxime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefotetan,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefotiam,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefovecin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefoxitin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefozopran,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefpiramide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefpirome,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefpodoxime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefprozil,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefquinome,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefradine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefroxadine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefsulodin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ceftaroline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ceftazidime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefteram pivoxil,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ceftezole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ceftibuten,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ceftiofur,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,ceftiofur,meat,tolerance,1.0,2.3.2(4) row 8 p.20
 P4,ceftiofur,milk,tolerance,0.1,2.3.2(4) row 8 p.20
 P4,ceftiofur,milk_product,tolerance,0.1,2.3.2(4) row 8 p.20
+P4,ceftizoxime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ceftobiprole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ceftolozane,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ceftriaxone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cefuroxime,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,cethromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,chloramphenicol,eggs,prohibited,0.0003,2.3.2(2) (prohibited)
 P4,chloramphenicol,fish,prohibited,0.0003,2.3.2(2) (prohibited)
-P4,chloramphenicol,honey,prohibited,0.0003,2.3.2(3) (MRPL)
+P4,chloramphenicol,honey,prohibited,0.0003,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,chloramphenicol,meat,prohibited,0.0003,2.3.2(2) (prohibited)
 P4,chloramphenicol,milk,prohibited,0.0003,2.3.2(2) (prohibited)
 P4,chloramphenicol,milk_product,prohibited,0.0003,2.3.2(2) (prohibited)
@@ -1325,13 +1796,15 @@ P4,chlorpromazine,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,chlorpromazine,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,chlorpromazine,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
 P4,chlortetracycline,eggs,tolerance,0.4,2.3.2(4) row 7 p.19
-P4,chlortetracycline,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,chlortetracycline,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,chlortetracycline,meat,tolerance,0.2,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P4,chlortetracycline,milk,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P4,chlortetracycline,milk_product,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P4,chlortetracycline,poultry_meat,tolerance,0.2,2.3.2(4) row 7 p.19
 P4,chlortetracycline,shrimp_prawn,tolerance,0.2,2.3.2(4) row 7 p.19
-P4,ciprofloxacin,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,cinoxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ciprofloxacin,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
+P4,clarithromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,clenbuterol,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,clenbuterol,fish,prohibited,0.001,2.3.2(2) (prohibited)
 P4,clenbuterol,meat,prohibited,0.001,2.3.2(2) (prohibited)
@@ -1339,13 +1812,18 @@ P4,clenbuterol,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,clenbuterol,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,clenbuterol,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,clenbuterol,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
-P4,clopidol,fish,tolerance,0.01,2.3.2(4) row 10 p.20
+P4,clindamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,clofazimine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,clofoctol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,clometocillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,clomocycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,clopidol,meat,tolerance,0.01,2.3.2(4) row 10 p.20
 P4,clopidol,poultry_meat,tolerance,0.01,2.3.2(4) row 10 p.20
 P4,closantel,meat,tolerance,1.0,2.3.2(4) row 11 p.20
 P4,closantel,milk,tolerance,0.045,2.3.2(4) row 11 p.20
 P4,closantel,milk_product,tolerance,0.045,2.3.2(4) row 11 p.20
 P4,cloxacillin,fish,tolerance,0.01,2.3.2(4) row 6 p.19
+P4,cloxacillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,cloxacillin,meat,tolerance,0.01,2.3.2(4) row 6 p.19
 P4,cloxacillin,milk,tolerance,0.03,2.3.2(4) row 6 p.19
 P4,cloxacillin,milk_product,tolerance,0.03,2.3.2(4) row 6 p.19
@@ -1353,6 +1831,7 @@ P4,cloxacillin,poultry_meat,tolerance,0.01,2.3.2(4) row 6 p.19
 P4,cloxacillin,shrimp_prawn,tolerance,0.01,2.3.2(4) row 6 p.19
 P4,colistin,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,colistin,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P4,colistin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,colistin,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,colistin,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,colistin,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
@@ -1365,10 +1844,22 @@ P4,crystal violet,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,crystal violet,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,crystal violet,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,crystal violet,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P4,cycloserine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,dalbavancin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,danofloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,danofloxacin,meat,tolerance,0.05,2.3.2(4) row 14 p.20
 P4,danofloxacin,poultry_meat,tolerance,0.1,2.3.2(4) row 14 p.20
+P4,dapsone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,daptomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,delafloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,delamanid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,demeclocycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,dibekacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,dicloxacillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,difloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,dihydrostreptomycin,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,dihydrostreptomycin,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P4,dihydrostreptomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,dihydrostreptomycin,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,dihydrostreptomycin,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,dihydrostreptomycin,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
@@ -1376,6 +1867,7 @@ P4,dihydrostreptomycin,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,dihydrostreptomycin,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
 P4,dimetridazole,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,dimetridazole,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P4,dimetridazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,dimetridazole,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,dimetridazole,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,dimetridazole,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
@@ -1384,59 +1876,112 @@ P4,dimetridazole,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
 P4,diminazene,meat,tolerance,0.5,2.3.2(4) row 16 p.21
 P4,diminazene,milk,tolerance,0.15,2.3.2(4) row 16 p.21
 P4,diminazene,milk_product,tolerance,0.15,2.3.2(4) row 16 p.21
+P4,dirithromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,doramectin,meat,tolerance,0.005,2.3.2(4) row 15 p.21
 P4,doramectin,milk,tolerance,0.015,2.3.2(4) row 15 p.21
 P4,doramectin,milk_product,tolerance,0.015,2.3.2(4) row 15 p.21
-P4,enrofloxacin,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,doripenem,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,doxycycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,enoxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,enramycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,enrofloxacin,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
+P4,epicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,eravacycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ertapenem,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,erythromycin,eggs,tolerance,0.05,2.3.2(4) row 17 p.21
-P4,erythromycin,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,erythromycin,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,erythromycin,poultry_meat,tolerance,0.1,2.3.2(4) row 17 p.21
+P4,ethambutol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ethionamide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,faropenem,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,febantel,meat,tolerance,0.1,2.3.2(4) row 20 p.21; 2.3.2(4) row 20 p.22
 P4,febantel,milk,tolerance,0.1,2.3.2(4) row 20 p.21; 2.3.2(4) row 20 p.22
 P4,febantel,milk_product,tolerance,0.1,2.3.2(4) row 20 p.21; 2.3.2(4) row 20 p.22
+P4,fidaxomicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,flavophospholipol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,fleroxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,flomoxef,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,florfenicol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,flucloxacillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,flumequine,fish,tolerance,0.5,2.3.2(4) row 18 p.21
+P4,flumequine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,flumequine,meat,tolerance,0.5,2.3.2(4) row 18 p.21
 P4,flumequine,poultry_meat,tolerance,0.5,2.3.2(4) row 18 p.21
-P4,flunixin,fish,tolerance,0.01,2.3.2(4) row 19 p.21
 P4,flunixin,meat,tolerance,0.01,2.3.2(4) row 19 p.21
 P4,flunixin,milk,tolerance,0.01,2.3.2(4) row 19 p.21
 P4,flunixin,milk_product,tolerance,0.01,2.3.2(4) row 19 p.21
 P4,flunixin,poultry_meat,tolerance,0.01,2.3.2(4) row 19 p.21
+P4,flurithromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,formosulfathiazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,fosfomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,framycetin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,furaltadone,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,furaltadone,fish,prohibited,0.001,2.3.2(2) (prohibited)
-P4,furaltadone,honey,prohibited,0.001,2.3.2(3) (MRPL)
+P4,furaltadone,honey,prohibited,0.001,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,furaltadone,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,furaltadone,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,furaltadone,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,furaltadone,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,furaltadone,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P4,furazidine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,furazolidone,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,furazolidone,fish,prohibited,0.001,2.3.2(2) (prohibited)
-P4,furazolidone,honey,prohibited,0.001,2.3.2(3) (MRPL)
+P4,furazolidone,honey,prohibited,0.001,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,furazolidone,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,furazolidone,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,furazolidone,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,furazolidone,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,furazolidone,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P4,fusidic acid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,gamithromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,garenoxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,gatifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,gemifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,gentamicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,gentamicin,meat,tolerance,0.1,2.3.2(4) row 21 p.22
 P4,gentamicin,milk,tolerance,0.2,2.3.2(4) row 21 p.22
 P4,gentamicin,milk_product,tolerance,0.2,2.3.2(4) row 21 p.22
+P4,grepafloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,halquinol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,hetacillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ibafloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,iclaprim,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,imipenem,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,ipronidazole,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,ipronidazole,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P4,ipronidazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,ipronidazole,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,ipronidazole,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,ipronidazole,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,ipronidazole,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,ipronidazole,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P4,isepamicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,isoniazid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,ivermectin,meat,tolerance,0.015,2.3.2(4) row 22 p.22
 P4,ivermectin,milk,tolerance,0.01,2.3.2(4) row 22 p.22
 P4,ivermectin,milk_product,tolerance,0.01,2.3.2(4) row 22 p.22
+P4,josamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,kanamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,kitasamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,laidlomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,lasalocid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,lascufloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,latamoxef,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,lefamulin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,levamisole,meat,tolerance,0.01,2.3.2(4) row 24 p.22; 2.3.2(4) row 24 p.23
 P4,levamisole,poultry_meat,tolerance,0.01,2.3.2(4) row 24 p.23
+P4,levofloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,levonadifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,lincomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,lincomycin,meat,tolerance,0.1,2.3.2(4) row 23 p.22
 P4,lincomycin,milk,tolerance,0.15,2.3.2(4) row 23 p.22
 P4,lincomycin,milk_product,tolerance,0.15,2.3.2(4) row 23 p.22
 P4,lincomycin,poultry_meat,tolerance,0.1,2.3.2(4) row 23 p.22
+P4,linezolid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,lomefloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,loracarbef,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,lymecycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,maduramicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,malachite green,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,malachite green,fish,prohibited,0.001,2.3.2(2) (prohibited)
 P4,malachite green,meat,prohibited,0.001,2.3.2(2) (prohibited)
@@ -1444,27 +1989,54 @@ P4,malachite green,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,malachite green,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,malachite green,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,malachite green,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P4,marbofloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,mecillinam,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,meloxicam,meat,tolerance,0.02,2.3.2(4) row 27 p.24
 P4,meloxicam,milk,tolerance,0.015,2.3.2(4) row 27 p.24
 P4,meloxicam,milk_product,tolerance,0.015,2.3.2(4) row 27 p.24
+P4,meropenem,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,metacycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,metampicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,methenamine hippurate,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,methenamine mandelate,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,meticillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,metronidazole,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,metronidazole,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P4,metronidazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,metronidazole,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,metronidazole,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,metronidazole,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,metronidazole,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,metronidazole,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P4,mezlocillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,micronomicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,midecamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,minocycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,miocamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,moenomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,monensin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,monensin,meat,tolerance,0.01,2.3.2(4) row 25 p.23
 P4,monensin,milk,tolerance,0.002,2.3.2(4) row 25 p.23
 P4,monensin,milk_product,tolerance,0.002,2.3.2(4) row 25 p.23
 P4,monensin,poultry_meat,tolerance,0.01,2.3.2(4) row 25 p.23
+P4,morinamide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,moxidectin,meat,tolerance,0.02,2.3.2(4) row 26 p.23; 2.3.2(4) row 26 p.24
+P4,moxifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,mupirocin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,nadifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,nafcillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,nalidixic acid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,narasin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,nemonoxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,neomycin,eggs,tolerance,0.5,2.3.2(4) row 28 p.24
+P4,neomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,neomycin,meat,tolerance,0.5,2.3.2(4) row 28 p.24
 P4,neomycin,milk,tolerance,1.5,2.3.2(4) row 28 p.24
 P4,neomycin,milk_product,tolerance,1.5,2.3.2(4) row 28 p.24
 P4,neomycin,poultry_meat,tolerance,0.5,2.3.2(4) row 28 p.24
+P4,netilmicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,nicarbazin,poultry_meat,tolerance,0.2,2.3.2(4) row 29 p.24
+P4,nifuroxazide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,nifursol,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nifursol,fish,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nifursol,honey,prohibited,0.001,2.3.2(3) (MRPL)
@@ -1473,9 +2045,12 @@ P4,nifursol,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nifursol,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nifursol,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nifursol,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P4,nifurtoinol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,nitarsone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,nitrofural,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,nitrofurantoin,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nitrofurantoin,fish,prohibited,0.001,2.3.2(2) (prohibited)
-P4,nitrofurantoin,honey,prohibited,0.001,2.3.2(3) (MRPL)
+P4,nitrofurantoin,honey,prohibited,0.001,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,nitrofurantoin,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nitrofurantoin,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nitrofurantoin,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
@@ -1483,51 +2058,115 @@ P4,nitrofurantoin,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nitrofurantoin,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nitrofurazone,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nitrofurazone,fish,prohibited,0.001,2.3.2(2) (prohibited)
-P4,nitrofurazone,honey,prohibited,0.001,2.3.2(3) (MRPL)
+P4,nitrofurazone,honey,prohibited,0.001,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,nitrofurazone,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nitrofurazone,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nitrofurazone,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nitrofurazone,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,nitrofurazone,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P4,nitroxoline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,norfloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,novobiocin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ofloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,olaquindox,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,oleandomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,omadacycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,orbifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,oritavancin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ormetoprim,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ornidazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,oxacillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,oxolinic acid,fish,tolerance,0.3,2.3.2(4) row 50 (tolerance)
+P4,oxolinic acid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,oxolinic acid,shrimp_prawn,tolerance,0.3,2.3.2(4) row 50 (tolerance)
-P4,oxybendazole,fish,tolerance,0.01,2.3.2(4) row 30 p.24
 P4,oxybendazole,meat,tolerance,0.01,2.3.2(4) row 30 p.24
 P4,oxybendazole,poultry_meat,tolerance,0.01,2.3.2(4) row 30 p.24
-P4,oxyclozanide,fish,tolerance,0.01,2.3.2(4) row 31 p.24
 P4,oxyclozanide,meat,tolerance,0.01,2.3.2(4) row 31 p.24
 P4,oxyclozanide,milk,tolerance,0.01,2.3.2(4) row 31 p.24
 P4,oxyclozanide,milk_product,tolerance,0.01,2.3.2(4) row 31 p.24
 P4,oxyclozanide,poultry_meat,tolerance,0.01,2.3.2(4) row 31 p.24
 P4,oxytetracycline,eggs,tolerance,0.4,2.3.2(4) row 7 p.19
 P4,oxytetracycline,fish,tolerance,0.2,2.3.2(4) row 7 p.20
-P4,oxytetracycline,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,oxytetracycline,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,oxytetracycline,meat,tolerance,0.2,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P4,oxytetracycline,milk,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P4,oxytetracycline,milk_product,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P4,oxytetracycline,poultry_meat,tolerance,0.2,2.3.2(4) row 7 p.19
 P4,oxytetracycline,shrimp_prawn,tolerance,0.2,2.3.2(4) row 7 p.19
-P4,parbendazole,fish,tolerance,0.01,2.3.2(4) row 32 p.24
+P4,ozenoxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,panipenem,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,parbendazole,meat,tolerance,0.01,2.3.2(4) row 32 p.24
 P4,parbendazole,milk,tolerance,0.01,2.3.2(4) row 32 p.24
 P4,parbendazole,milk_product,tolerance,0.01,2.3.2(4) row 32 p.24
 P4,parbendazole,poultry_meat,tolerance,0.01,2.3.2(4) row 32 p.24
+P4,paromomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,pazufloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,pefloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,penamecillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,penethamate hydriodide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,penimepicycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,pheneticillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,phenoxymethylpenicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,phthalylsulfathiazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,pipemidic acid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,piperacillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,pirlimycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,piromidic acid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,pivampicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,pivmecillinam,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,plazomicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,polymyxin b,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,pradofloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,praziquantel,fish,tolerance,0.05,2.3.2(4) row 33 p.25
 P4,praziquantel,meat,tolerance,0.01,2.3.2(4) row 33 p.25
 P4,praziquantel,poultry_meat,tolerance,0.01,2.3.2(4) row 33 p.25
 P4,praziquantel,shrimp_prawn,tolerance,0.05,2.3.2(4) row 33 p.25
+P4,pretomanid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,pristinamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,procaine benzylpenicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,propicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,protionamide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,prulifloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,pyrazinamide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,pyrimethamine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,radezolid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ramoplanin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,retapamulin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ribostamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,rifabutin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,rifampicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,rifamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,rifapentine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,rifaximin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,rokitamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,rolitetracycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,ronidazole,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,ronidazole,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P4,ronidazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,ronidazole,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,ronidazole,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,ronidazole,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,ronidazole,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,ronidazole,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P4,rosoxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,roxarsone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,roxithromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,rufloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,salinomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,sarecycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,secnidazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,semduramicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,sisomicin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,sitafloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,sodium aminosalicylate,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,sparfloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,spectinomycin,eggs,tolerance,2.0,2.3.2(4) row 35 p.25
+P4,spectinomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,spectinomycin,meat,tolerance,0.5,2.3.2(4) row 35 p.25
 P4,spectinomycin,milk,tolerance,0.2,2.3.2(4) row 35 p.25
 P4,spectinomycin,milk_product,tolerance,0.2,2.3.2(4) row 35 p.25
 P4,spectinomycin,poultry_meat,tolerance,0.5,2.3.2(4) row 35 p.25
+P4,spiramycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,steroids,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,steroids,fish,prohibited,0.001,2.3.2(2) (prohibited)
 P4,steroids,meat,prohibited,0.001,2.3.2(2) (prohibited)
@@ -1542,112 +2181,147 @@ P4,stilbenes,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,stilbenes,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,stilbenes,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,stilbenes,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P4,streptoduocin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,streptomycin,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,streptomycin,fish,prohibited,0.001,2.3.2(2) (prohibited)
-P4,streptomycin,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,streptomycin,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,streptomycin,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,streptomycin,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,streptomycin,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,streptomycin,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,streptomycin,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P4,sulbenicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,sulfabenzamide,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P4,sulfachlorpyridazine,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P4,sulfaclozine,fish,tolerance,0.01,2.3.2(4) row 40 p.26
+P4,sulfachlorpyridazine,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,sulfaclozine,honey,prohibited,0.01,2.3.2(3) (MRPL)
 P4,sulfaclozine,meat,tolerance,0.01,2.3.2(4) row 40 p.26
 P4,sulfaclozine,milk,tolerance,0.01,2.3.2(4) row 40 p.26
 P4,sulfaclozine,milk_product,tolerance,0.01,2.3.2(4) row 40 p.26
 P4,sulfaclozine,poultry_meat,tolerance,0.01,2.3.2(4) row 40 p.26
 P4,sulfadiazine,fish,tolerance,0.01,2.3.2(4) row 36 p.25
-P4,sulfadiazine,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,sulfadiazine,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,sulfadiazine,meat,tolerance,0.01,2.3.2(4) row 36 p.25
 P4,sulfadiazine,milk,tolerance,0.01,2.3.2(4) row 36 p.25
 P4,sulfadiazine,milk_product,tolerance,0.01,2.3.2(4) row 36 p.25
 P4,sulfadiazine,poultry_meat,tolerance,0.01,2.3.2(4) row 36 p.25
 P4,sulfadiazine,shrimp_prawn,tolerance,0.01,2.3.2(4) row 36 p.25
-P4,sulfadimethoxine,fish,tolerance,0.01,2.3.2(4) row 42 p.26
-P4,sulfadimethoxine,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,sulfadimethoxine,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,sulfadimethoxine,meat,tolerance,0.01,2.3.2(4) row 42 p.26
 P4,sulfadimethoxine,milk,tolerance,0.01,2.3.2(4) row 42 p.26
 P4,sulfadimethoxine,milk_product,tolerance,0.01,2.3.2(4) row 42 p.26
 P4,sulfadimethoxine,poultry_meat,tolerance,0.01,2.3.2(4) row 42 p.26
+P4,sulfadimidine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,sulfadoxine,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P4,sulfafurazole,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,sulfafurazole,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
+P4,sulfaguanidin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,sulfaguanidine,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P4,sulfamerazine,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P4,sulfamethazine,fish,tolerance,0.01,2.3.2(4) row 41 p.26
-P4,sulfamethazine,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,sulfaisodimidine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,sulfalene,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,sulfamazone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,sulfamerazine,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
+P4,sulfamethazine,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,sulfamethazine,meat,tolerance,0.01,2.3.2(4) row 39 p.25; 2.3.2(4) row 39 p.26; 2.3.2(4) row 41 p.26
 P4,sulfamethazine,milk,tolerance,0.025,2.3.2(4) row 39 p.25
 P4,sulfamethazine,milk_product,tolerance,0.025,2.3.2(4) row 39 p.25
 P4,sulfamethazine,poultry_meat,tolerance,0.01,2.3.2(4) row 39 p.25; 2.3.2(4) row 39 p.26; 2.3.2(4) row 41 p.26
-P4,sulfamethizole,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,sulfamethizole,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,sulfamethoxazole,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,sulfamethoxazole,fish,prohibited,0.001,2.3.2(2) (prohibited)
-P4,sulfamethoxazole,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,sulfamethoxazole,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,sulfamethoxazole,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,sulfamethoxazole,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,sulfamethoxazole,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,sulfamethoxazole,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,sulfamethoxazole,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
-P4,sulfamethoxypyridazine,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P4,sulfamoxole,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,sulfamethoxypyridazine,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
+P4,sulfametomidine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,sulfametoxydiazine,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,sulfametrole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,sulfamoxole,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,sulfanilamide,fish,tolerance,0.01,2.3.2(4) row 37 p.25
-P4,sulfanilamide,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,sulfanilamide,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,sulfanilamide,meat,tolerance,0.01,2.3.2(4) row 37 p.25
 P4,sulfanilamide,milk,tolerance,0.01,2.3.2(4) row 37 p.25
 P4,sulfanilamide,milk_product,tolerance,0.01,2.3.2(4) row 37 p.25
 P4,sulfanilamide,poultry_meat,tolerance,0.01,2.3.2(4) row 37 p.25
 P4,sulfanilamide,shrimp_prawn,tolerance,0.01,2.3.2(4) row 37 p.25
-P4,sulfapyridine,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P4,sulfaquinoxaline,fish,tolerance,0.01,2.3.2(4) row 38 p.25
-P4,sulfaquinoxaline,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,sulfaperin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,sulfaphenazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,sulfapyridine,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
+P4,sulfaquinoxaline,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,sulfaquinoxaline,meat,tolerance,0.01,2.3.2(4) row 38 p.25
 P4,sulfaquinoxaline,milk,tolerance,0.01,2.3.2(4) row 38 p.25
 P4,sulfaquinoxaline,milk_product,tolerance,0.01,2.3.2(4) row 38 p.25
 P4,sulfaquinoxaline,poultry_meat,tolerance,0.01,2.3.2(4) row 38 p.25
-P4,sulfathiazole,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,sulfathiazole,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
+P4,sulfathiourea,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,sultamicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,talampicillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,tedizolid,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,teicoplanin,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,teicoplanin,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P4,teicoplanin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,teicoplanin,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,teicoplanin,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,teicoplanin,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,teicoplanin,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,teicoplanin,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
+P4,telavancin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,telithromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,temafloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,temocillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,terizidone,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,tetracycline,eggs,tolerance,0.4,2.3.2(4) row 7 p.19
-P4,tetracycline,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,tetracycline,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,tetracycline,meat,tolerance,0.2,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P4,tetracycline,milk,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P4,tetracycline,milk_product,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P4,tetracycline,poultry_meat,tolerance,0.2,2.3.2(4) row 7 p.19
 P4,tetracycline,shrimp_prawn,tolerance,0.2,2.3.2(4) row 7 p.19
+P4,tetroxoprim,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,thiabendazole,meat,tolerance,0.1,2.3.2(4) row 43 p.26
 P4,thiabendazole,milk,tolerance,0.1,2.3.2(4) row 43 p.26
 P4,thiabendazole,milk_product,tolerance,0.1,2.3.2(4) row 43 p.26
+P4,thiamphenicol,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,tiamulin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,ticarcillin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,tigecycline,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,tildipirosin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,tilmicosin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,tinidazole,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,tiocarlide,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,tobramycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,triclabendazole,meat,tolerance,0.1,2.3.2(4) row 44 p.26
 P4,triclabendazole,milk,tolerance,0.01,2.3.2(4) row 44 p.26
 P4,triclabendazole,milk_product,tolerance,0.01,2.3.2(4) row 44 p.26
-P4,trimethoprim,fish,tolerance,0.01,2.3.2(4) row 45 (tolerance); 2.3.2(4) row 45 p.26
+P4,trimethoprim,fish,tolerance,0.05,2.3.2(4) row 45 (tolerance)
+P4,trimethoprim,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,trimethoprim,meat,tolerance,0.01,2.3.2(4) row 45 p.26
 P4,trimethoprim,milk,tolerance,0.05,2.3.2(4) row 45 p.26
 P4,trimethoprim,milk_product,tolerance,0.05,2.3.2(4) row 45 p.26
 P4,trimethoprim,poultry_meat,tolerance,0.01,2.3.2(4) row 45 p.26
 P4,trimethoprim,shrimp_prawn,tolerance,0.05,2.3.2(4) row 45 (tolerance)
+P4,troleandomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,trovafloxacin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,tulathromycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,tylosin,eggs,tolerance,0.3,2.3.2(4) row 46 p.27
-P4,tylosin,honey,prohibited,0.01,2.3.2(3) (MRPL)
+P4,tylosin,honey,prohibited,0.01,2.3.2(3) (MRPL); 2.3.2(3) (use not permitted in honey production)
 P4,tylosin,meat,tolerance,0.1,2.3.2(4) row 46 p.26; 2.3.2(4) row 46 p.27
 P4,tylosin,milk,tolerance,0.1,2.3.2(4) row 46 p.26
 P4,tylosin,milk_product,tolerance,0.1,2.3.2(4) row 46 p.26
 P4,tylosin,poultry_meat,tolerance,0.1,2.3.2(4) row 46 p.27
+P4,tylvalosin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
+P4,valnemulin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,vancomycin,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P4,vancomycin,fish,prohibited,0.001,2.3.2(2) (prohibited)
+P4,vancomycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,vancomycin,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,vancomycin,milk,prohibited,0.001,2.3.2(2) (prohibited)
 P4,vancomycin,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P4,vancomycin,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P4,vancomycin,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
 P4,virginiamycin,eggs,tolerance,0.01,2.3.2(4) row 47 p.27
+P4,virginiamycin,honey,prohibited,,2.3.2(3) (use not permitted in honey production)
 P4,virginiamycin,poultry_meat,tolerance,0.01,2.3.2(4) row 47 p.27
-P4,xylazine,fish,tolerance,0.01,2.3.2(4) row 48 p.27
 P4,xylazine,meat,tolerance,0.01,2.3.2(4) row 48 p.27
 P4,xylazine,poultry_meat,tolerance,0.01,2.3.2(4) row 48 p.27

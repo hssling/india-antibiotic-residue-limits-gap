@@ -98,7 +98,7 @@ def fig_prisma():
 
 def fig_forest():
     S, R = an.load()
-    _, A = an.study_estimates(R)
+    A = an.study_estimates(R)
     meta = pd.read_csv(os.path.join(REPO, "data_local", "outputs", "meta_by_food.csv"))
     foods = [f for f in ["milk", "poultry_meat", "eggs", "honey", "meat", "fish", "shrimp_prawn"] if f in set(A["food"])]
     rows = []
@@ -112,14 +112,19 @@ def fig_forest():
     yt, yl = [], []
     for i, (kind, f, r) in enumerate(rows):
         yt.append(-i)
-        yl.append(FOOD_LABEL[f] if kind == "head" else ("Pooled (random effects)" if kind == "pooled"
-                                                         else f"{r['record_id']}  (n={int(r['n_tested'])})"))
-    for ax, (meas, col, colr) in zip(axes, [("positive", "n_positive", BLUE), ("above_limit", "n_above_limit", ORANGE)]):
+        has_pool = ((meta["food"] == f) & (meta["measure"] == "positive")).any()
+        yl.append(FOOD_LABEL[f] if kind == "head" else (("Pooled (random effects)" if has_pool else "Not pooled (fewer than 3 studies)")
+                                                         if kind == "pooled" else f"{r['record_id']}  (n={int(r['n_tested'])})"))
+    EXC = "above_authors_benchmark_confirmatory"
+    for ax, (meas, col, colr) in zip(axes, [("positive", "n_positive", BLUE), (EXC, "n_above_limit", ORANGE)]):
         y = 0
         for kind, f, r in rows:
             if kind == "head":
                 pass
             elif kind == "study":
+                if meas == EXC and r["method_type"] != "confirmatory":      # D10: exceedance from confirmatory methods only
+                    y += 1
+                    continue
                 if pd.notna(r[col]) and r["n_tested"] > 0:
                     k, n = int(r[col]), int(r["n_tested"])
                     lo, hi = proportion_confint(k, n, method="beta")
@@ -141,7 +146,8 @@ def fig_forest():
         for sp in ("top", "right", "left"):
             ax.spines[sp].set_visible(False)
         ax.tick_params(axis="y", length=0)
-        ax.set_title({"positive": "Samples positive", "above_limit": "Samples above the limit used by the study"}[meas],
+        ax.set_title({"positive": "Samples positive (any method)",
+                      EXC: "Above the authors' benchmark (confirmatory methods)"}[meas],
                      fontsize=7.5, color=INK, loc="left")
     axes[0].set_yticks(yt)
     axes[0].set_yticklabels(yl, fontsize=6)

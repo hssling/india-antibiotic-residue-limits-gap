@@ -38,28 +38,38 @@ def to_ugkg(v, unit):
 
 
 def a1_responsiveness(G, L):
-    pre = G[(G["evidence_type"] != "export_evidence") & G["period"].isin(["P1", "P2"])]
+    """Pairs detected in samples taken before the 2024 amendment (certain or uncertain P0-P2): status in each period."""
+    PER = ("P1a", "P1b", "P2", "P3", "P4")
+    pre = G[(G["evidence_type"] != "export_evidence") & G["period"].isin(["P0", "P1a", "P1b", "P2"])]
     look = L.set_index(["period", "drug_inn", "food_cat"])["status"].to_dict()
     rows = []
     for (d, f), g in pre.groupby(["drug_inn", "food"]):
-        st = {p: look.get((p, d, f), "not listed") for p in ("P1", "P2", "P3", "P4")}
+        ld = g["lookup_drug"].iloc[0]                                   # D10: class pairs via a member drug
+        st = {p: look.get((p, ld, f), "not listed") for p in PER}
         at = sorted(set(g["status"]))
-        had_limit = "tolerance" in at or st["P2"] == "tolerance"
         now = st["P4"]
-        if had_limit and now == "not listed":
+        had_limit = "tolerance" in at or st["P2"] == "tolerance"
+        if f == "honey" and now == "prohibited" and had_limit:
+            traj = "honey: use prohibited from 2025 (MRPL 5 -> 10 ug/kg)"
+        elif had_limit and now == "not listed":
             traj = "coverage lost"
+        elif set(at) <= {"pre-regulation (P0)"}:
+            traj = "pre-regulation (P0) -> now " + now
         elif "not listed" in at and now in ("tolerance", "prohibited"):
             traj = "closed by " + ("prohibition" if now == "prohibited" else "tolerance limit")
         elif "not listed" in at and now == "not listed":
             traj = "still not listed"
-        elif at == ["prohibited_processing_units"] and now == "not listed":
+        elif set(at) <= {"prohibited_processing_units", "pre-regulation (P0)"} and now == "not listed":
             traj = "processing-unit ban lapsed, now not listed"
         elif now == "prohibited" and "tolerance" in at:
-            traj = "tightened to prohibition"
+            traj = "tolerance replaced by prohibition"
         else:
             traj = "unchanged (" + now + ")"
         rows.append({"drug_inn": d, "food": f, "studies_detecting": g["record_id"].nunique(),
-                     "status_at_sampling": "/".join(at), **{f"status_{p}": st[p] for p in st}, "trajectory": traj,
+                     "studies": ";".join(sorted(set(g["record_id"]))),
+                     "any_period_uncertain": bool(g["period_uncertain"].any()),
+                     "integrity_flagged_only": bool(g["integrity_flagged"].all()),
+                     "status_at_sampling": "/".join(at), **{"status_" + p: st[p] for p in PER}, "trajectory": traj,
                      "who_category": g["who_category"].iloc[0]})
     T = pd.DataFrame(rows).sort_values(["trajectory", "studies_detecting"], ascending=[True, False])
     T.to_csv(os.path.join(OUT, "A1_responsiveness.csv"), index=False)
@@ -74,10 +84,12 @@ def a2_benchmarks(R, G, L):
           & (R["evidence_type"] != "export_evidence")].copy()
     d["max_ugkg"] = [to_ugkg(v, u) for v, u in zip(d["conc_max"], d["conc_unit"])]
     d = d[d["max_ugkg"].notna() & (d["max_ugkg"] > 0)]
+    # D10: one pair per study x drug x food (maximum over subgroups/tissues), evaluated in each possible period
+    d = d.sort_values("max_ugkg", ascending=False).drop_duplicates(["record_id", "drug_inn", "food"])
     rows = []
     for _, r in d.iterrows():
-        for p in an.periods(r["sampling_period_assigned"]):
-            fs = look.get((p, r["drug_inn"], r["food"]))
+        for p in an.periods(r["periods"]):
+            fs = look.get((p, r["drug_inn"], r["food"])) if p != "P0" else None
             f3 = look.get(("P3", r["drug_inn"], r["food"]))
             cc = cmp_.get((r["drug_inn"], r["food"]), {})
             b = {"fssai_at_sampling": fs["limit_mg_kg"] * 1000 if fs and pd.notna(fs["limit_mg_kg"]) else None,
@@ -86,16 +98,19 @@ def a2_benchmarks(R, G, L):
                  "eu": cc.get("eu_mrl") if pd.notna(cc.get("eu_mrl", np.nan)) else None}
             ex = {k: (None if v is None else bool(r["max_ugkg"] > v)) for k, v in b.items()}
             verdicts = {v for v in ex.values() if v is not None}
-            rows.append({"record_id": r["record_id"], "row_id": r["row_id"], "drug_inn": r["drug_inn"], "food": r["food"],
-                         "period": p, "max_ugkg": r["max_ugkg"], **{f"limit_{k}": v for k, v in b.items()},
-                         **{f"exceeds_{k}": v for k, v in ex.items()},
+            rows.append({"record_id": r["record_id"], "drug_inn": r["drug_inn"], "food": r["food"], "period": p,
+                         "period_uncertain": not bool(r["period_certain"]), "max_ugkg": r["max_ugkg"],
+                         **{"limit_" + k: v for k, v in b.items()}, **{"exceeds_" + k: v for k, v in ex.items()},
                          "benchmark_dependent": len(verdicts) > 1})
-    A = pd.DataFrame(rows).drop_duplicates(["record_id", "drug_inn", "food", "period", "max_ugkg"])
+    A = pd.DataFrame(rows)
     A.to_csv(os.path.join(OUT, "A2_benchmarks.csv"), index=False)
-    summ = {"pairs": len(A), "benchmark_dependent": int(A["benchmark_dependent"].sum())}
+    prim = A[~A["period_uncertain"]]
+    summ = {"pairs_certain_period": len(prim), "pairs_all": len(A),
+            "benchmark_dependent_certain": int(prim["benchmark_dependent"].sum()),
+            "note": "EU enrofloxacin MRL is the sum of enrofloxacin and ciprofloxacin; lowest tissue limit within a food"}
     for k in ("fssai_at_sampling", "fssai_P3", "codex", "eu"):
-        has = A[f"limit_{k}"].notna()
-        summ[k] = {"pairs_with_benchmark": int(has.sum()), "max_exceeds": int(A.loc[has, f"exceeds_{k}"].sum())}
+        has = prim["limit_" + k].notna()
+        summ[k] = {"pairs_with_benchmark": int(has.sum()), "max_exceeds": int(prim.loc[has, "exceeds_" + k].sum())}
     return A, summ
 
 
@@ -140,27 +155,34 @@ def metareg(df, cols):
 
 
 def a3_metaregression(S, A):
-    q = S.set_index("record_id")
-    qcols = [c for c in S.columns if re.match(r"Q\d_rating", c)]
-    score = (S[qcols] == "yes").sum(axis=1)
-    q["quality_score"] = score.to_numpy()
+    q = S.set_index("record_id").copy()
+    qcols = [c for c in S.columns if re.match(r"Q[0-9]_rating", c)]
+    q["quality_score"] = (q[qcols] == "yes").sum(axis=1)
     d = A.dropna(subset=["n_positive"]).copy()
     d = d[d["n_tested"] > 0]
     d["confirmatory"] = (d["method_type"] == "confirmatory").astype(int)
     d["milk"] = (d["food"] == "milk").astype(int)
-    d["period_P1"] = (d["period"] == "P1").astype(int)
     setting = d["record_id"].map(q["setting"]).fillna("").str.lower()
-    d["setting_retail"] = setting.str.contains("retail|market|shop|vendor").astype(int)
+    farm = setting.str.contains(r"farm|collection|producer|individual|apiar") & ~setting.str.contains(r"retail|market|shop|vendor|outlet")
+    retail = setting.str.contains(r"retail|market|shop|vendor|outlet|supermarket|booth")
+    d["setting_retail_vs_farm"] = np.where(retail & ~farm, 1, np.where(farm, 0, np.nan))
+    d["setting_mixed_vs_farm"] = np.where(~retail & ~farm, 1, np.where(farm, 0, np.nan))
+    per = d["record_id"].map(q["periods"])
+    cert = d["record_id"].map(q["period_certain"]).astype(bool)
+    d["period_early"] = np.where(cert & per.isin(["P0", "P1a", "P1b"]), 1, np.where(cert, 0, np.nan))
     d["arm_db"] = d["record_id"].str.startswith("R").astype(int)
     d["quality_score"] = d["record_id"].map(q["quality_score"]).astype(float)
     res = []
-    for c in ["confirmatory", "milk", "period_P1", "setting_retail", "arm_db", "quality_score"]:
-        if d[c].nunique() > 1:
-            for r in metareg(d, [c]):
+    for c in ["confirmatory", "milk", "period_early", "setting_retail_vs_farm", "setting_mixed_vs_farm", "arm_db", "quality_score"]:
+        dd = d.dropna(subset=[c])
+        if dd[c].nunique() > 1 and len(dd) >= 10:
+            for r in metareg(dd, [c]):
                 if r["term"] != "intercept":
                     res.append({"model": "univariable", **r})
-    if len(d) >= 30:
-        for r in metareg(d, ["confirmatory", "milk", "period_P1"]):
+    mv = ["confirmatory", "milk", "period_early"]
+    dd = d.dropna(subset=mv)
+    if len(dd) >= 10 * (len(mv) + 1):
+        for r in metareg(dd, mv):
             if r["term"] != "intercept":
                 res.append({"model": "multivariable", **r})
     M = pd.DataFrame(res)
@@ -193,23 +215,41 @@ def a4_panels(R):
                "rasff_by_substance_group": rasff["by_substance_group"], "rasff_notifications": rasff["notifications"]}
 
 
+RELATED = [{"R0033", "R0037", "R0070"}, {"C0487", "C0530"}, {"R0047", "R0051"}, {"R0036", "C0988"}]
+
+
+def evidence_sources(ids):
+    """Count related records (same group, possibly overlapping samples) as one evidence source."""
+    ids, n = set(ids), 0
+    for grp in RELATED:
+        if ids & grp:
+            n += 1
+            ids -= grp
+    return n + len(ids)
+
+
 def a5_priority(G, R, L):
     look = L.set_index(["period", "drug_inn", "food_cat"])["status"].to_dict()
-    dom = G[G["evidence_type"] != "export_evidence"]
+    dom = G[(G["evidence_type"] != "export_evidence") & (G["period"] != "P0")]
+    pr = R[an.truthy(R["use_prevalence"]) & (R["level"] == "drug") & R["drug_inn"].notna() & R["n_tested"].notna()
+           & R["n_positive"].notna() & (R["evidence_type"] != "export_evidence")]
     rows = []
-    d = R[(R["level"] == "drug") & R["drug_inn"].notna() & R["n_tested"].notna() & R["n_positive"].notna()
-          & (R["evidence_type"] != "export_evidence")]
     for (drug, food), g in dom.groupby(["drug_inn", "food"]):
-        k = g["record_id"].nunique()
-        gg = d[(d["drug_inn"] == drug) & (d["food"] == food)].groupby("record_id", as_index=False)[["n_positive", "n_tested"]].max()
-        p = an.pooled(gg, "n_positive", "n_tested") if len(gg) >= 2 else None
+        ids = sorted(set(g["record_id"]))
+        ids_clean = [i for i in ids if i not in an.INTEGRITY_FLAGGED]
+        gg = pr[(pr["drug_inn"] == drug) & (pr["food"] == food)].groupby("record_id", as_index=False)[["n_positive", "n_tested"]].sum()
+        p = an.pooled(gg, "n_positive", "n_tested", 2)
         cat = g["who_category"].iloc[0]
-        now = look.get(("P4", drug, food), "not listed")
+        now = look.get(("P4", g["lookup_drug"].iloc[0], food), "not listed")
+        src, src_clean = evidence_sources(ids), evidence_sources(ids_clean)
         rows.append({"drug_inn": drug, "food": food, "who_category": cat, "fssai_status_now": now,
-                     "studies_detecting": k, "pooled_detection": round(p["pooled"], 3) if p else None,
+                     "studies_detecting": len(ids), "evidence_sources": src,
+                     "evidence_sources_excl_integrity_flagged": src_clean, "studies": ";".join(ids),
+                     "pooled_detection": round(p["pooled"], 3) if p else None,
                      "pooled_lo": round(p["lo"], 3) if p else None, "pooled_hi": round(p["hi"], 3) if p else None,
-                     "priority_flag": bool(cat in ("HPCIA", "CIA") and k >= 2 and now in ("not listed", "prohibited"))})
-    T = pd.DataFrame(rows).sort_values(["priority_flag", "studies_detecting"], ascending=False)
+                     "pooled_k": p["k_studies"] if p else None,
+                     "priority_flag": bool(cat in ("HPCIA", "CIA") and src_clean >= 2 and now in ("not listed", "prohibited"))})
+    T = pd.DataFrame(rows).sort_values(["priority_flag", "evidence_sources"], ascending=False)
     T.to_csv(os.path.join(OUT, "A5_priority_matrix.csv"), index=False)
     return T
 
@@ -234,7 +274,7 @@ def main():
     G = an.gap_pairs(R, L)
     A1 = a1_responsiveness(G, L)
     A2, s2 = a2_benchmarks(R, G, L)
-    E, A = an.study_estimates(R)
+    A = an.study_estimates(R)
     M, k3 = a3_metaregression(S, A)
     P, s4 = a4_panels(R)
     T5 = a5_priority(G, R, L)

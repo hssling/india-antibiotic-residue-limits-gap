@@ -24,7 +24,7 @@ REPO = os.path.dirname(HERE)
 OUT = os.path.join(REPO, "data_local", "outputs", "figures")
 FOODS = [("milk", "Milk"), ("meat", "Meat"), ("poultry_meat", "Poultry\nmeat"), ("eggs", "Eggs"), ("fish", "Fish"),
          ("shrimp_prawn", "Shrimp/\nprawn"), ("honey", "Honey")]
-PERIODS = ["P1", "P2", "P3", "P4"]
+PERIODS = ["P1a", "P1b", "P2", "P3", "P4"]
 DRUGS = {  # WHO MIA 2024 category -> drugs (order within group by class)
     "HPCIA": ["enrofloxacin", "ciprofloxacin", "colistin"],
     "CIA": ["streptomycin", "gentamicin", "neomycin", "kanamycin", "erythromycin", "tylosin", "azithromycin"],
@@ -37,7 +37,7 @@ STYLE = {"tolerance": ("#257de0", "T", "white"), "prohibited": ("#f47230", "X", 
          "prohibited_processing_units": ("#00b894", "x", "black"), "not listed": ("#ececec", "", "#666666")}
 LABEL = {"tolerance": "Tolerance limit", "prohibited": "Prohibited (EMRL/MRPL)",
          "prohibited_processing_units": "Prohibited in seafood processing units (2011 text)", "not listed": "Not listed"}
-PERIOD_TXT = {"P1": "Aug 2011-\nJul 2018", "P2": "Jul 2018-\nMar 2025", "P3": "Apr 2025-\nNov 2026", "P4": "from\nDec 2026"}
+PERIOD_TXT = {"P1a": "Aug 2011-\nDec 2014", "P1b": "Dec 2014-\nJul 2018", "P2": "Jul 2018-\nMar 2025", "P3": "Apr 2025-\nNov 2026", "P4": "from\nDec 2026"}
 
 
 def main():

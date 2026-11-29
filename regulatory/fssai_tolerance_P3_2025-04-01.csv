@@ -6,7 +6,7 @@ serial,drug_as_printed,sub_drug,header,food_tissue,limit_value,limit_unit,page,c
 2,Amprolium,,Poultry,Kidney and Liver,1.0,mg/kg,18,,
 2,Amprolium,,Poultry,Egg,7.0,mg/kg,18,,
 2,Amprolium,,Poultry,Muscle,0.5,mg/kg,18,,
-3,Apramycin,,,All edible animal tissues except in fish Fats / derived from animal tissues / Milk,0.01,mg/kg,19,,
+3,Apramycin,,,All edible animal tissues except in fish Fats / derived from animal tissues / Milk,0.01,mg/kg,19,,Checked against 2024 Gazette p.19; stacked food list and 0.01 mg/kg match the printed cell.
 4,Albendazole,,Species not specified,Muscle,0.1,mg/kg,19,,
 4,Albendazole,,Species not specified,Liver,5.0,mg/kg,19,,
 4,Albendazole,,Species not specified,Kidney,5.0,mg/kg,19,,
@@ -32,24 +32,24 @@ serial,drug_as_printed,sub_drug,header,food_tissue,limit_value,limit_unit,page,c
 5,Amoxicillin,,Sheep,Muscle,0.05,mg/kg,19,repeated species x tissue entry as printed,
 6,Cloxacillin,,,All edible animal tissues / Fats derived from animal tissues,0.01,mg/kg,19,,
 6,Cloxacillin,,,Milk,0.03,mg/kg,19,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Cattle,Muscle,0.2,mg/kg,19,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Cattle,Liver,0.6,mg/kg,19,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Cattle,Kidney,1.2,mg/kg,19,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Cattle,Milk,0.1,mg/kg,19,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Cattle,Muscle,0.2,mg/kg,19,repeated species x tissue entry as printed,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Cattle,Giant prawn (Paeneusmonodon) (muscle),0.2,mg/kg,19,aquatic food listed under a terrestrial species heading as printed,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Pig,Muscle,0.2,mg/kg,19,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Pig,Liver,0.6,mg/kg,19,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Pig,Kidney,1.2,mg/kg,19,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Poultry,Muscle,0.2,mg/kg,19,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Poultry,Liver,0.6,mg/kg,19,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Poultry,Kidney,1.2,mg/kg,19,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Poultry,Eggs,0.4,mg/kg,19,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Sheep,Muscle,0.2,mg/kg,19,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Sheep,Liver,0.6,mg/kg,19,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Sheep,Kidney,1.2,mg/kg,20,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Sheep,Milk,0.1,mg/kg,20,,
-7,Chlortetracycline or / Oxytetracycline or / Tetracycline,Oxytetracycline,,Fish,0.2,mg/kg,20,,
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Cattle,Muscle,0.2,mg/kg,19,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Cattle,Liver,0.6,mg/kg,19,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Cattle,Kidney,1.2,mg/kg,19,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Cattle,Milk,0.1,mg/kg,19,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Cattle,Muscle,0.2,mg/kg,19,repeated species x tissue entry as printed,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Cattle,Giant prawn (Paeneusmonodon) (muscle),0.2,mg/kg,19,aquatic food listed under a terrestrial species heading as printed,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Pig,Muscle,0.2,mg/kg,19,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Pig,Liver,0.6,mg/kg,19,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Pig,Kidney,1.2,mg/kg,19,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Poultry,Muscle,0.2,mg/kg,19,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Poultry,Liver,0.6,mg/kg,19,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Poultry,Kidney,1.2,mg/kg,19,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Poultry,Eggs,0.4,mg/kg,19,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Sheep,Muscle,0.2,mg/kg,19,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Sheep,Liver,0.6,mg/kg,19,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Sheep,Kidney,1.2,mg/kg,20,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,,Sheep,Milk,0.1,mg/kg,20,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
+7,Chlortetracycline or / Oxytetracycline or / Tetracycline,Oxytetracycline,,Fish,0.2,mg/kg,20,,"Checked against 2024 Gazette pp.19-20; grouped drug names, repeated muscle line, and prawn entry under the cattle heading are as printed."
 8,Ceftiofur,,Cattle,Muscle,1.0,mg/kg,20,,
 8,Ceftiofur,,Cattle,Liver,2.0,mg/kg,20,,
 8,Ceftiofur,,Cattle,Kidney,6.0,mg/kg,20,,
@@ -334,8 +334,8 @@ serial,drug_as_printed,sub_drug,header,food_tissue,limit_value,limit_unit,page,c
 44,Triclabendazole,,Sheep,Kidney,0.2,mg/kg,26,,
 44,Triclabendazole,,Sheep,Fat or skin,0.1,mg/kg,26,,
 44,Triclabendazole,,Sheep,Milk (All ruminants),0.01,mg/kg,26,,
-45,Trimethoprim,,,All edible animal tissues except in fish / Fats derived from animal tissues,0.01,mg/kg,26,,
-45,Trimethoprim,,,Milk,0.05,mg/kg,26,,
+45,Trimethoprim,,,All edible animal tissues except in fish / Fats derived from animal tissues,0.01,mg/kg,26,Gazette splits fats into a separate (ii) line with no limit printed; do not assume the 0.01 mg/kg carries over.,Checked against 2024 Gazette p.26; milk (all ruminants) is 0.05 mg/kg. The fats line is blank; current combined CSV row is ambiguous.
+45,Trimethoprim,,,Milk,0.05,mg/kg,26,,Checked against 2024 Gazette p.26; milk (all ruminants) is 0.05 mg/kg. The fats line is blank; current combined CSV row is ambiguous.
 46,Tylosin,,Cattle,Muscle,0.1,mg/kg,26,,
 46,Tylosin,,Cattle,Liver,0.1,mg/kg,26,,
 46,Tylosin,,Cattle,Kidney,0.1,mg/kg,26,,

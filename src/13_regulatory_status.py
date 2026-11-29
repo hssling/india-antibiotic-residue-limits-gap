@@ -24,7 +24,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 REG = os.path.join(REPO, "regulatory")
 FOODS = ["milk", "milk_product", "meat", "poultry_meat", "eggs", "fish", "shrimp_prawn", "honey"]
-PERIODS = ["P1", "P2", "P3", "P4"]
+PERIODS = ["P1a", "P1b", "P2", "P3", "P4"]   # P0 (before 5 Aug 2011) predates these regulations (D10)
 
 ALIASES = {
     "sulphadiazine": ["sulfadiazine"], "sulfadiazine": ["sulfadiazine"], "sulphathiazole sodium": ["sulfathiazole"],
@@ -34,7 +34,7 @@ ALIASES = {
     "chlorpyridazine": ["sulfachlorpyridazine"], "dihydrostreptomycin streptomycin": ["dihydrostreptomycin", "streptomycin"],
     "chlortetracycline oxytetracycline tetracycline": ["chlortetracycline", "oxytetracycline", "tetracycline"],
     "pencillin g benzylpenicillin": ["benzylpenicillin"], "cephapirine": ["cefapirin"], "cephalexin": ["cefalexin"],
-    "cefphacetrile": ["cefacetrile"], "cefphactril": ["cefacetrile"], "cefquinone sulphate": ["cefquinome"],
+    "cefphacetrile": ["cefacetrile"], "cefphactril": ["cefacetrile"], "cefquinone": ["cefquinome"],
     "zinc bacitracin": ["bacitracin"], "tyvalosin tartrate": ["tylvalosin"], "salinomycicin": ["salinomycin"],
     "flavophospholipol flavomycin": ["bambermycin"], "tiamulin hydrogen fumarate": ["tiamulin"], "madramicin": ["maduramicin"],
 }
@@ -76,6 +76,7 @@ def foods_of(header, tissue):
         out |= {"milk", "milk_product"}
     if re.search(r"\begg", t):
         out.add("eggs")
+    t = t.replace("except in fish", "")                 # D10: the exclusion phrase must not re-add fish below
     if re.search(r"prawn|shrimp", t):
         out.add("shrimp_prawn")
     elif re.search(r"fish|fillet|trout", t) or re.search(r"finfish|trout|fish", h):
@@ -110,7 +111,8 @@ def list_rows():
     L = pd.read_csv(os.path.join(REG, "fssai_lists.csv"), dtype=str).fillna("")
     rows = []
     for _, r in L.iterrows():
-        p = r["period"].split(" ")[0].replace("P1h", "P1")
+        p0 = r["period"].split(" ")[0]
+        plist = {"P1": ["P1a", "P1b"], "P1h": ["P1b"]}.get(p0, [p0])   # D10: honey limits from 3 Dec 2014 (P1b) only
         scope = r["food_scope"].lower()
         if "honey" in scope:
             fs = {"honey"}
@@ -136,15 +138,16 @@ def list_rows():
                        "sulfonamides and metabolites": CLASS_MEMBERS["sulfonamides"],
                        "nitrofurans and metabolites": CLASS_MEMBERS["nitrofurans"]}.get(s, [s.split(" (")[0]])
         kind = "prohibited" if (r["kind"] in ("prohibited", "MRPL")) else "tolerance"
-        if p == "P1" and r["clause"] == "2.3.2(2)":
+        if p0 == "P1" and r["clause"] == "2.3.2(2)":
             kind = "prohibited_processing_units"          # 2011 text: use prohibited 'in any unit processing sea foods'
         val = float(r["limit_value"]) if r["limit_value"] else None
         if val is not None and r["limit_unit"] == "ug/kg":
             val = val / 1000
-        for f in fs:
-            for m in members:
-                rows.append({"period": p, "drug_inn": m, "food_cat": f, "status": kind, "limit_mg_kg": val,
-                             "basis": f"{r['clause']} ({r['kind']})"})
+        for p in plist:
+            for f in fs:
+                for m in members:
+                    rows.append({"period": p, "drug_inn": m, "food_cat": f, "status": kind, "limit_mg_kg": val,
+                                 "basis": f"{r['clause']} ({r['kind']})"})
     return rows
 
 
@@ -152,6 +155,13 @@ def main():
     rows = tolerance_rows(os.path.join(REG, "fssai_tolerance_P2_2018-07-20.csv"), ["P2"])
     rows += tolerance_rows(os.path.join(REG, "fssai_tolerance_P3_2025-04-01.csv"), ["P3", "P4"])
     rows += list_rows()
+    # D10: 2024 text - "the use of any antibiotic is not permitted during the honey production": every antibacterial in
+    # honey is prohibited in P3/P4 (the MRPL applies where listed; the MRPL rows sort first below)
+    W = pd.read_csv(os.path.join(REG, "who_mia_map.csv"))
+    for p in ("P3", "P4"):
+        for d in W["drug_inn"]:
+            rows.append({"period": p, "drug_inn": d, "food_cat": "honey", "status": "prohibited", "limit_mg_kg": None,
+                         "basis": "2.3.2(3) (use not permitted in honey production)"})
     A = pd.DataFrame(rows)
     # P4 omits clause (1): drop clause-(1) tolerance rows from P4 (the 2026 table additions are in fssai_lists as P4 rows)
     A = A[~((A["period"] == "P4") & A["basis"].str.startswith("2.3.2(1)"))]

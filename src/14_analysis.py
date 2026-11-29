@@ -1,24 +1,32 @@
-"""Gap measures and synthesis (analysis plan section 4; deviations D3-D7).
+"""Gap measures and synthesis (analysis plan section 4; deviations D3-D10).
 
-Inputs : data_local/final/studies_checked.csv, data_local/final/results_checked.csv, regulatory/fssai_status_lookup.csv
-Outputs: data_local/outputs/ (kept local until publication): gap_pairs.csv, gap_summary.json, meta_prevalence.csv,
-         meta_exceedance.csv, sensitivity.csv
+Inputs : data_local/final/studies_checked*.csv, data_local/final/results_checked*.csv (database, citation and grey arms),
+         regulatory/fssai_status_lookup.csv, regulatory/study_periods.csv, regulatory/comparator_lookup.csv,
+         regulatory/who_mia_map.csv
+Outputs (local until publication): data_local/outputs/gap_pairs.csv, gap_summary.json, study_estimates.csv,
+         meta_by_food.csv, subgroups.csv, sensitivity.csv
 
-1. Regulatory coverage of detections: each detected drug x food pair (drug-level rows, use_detection_pair) is looked up
-   in the FSSAI status for the period in which the samples were collected: tolerance / prohibited / not listed.
-   Studies whose period is uncertain between two periods are evaluated in both (reported as a sensitivity analysis).
-2. Prohibited substances: studies and pairs with detections of substances prohibited at the time of sampling.
-3. Prevalence and exceedance by food: one estimate per study x food x subgroup. The 'any antibiotic' row is used where
-   reported; otherwise the drug row with the most positives (a lower bound, flagged). Random-effects meta-analysis of
-   logit proportions (Paule-Mandel tau-squared, 0.5 continuity correction for 0 or n), Clopper-Pearson CIs for single
-   studies, I-squared and 95% prediction intervals. Screening-only results are reported separately from confirmatory.
-4. Time: the same summaries by period.
-Export-evidence records are excluded from all pooled estimates and summarised separately.
+1. Regulatory coverage of detections. Each detected drug x food pair is classified by its FSSAI status in the period in
+   which the samples were collected (regulatory/study_periods.csv; one rule for all studies, D10): tolerance /
+   prohibited / prohibited in seafood processing units (2011 text) / not listed. P0 (before 5 Aug 2011) predates the
+   regulations and is reported separately. Studies whose period is uncertain are evaluated in each possible period and
+   kept out of the primary measure. Detected = positives, above-limit counts or concentrations reported; drugs named as
+   detected without a count enter through a quoted allow-list; class-level detections count when every member of the
+   class has the same status (D9).
+2. Prohibited substances: pairs and studies, with the study's data-integrity flags.
+3. Prevalence by food: one estimate per study x food (the study's 'all' row when it has one; otherwise row blocks are
+   summed; one muscle tissue for poultry). Random-effects meta-analysis of logit proportions (Paule-Mandel; 0.5
+   continuity correction only for 0 or n), Clopper-Pearson CIs for single studies, I-squared and 95% prediction
+   intervals; pooled only when at least 3 studies contribute. Exceedance is pooled from confirmatory methods only and is
+   labelled 'above the authors' benchmark', stratified by whether that benchmark is FSSAI.
+4. Subgroups (setting, period) and sensitivity analyses (plan section 4 and D10), including a binomial GLMM.
+Export-evidence records are excluded from all pooled estimates.
 
 Usage:  python -X utf8 -I src/14_analysis.py
 """
 import json
 import os
+import re
 
 import numpy as np
 import pandas as pd
@@ -30,6 +38,29 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 FIN = os.path.join(REPO, "data_local", "final")
 OUT = os.path.join(REPO, "data_local", "outputs")
+MIN_K = 3
+# drugs named as detected without any count or concentration (D10): row_id -> verbatim source text
+STATED_DETECTIONS = {"G01-40": "Oxy-tetracycline was the main antibiotic detected (FSSAI NMQS 2018 report)"}
+CLASS_MEMBERS = {
+    "tetracyclines": ["tetracycline", "oxytetracycline", "chlortetracycline", "doxycycline"],
+    "fluoroquinolones": ["enrofloxacin", "ciprofloxacin", "norfloxacin", "ofloxacin", "levofloxacin", "danofloxacin",
+                         "difloxacin", "marbofloxacin", "sarafloxacin"],
+    "quinolones": ["enrofloxacin", "ciprofloxacin", "norfloxacin", "ofloxacin", "danofloxacin", "difloxacin",
+                   "marbofloxacin", "sarafloxacin", "flumequine", "oxolinic acid", "nalidixic acid"],
+    "sulfonamides": ["sulfadiazine", "sulfamethazine", "sulfamethoxazole", "sulfathiazole", "sulfaquinoxaline",
+                     "sulfaclozine", "sulfachlorpyridazine", "sulfadoxine", "sulfamerazine", "sulfadimethoxine"],
+    "aminoglycosides": ["streptomycin", "dihydrostreptomycin", "gentamicin", "neomycin", "kanamycin", "apramycin"],
+    "macrolides": ["erythromycin", "tylosin", "tilmicosin", "spiramycin", "azithromycin"],
+    "amphenicols": ["chloramphenicol", "florfenicol", "thiamphenicol"],
+    "nitrofurans": ["furazolidone", "nitrofurazone", "furaltadone", "nitrofurantoin"],
+    "nitroimidazoles": ["metronidazole", "dimetridazole", "ronidazole", "ipronidazole"],
+    "beta-lactams": ["amoxicillin", "ampicillin", "benzylpenicillin", "cloxacillin", "ceftiofur", "cefalexin", "cefapirin"],
+    "polymyxins": ["colistin"],
+}
+WHO_BY_CLASS = {"tetracyclines": "HIA", "sulfonamides": "HIA", "diaminopyrimidines": "HIA", "fluoroquinolones": "HPCIA",
+                "quinolones": "HPCIA", "aminoglycosides": "CIA", "amphenicols": "HIA", "nitrofurans": "IA",
+                "nitroimidazoles": "HIA", "macrolides": "CIA", "polymyxins": "HPCIA"}
+INTEGRITY_FLAGGED = ["R0334", "R0271"]       # D10: implausible values / conflicting sample size
 
 
 def truthy(s):
@@ -45,12 +76,18 @@ def load():
     R = pd.read_csv(os.path.join(FIN, "results_checked.csv"), dtype=str)
     S["search_arm"], R["search_arm"] = "database", "database"
     r2s, r2r = os.path.join(FIN, "studies_checked_round2.csv"), os.path.join(FIN, "results_checked_round2.csv")
-    if os.path.exists(r2s):                                   # citation-search and grey-literature records (round 2)
+    if os.path.exists(r2s):
         S2, R2 = pd.read_csv(r2s, dtype=str), pd.read_csv(r2r, dtype=str)
         S2["search_arm"] = S2["record_id"].str[0].map({"C": "citation", "G": "grey"})
         R2["search_arm"] = R2["record_id"].str[0].map({"C": "citation", "G": "grey"})
         S, R = pd.concat([S, S2], ignore_index=True), pd.concat([R, R2], ignore_index=True)
-    R = R.merge(S[["record_id", "evidence_type", "sampling_period_assigned", "basis"]], on="record_id", how="left")
+    P = pd.read_csv(os.path.join(REPO, "regulatory", "study_periods.csv"), dtype=str)
+    missing = set(S["record_id"]) - set(P["record_id"])
+    if missing:
+        raise SystemExit(f"no period assignment for {sorted(missing)}")
+    S = S.merge(P[["record_id", "periods", "certain"]], on="record_id", how="left")
+    S["period_certain"] = S["certain"].str.upper().eq("TRUE")
+    R = R.merge(S[["record_id", "evidence_type", "periods", "period_certain", "basis"]], on="record_id", how="left")
     for c in ("n_tested", "n_positive", "n_above_limit", "conc_mean", "conc_max"):
         R[c] = num(R[c])
     R["food"] = R["food_cat"].replace({"milk_product": "milk"})
@@ -58,54 +95,46 @@ def load():
 
 
 def periods(p):
-    return ["P1", "P2"] if str(p).startswith("unknown") else [p]
+    return str(p).split(";")
 
 
-UNIFORM_CLASSES = {"nitrofurans": ["furazolidone", "nitrofurazone", "furaltadone", "nitrofurantoin"],
-                   "nitroimidazoles": ["metronidazole", "dimetridazole", "ronidazole", "ipronidazole"]}
+def detected_mask(d):
+    return ((d["n_positive"] > 0) | (d["n_above_limit"] > 0) | (d["conc_mean"] > 0) | (d["conc_max"] > 0)
+            | d["row_id"].isin(list(STATED_DETECTIONS)))
 
 
 def gap_pairs(R, L):
-    d = R[truthy(R["use_detection_pair"]) & (R["level"] == "drug") & R["drug_inn"].notna()].copy()
-    # detected: positives counted, or samples above a limit, or concentrations reported; or (no counts or
-    # concentrations at all) the source names the drug as detected - adjudicators set use_detection_pair only then
-    no_data = d[["n_tested", "n_positive", "n_above_limit", "conc_mean", "conc_max"]].isna().all(axis=1)
-    d["detected"] = ((d["n_positive"] > 0) | (d["n_above_limit"] > 0)
-                     | (d["n_positive"].isna() & ((d["conc_mean"] > 0) | (d["conc_max"] > 0))) | no_data)
-    d = d[d["detected"]]
     look = L.set_index(["period", "drug_inn", "food_cat"])[["status", "limit_mg_kg", "basis"]]
-    # D9: class-level detections count when every member of the class has the same FSSAI status for that food and
-    # period (nitrofurans, nitroimidazoles); quantified detections only (positives, above-limit counts or concentrations)
-    c = R[truthy(R["use_detection_pair"]) & (R["level"] == "class") & R["drug_class"].isin(list(UNIFORM_CLASSES))].copy()
-    c = c[(c["n_positive"] > 0) | (c["n_above_limit"] > 0) | (c["conc_mean"] > 0) | (c["conc_max"] > 0)]
+
+    def st(p, drug, food):
+        if p == "P0":
+            return ("pre-regulation (P0)", None, "")
+        k = (p, drug, food)
+        return tuple(look.loc[k]) if k in look.index else ("not listed", None, "")
+
+    base = R[truthy(R["use_detection_pair"])].copy()
+    d = base[(base["level"] == "drug") & base["drug_inn"].notna()]
+    d = d[detected_mask(d)].assign(lookup_drug=lambda x: x["drug_inn"], class_level=False)
+    c = base[(base["level"] == "class") & base["drug_class"].isin(list(CLASS_MEMBERS))]
+    c = c[detected_mask(c)]
     keep = []
-    for _, r in c.iterrows():
-        mem = UNIFORM_CLASSES[r["drug_class"]]
-        ok = all(len({(look.loc[(p_, m, r["food"]), "status"] if (p_, m, r["food"]) in look.index else "not listed") for m in mem}) == 1
-                 for p_ in periods(r["sampling_period_assigned"]))
-        if ok:
-            r = r.copy()
-            r["drug_inn"] = mem[0]                       # status lookup via a member; reported as the class below
-            r["class_level_pair"] = r["drug_class"]
-            keep.append(r)
-    if keep:
-        d = pd.concat([d, pd.DataFrame(keep)], ignore_index=True)
+    for _, r in c.iterrows():                                   # D9: uniform status across all members
+        mem = CLASS_MEMBERS[r["drug_class"]]
+        if all(len({st(p, m, r["food"])[0] for m in mem}) == 1 for p in periods(r["periods"])):
+            keep.append(r.to_dict() | {"lookup_drug": mem[0], "class_level": True,
+                                       "drug_inn": f"{r['drug_class']} (class)"})
+    d = pd.concat([d, pd.DataFrame(keep)], ignore_index=True) if keep else d
     rows = []
     for _, r in d.iterrows():
-        for p in periods(r["sampling_period_assigned"]):
-            k = (p, r["drug_inn"], r["food"])
-            st = look.loc[k] if k in look.index else None
-            cls = r.get("class_level_pair") if isinstance(r.get("class_level_pair"), str) else None
+        ps = periods(r["periods"])
+        for p in ps:
+            s_, lim, bas = st(p, r["lookup_drug"], r["food"])
             rows.append({"record_id": r["record_id"], "row_id": r["row_id"], "evidence_type": r["evidence_type"],
-                         "class_level": bool(cls), "lookup_drug": r["drug_inn"],
-                         "period": p, "period_uncertain": len(periods(r["sampling_period_assigned"])) > 1,
-                         "drug_inn": (cls + " (class)") if cls else r["drug_inn"], "drug_class": r["drug_class"], "food": r["food"],
-                         "status": st["status"] if st is not None else "not listed",
-                         "fssai_limit_mg_kg": st["limit_mg_kg"] if st is not None else None,
-                         "fssai_basis": st["basis"] if st is not None else ""})
-    G = pd.DataFrame(rows)
-    # one pair per study x drug x food x period (subgroups collapse)
-    G = G.drop_duplicates(["record_id", "drug_inn", "food", "period"]).copy()
+                         "class_level": r["class_level"], "lookup_drug": r["lookup_drug"], "drug_inn": r["drug_inn"],
+                         "drug_class": r["drug_class"], "food": r["food"], "period": p,
+                         "period_uncertain": not bool(r["period_certain"]), "status": s_, "fssai_limit_mg_kg": lim,
+                         "fssai_basis": bas})
+    G = pd.DataFrame(rows).drop_duplicates(["record_id", "drug_inn", "food", "period"]).copy()
     C = pd.read_csv(os.path.join(REPO, "regulatory", "comparator_lookup.csv"))[
         ["drug_inn", "food_cat", "codex_status", "codex_mrl", "eu_status", "eu_mrl"]]
     G = G.merge(C.rename(columns={"food_cat": "food", "drug_inn": "lookup_drug"}), how="left", on=["lookup_drug", "food"])
@@ -113,16 +142,14 @@ def gap_pairs(R, L):
     G["eu_status"] = G["eu_status"].fillna("not authorised")
     W = pd.read_csv(os.path.join(REPO, "regulatory", "who_mia_map.csv"))[["drug_inn", "who_category"]]
     G = G.merge(W.rename(columns={"drug_inn": "lookup_drug"}), how="left", on="lookup_drug")
-    by_class = {"tetracyclines": "HIA", "sulfonamides": "HIA", "diaminopyrimidines": "HIA", "fluoroquinolones": "HPCIA",
-                "quinolones": "HPCIA", "aminoglycosides": "CIA", "amphenicols": "HIA", "nitrofurans": "IA",
-                "nitroimidazoles": "HIA", "macrolides": "CIA", "polymyxins": "HPCIA"}       # WHO MIA 2024 class level
-    G["who_category"] = G["who_category"].fillna(G["drug_class"].map(by_class))
+    G["who_category"] = G["who_category"].fillna(G["drug_class"].map(WHO_BY_CLASS))
+    G["integrity_flagged"] = G["record_id"].isin(INTEGRITY_FLAGGED)
     return G
 
 
-def pooled(df, k_col, n_col):
-    df = df[df[n_col] > 0].copy()
-    if df.empty:
+def pooled(df, k_col, n_col, min_k=1):
+    df = df[(df[n_col] > 0) & df[k_col].notna()].copy()
+    if df.empty or len(df) < min_k:
         return None
     x, n = df[k_col].to_numpy(float), df[n_col].to_numpy(float)
     if len(df) == 1:
@@ -133,7 +160,7 @@ def pooled(df, k_col, n_col):
     xa, na = x + cc, n + 2 * cc
     y = np.log(xa / (na - xa))
     v = 1 / xa + 1 / (na - xa)
-    res = combine_effects(y, v, method_re="iterated")
+    res = combine_effects(y, v, method_re="iterated")           # 'iterated' = Paule-Mandel
     sf = res.summary_frame()
     est, lo, hi = sf.loc["random effect", ["eff", "ci_low", "ci_upp"]]
     tau2 = float(res.tau2)
@@ -146,31 +173,102 @@ def pooled(df, k_col, n_col):
             "tau2": tau2, "i2": max(0.0, float(res.i2)), "pi_lo": ex(pi[0]) if k > 2 else None, "pi_hi": ex(pi[1]) if k > 2 else None}
 
 
+MUSCLE = re.compile(r"muscle|breast|thigh|leg|meat", re.I)
+TISSUE = re.compile(r"liver|kidney|fat|muscle|breast|thigh|leg|gizzard", re.I)
+
+
+def pick(g):
+    """Choose one row from a block: the 'any' row if present, else the drug/class row with most positives."""
+    a = g[g["level"] == "any"]
+    if len(a):
+        r, basis = a.iloc[0], "any"
+    else:
+        r, basis = g.sort_values("n_positive", ascending=False, na_position="last").iloc[0], "max_single_drug_lower_bound"
+    nab = r["n_above_limit"] if basis == "any" else (g["n_above_limit"].max() if g["n_above_limit"].notna().any() else np.nan)
+    lsrc = r.get("limit_source") if basis == "any" else "; ".join(sorted(set(g["limit_source"].dropna().astype(str))))
+    return r, basis, nab, lsrc
+
+
 def study_estimates(R):
-    """One row per study x food x subgroup: 'any' row if available, else the drug/class row with most positives."""
+    """One estimate per study x food (D10): the 'all' row when it exists, otherwise row blocks summed."""
     d = R[truthy(R["use_prevalence"]) & (R["evidence_type"] != "export_evidence") & R["n_tested"].notna()].copy()
+    d["sub"] = d["subgroup"].fillna("all").astype(str)
     out = []
-    for (rid, food, sub), g in d.groupby(["record_id", "food", d["subgroup"].fillna("all")]):
-        a = g[g["level"] == "any"]
-        if len(a):
-            r, basis = a.iloc[0], "any"
+    for (rid, food), g in d.groupby(["record_id", "food"]):
+        allrows = g[g["sub"].str.lower().str.startswith("all")]
+        if food == "poultry_meat" and g["sub"].str.contains(TISSUE).any() and not len(allrows):
+            mus = g[g["sub"].str.contains(MUSCLE) | g["food_detail"].fillna("").str.contains(r"muscle|breast", case=False)]
+            mus = mus[~mus["food_detail"].fillna("").str.contains(r"liver|kidney|offal|fat", case=False)]
+            first = mus.groupby("sub")["n_tested"].max().sort_values(ascending=False).index[:1]
+            g, rule = mus[mus["sub"].isin(first)], "one muscle tissue"
+        elif len(allrows):
+            g, rule = allrows, "all-sample row"
         else:
-            g2 = g.sort_values("n_positive", ascending=False)
-            r, basis = g2.iloc[0], "max_single_drug_lower_bound"
-        nab = r["n_above_limit"]
-        if basis != "any" and g["n_above_limit"].notna().any():          # exceedance: drug row with most samples above limit
-            nab = g["n_above_limit"].max()
-        out.append({"record_id": rid, "food": food, "subgroup": sub, "basis_row": basis, "row_id": r["row_id"],
-                    "n_tested": r["n_tested"], "n_positive": r["n_positive"], "n_above_limit": nab,
-                    "method_type": r["method_type"], "period": r["sampling_period_assigned"], "abstract": r["basis"] == "abstract"})
-    E = pd.DataFrame(out)
-    # one estimate per study x food: sum subgroups only when they partition the sample (subgroup rows), else 'all'
-    agg = E.groupby(["record_id", "food"], as_index=False).agg(
-        n_tested=("n_tested", "sum"), n_positive=("n_positive", lambda s: s.sum(min_count=1)),
-        n_above_limit=("n_above_limit", lambda s: s.sum(min_count=1)), method_type=("method_type", "first"),
-        period=("period", "first"), abstract=("abstract", "first"), basis_row=("basis_row", lambda s: ";".join(sorted(set(s)))),
-        subgroups=("subgroup", lambda s: ";".join(sorted(set(s)))))
-    return E, agg
+            rule = "blocks summed"
+        blocks = []
+        for _, b in g.groupby(["sub", g["species"].fillna(""), g["n_tested"]]):
+            r, basis, nab, lsrc = pick(b)
+            blocks.append({"n_tested": r["n_tested"], "n_positive": r["n_positive"], "n_above_limit": nab,
+                           "basis": basis, "method": r["method_type"], "lsrc": lsrc})
+        B = pd.DataFrame(blocks)
+        if rule != "blocks summed":
+            B = B.sort_values("n_tested", ascending=False).head(1)
+        lsrc = "; ".join(sorted(set(";".join(B["lsrc"].dropna().astype(str)).split(";")) - {"", "nan"}))
+        out.append({"record_id": rid, "food": food, "rule": rule, "n_blocks": len(B),
+                    "n_tested": B["n_tested"].sum(), "n_positive": B["n_positive"].sum(min_count=len(B)),
+                    "n_above_limit": B["n_above_limit"].sum(min_count=len(B)),
+                    "basis_row": ";".join(sorted(set(B["basis"]))),
+                    "method_type": "confirmatory" if (B["method"] == "confirmatory").all() else
+                    ("screening" if (B["method"] == "screening").all() else "mixed/unknown"),
+                    "limit_source": lsrc, "benchmark_fssai": bool(lsrc) and all("fssai" in s.lower() for s in lsrc.split("; ") if s)})
+    A = pd.DataFrame(out)
+    return A
+
+
+def glmm_sensitivity(A, food):
+    """Binomial GLMM (random intercept per study), variational Bayes; returns posterior-mean pooled proportion."""
+    from statsmodels.genmod.bayes_mixed_glm import BinomialBayesMixedGLM
+    g = A[(A["food"] == food) & A["n_positive"].notna() & (A["n_tested"] > 0)]
+    if len(g) < MIN_K:
+        return None
+    rows = []
+    for i, r in enumerate(g.itertuples()):
+        k, n = int(r.n_positive), int(r.n_tested)
+        rows += [{"y": 1, "study": i}] * k + [{"y": 0, "study": i}] * (n - k)
+    D = pd.DataFrame(rows)
+    m = BinomialBayesMixedGLM.from_formula("y ~ 1", {"study": "0 + C(study)"}, D).fit_vb()
+    b, sd = float(m.fe_mean[0]), float(m.fe_sd[0])
+    ex = lambda z: float(1 / (1 + np.exp(-z)))  # noqa: E731
+    return {"pooled": ex(b), "lo": ex(b - 1.96 * sd), "hi": ex(b + 1.96 * sd), "k_studies": len(g)}
+
+
+def meta_by_food(A, label, min_k=MIN_K):
+    rows = []
+    for food, g in A.groupby("food"):
+        p = pooled(g, "n_positive", "n_tested", min_k)
+        if p:
+            rows.append({"food": food, "subset": label, "measure": "positive", **p})
+        conf = g[g["method_type"] == "confirmatory"]
+        p = pooled(conf, "n_above_limit", "n_tested", min_k)
+        if p:
+            rows.append({"food": food, "subset": label, "measure": "above_authors_benchmark_confirmatory", **p})
+        p = pooled(conf[conf["benchmark_fssai"]], "n_above_limit", "n_tested", min_k)
+        if p:
+            rows.append({"food": food, "subset": label, "measure": "above_FSSAI_benchmark_confirmatory", **p})
+    return rows
+
+
+def coverage_summary(G, label):
+    surv = G[(G["evidence_type"] != "export_evidence") & ~G["period_uncertain"] & (G["period"] != "P0")]
+    pairs = surv.drop_duplicates(["drug_inn", "food"])          # distinct drug x food pairs (status at first period seen)
+    stud = surv.groupby("record_id")["status"].apply(set)
+    return {"label": label, "study_pairs": int(len(surv)), "status_study_pairs": surv["status"].value_counts().to_dict(),
+            "distinct_drug_food_pairs": int(len(pairs)),
+            "status_distinct_pairs": surv.groupby(["drug_inn", "food"])["status"].agg(lambda s: "/".join(sorted(set(s))))
+            .value_counts().to_dict(),
+            "studies": int(len(stud)),
+            "studies_with_not_listed_detection": int(sum("not listed" in s for s in stud)),
+            "studies_with_prohibited_detection": sorted(surv.loc[surv["status"] == "prohibited", "record_id"].unique())}
 
 
 def main():
@@ -179,74 +277,81 @@ def main():
     L = pd.read_csv(os.path.join(REPO, "regulatory", "fssai_status_lookup.csv"))
     G = gap_pairs(R, L)
     G.to_csv(os.path.join(OUT, "gap_pairs.csv"), index=False)
-    surv = G[(G["evidence_type"] != "export_evidence") & ~G["period_uncertain"]]
-    surv_all = G[G["evidence_type"] != "export_evidence"]
+    surv = G[(G["evidence_type"] != "export_evidence") & ~G["period_uncertain"] & (G["period"] != "P0")]
     summ = {
-        "detected_pairs_primary": int(len(surv)),
-        "status_share_primary": surv["status"].value_counts().to_dict(),
+        "coverage_primary": coverage_summary(G, "primary (certain periods, P1a-P4)"),
+        "coverage_excluding_integrity_flagged": coverage_summary(G[~G["integrity_flagged"]], "excluding R0334, R0271"),
+        "coverage_uncertain_periods_each": G[(G["evidence_type"] != "export_evidence") & G["period_uncertain"]]
+        .groupby(["period", "status"]).size().unstack(fill_value=0).to_dict("index"),
+        "p0_pairs": G[G["period"] == "P0"][["record_id", "drug_inn", "food"]].drop_duplicates().to_dict("records"),
         "status_by_food": surv.groupby(["food", "status"]).size().unstack(fill_value=0).to_dict("index"),
         "status_by_period": surv.groupby(["period", "status"]).size().unstack(fill_value=0).to_dict("index"),
-        "studies_with_prohibited_detection": sorted(surv.loc[surv["status"] == "prohibited", "record_id"].unique()),
-        "prohibited_pairs": surv.loc[surv["status"] == "prohibited", ["record_id", "drug_inn", "food", "period"]].to_dict("records"),
-        "not_listed_drugs": surv.loc[surv["status"] == "not listed"].groupby(["drug_inn", "food"]).size().to_dict(),
+        "prohibited_pairs": surv.loc[surv["status"] == "prohibited", ["record_id", "drug_inn", "food", "period",
+                                                                     "integrity_flagged"]].to_dict("records"),
         "who_category_of_detected_pairs": surv["who_category"].fillna("unclassified").value_counts().to_dict(),
-        "not_listed_with_codex_or_eu_mrl": int(((surv["status"] == "not listed") & ((surv["codex_status"] == "MRL") | (surv["eu_status"] == "MRL"))).sum()),
-        "not_listed_hpcia": sorted(set(surv.loc[(surv["status"] == "not listed") & (surv["who_category"] == "HPCIA"), "drug_inn"])),
-        "uncertain_period_pairs": G[G["period_uncertain"]][["record_id", "drug_inn", "food", "period", "status"]].to_dict("records"),
+        "not_listed_with_codex_or_eu_mrl": int(((surv["status"] == "not listed")
+                                                & ((surv["codex_status"] == "MRL") | (surv["eu_status"] == "MRL"))).sum()),
+        "not_listed_hpcia_cia": surv.loc[(surv["status"] == "not listed") & surv["who_category"].isin(["HPCIA", "CIA"])]
+        .groupby(["drug_inn", "food"])["record_id"].apply(lambda s: sorted(set(s))).reset_index().to_dict("records"),
     }
-    summ["not_listed_drugs"] = {f"{k[0]}|{k[1]}": v for k, v in summ["not_listed_drugs"].items()}
-
-    E, A = study_estimates(R)
+    A = study_estimates(R)
     A.to_csv(os.path.join(OUT, "study_estimates.csv"), index=False)
-    rows = []
-    for food, g in A.groupby("food"):
-        for label, gg in [("all", g), ("confirmatory", g[g["method_type"] == "confirmatory"]), ("screening", g[g["method_type"] == "screening"])]:
-            p = pooled(gg.dropna(subset=["n_positive"]), "n_positive", "n_tested")
-            if p:
-                rows.append({"food": food, "subset": label, "measure": "positive", **p})
-            ex = gg.dropna(subset=["n_above_limit"])
-            p = pooled(ex, "n_above_limit", "n_tested")
-            if p:
-                rows.append({"food": food, "subset": label, "measure": "above_limit", **p})
-    M = pd.DataFrame(rows)
+    M = pd.DataFrame(meta_by_food(A, "all"))
     M.to_csv(os.path.join(OUT, "meta_by_food.csv"), index=False)
 
-    sens = []
-    flags = S.set_index("record_id")
-    for name, drop in [("exclude_abstract_only", flags.index[flags["sens_abstract_only"].astype(str) == "True"]),
-                       ("exclude_location_inferred", flags.index[flags["sens_location_inferred"].astype(str) == "True"]),
-                       ("exclude_preprint", flags.index[flags["sens_preprint"].astype(str) == "True"]),
-                       ("related_group_keep_R0070_only", ["R0033", "R0037"]),
-                       ("exclude_n_lt_20", A.loc[A["n_tested"] < 20, "record_id"]),
-                       ("exclude_lower_bound_rows", A.loc[A["basis_row"].str.contains("lower_bound"), "record_id"])]:
-        g = A[~A["record_id"].isin(list(drop))]
-        for food, gg in g.groupby("food"):
-            p = pooled(gg.dropna(subset=["n_positive"]), "n_positive", "n_tested")
+    # planned subgroups (positive): setting and period (certain periods only)
+    st = S.set_index("record_id")
+    A["setting3"] = A["record_id"].map(st["setting"]).fillna("").str.lower().map(
+        lambda s: "farm" if re.search(r"farm|collection|producer|individual|apiar", s) and not re.search(r"retail|market|shop|vendor|outlet", s)
+        else ("retail/market" if re.search(r"retail|market|shop|vendor|outlet|supermarket|booth", s) else "mixed/other"))
+    A["period1"] = A["record_id"].map(st["periods"])
+    A["period_certain"] = A["record_id"].map(st["period_certain"])
+    sub = []
+    for var in ("setting3", "period1"):
+        base = A if var == "setting3" else A[A["period_certain"]]
+        for (food, lev), g in base.groupby(["food", var]):
+            p = pooled(g, "n_positive", "n_tested", 2)
             if p:
-                sens.append({"analysis": name, "food": food, "measure": "positive", **p})
-    # row-level sensitivity analyses: re-derive study estimates after filtering result rows
-    det = R["derived_min_gt0"].astype(str).eq("True") if "derived_min_gt0" in R else pd.Series(False, index=R.index)
-    offal = R["food_detail"].fillna("").str.contains("offal|liver|kidney", case=False)
-    for name, keep in [("exclude_C0366_derived_rows", ~det),
-                       ("exclude_treated_animals_C0412", R["record_id"] != "C0412"),
-                       ("exclude_offal_rows", ~offal),
-                       ("database_arm_only", R["search_arm"] == "database"),
-                       ("exclude_grey_literature", R["search_arm"] != "grey"),
-                       ("confirmatory_rows_only", R["method_type"] == "confirmatory")]:
-        _, A2 = study_estimates(R[keep])
-        for food, gg in A2.groupby("food"):
-            for meas, col in (("positive", "n_positive"), ("above_limit", "n_above_limit")):
-                p = pooled(gg.dropna(subset=[col]), col, "n_tested")
-                if p:
-                    sens.append({"analysis": name, "food": food, "measure": meas, **p})
+                sub.append({"subgroup_var": var, "food": food, "level": lev, **p})
+    pd.DataFrame(sub).to_csv(os.path.join(OUT, "subgroups.csv"), index=False)
+
+    # sensitivity analyses
+    sens = []
+    flags = st
+    q = S.set_index("record_id")
+    low_rob = q.index[(q["Q5_rating"] == "yes") & (q["Q6_rating"] == "yes") & ((q["Q1_rating"] == "yes") | (q["Q2_rating"] == "yes"))]
+    study_level = {
+        "exclude_abstract_only": flags.index[flags["sens_abstract_only"].astype(str) == "True"],
+        "exclude_location_inferred": flags.index[flags["sens_location_inferred"].astype(str) == "True"],
+        "exclude_preprint": flags.index[flags["sens_preprint"].astype(str) == "True"],
+        "related_group_keep_R0070_only": ["R0033", "R0037"],
+        "exclude_integrity_flagged_R0334_R0271": INTEGRITY_FLAGGED,
+        "exclude_C0366": ["C0366"],
+        "exclude_treated_animals_C0412": ["C0412"],
+        "exclude_n_lt_20": A.loc[A["n_tested"] < 20, "record_id"],
+        "exclude_lower_bound_estimates": A.loc[A["basis_row"].str.contains("lower_bound"), "record_id"],
+        "low_risk_of_bias_only": [r for r in A["record_id"] if r not in set(low_rob)],
+        "database_arm_only": A.loc[~A["record_id"].str.startswith("R"), "record_id"],
+        "exclude_grey_literature": A.loc[A["record_id"].str.startswith("G"), "record_id"],
+    }
+    for name, drop in study_level.items():
+        for r in meta_by_food(A[~A["record_id"].isin(list(drop))], name):
+            sens.append({"analysis": name, **r})
+    for r in meta_by_food(A[A["method_type"] == "confirmatory"], "confirmatory_methods_only"):
+        sens.append({"analysis": "confirmatory_methods_only", **r})
+    for food in ("milk", "poultry_meat", "eggs", "honey"):
+        g = glmm_sensitivity(A, food)
+        if g:
+            sens.append({"analysis": "binomial_GLMM", "food": food, "measure": "positive", **g})
     pd.DataFrame(sens).to_csv(os.path.join(OUT, "sensitivity.csv"), index=False)
-    summ["meta_primary"] = M[M["subset"] == "all"][["food", "measure", "k_studies", "n", "pooled", "lo", "hi", "i2"]].round(3).to_dict("records")
+    summ["meta_primary"] = M[["food", "measure", "k_studies", "n", "pooled", "lo", "hi", "i2", "pi_lo", "pi_hi"]].round(3).to_dict("records")
+    summ["foods_not_pooled"] = {f: g[["record_id", "n_tested", "n_positive", "n_above_limit"]].to_dict("records")
+                                for f, g in A.groupby("food") if g["n_positive"].notna().sum() < MIN_K}
     summ["export_evidence"] = G[G["evidence_type"] == "export_evidence"][["record_id", "drug_inn", "food", "status"]].to_dict("records")
     json.dump(summ, open(os.path.join(OUT, "gap_summary.json"), "w"), indent=1, default=str)
-    print(json.dumps({k: summ[k] for k in ("detected_pairs_primary", "status_share_primary", "status_by_period",
-                                           "studies_with_prohibited_detection", "who_category_of_detected_pairs",
-                                           "not_listed_with_codex_or_eu_mrl", "not_listed_hpcia")}, indent=1, default=str))
-    print(M[M["subset"] == "all"][["food", "measure", "k_studies", "n", "pooled", "lo", "hi", "i2", "pi_lo", "pi_hi"]].round(3).to_string())
+    print(json.dumps({k: summ[k] for k in ("coverage_primary", "coverage_excluding_integrity_flagged",
+                                           "who_category_of_detected_pairs", "not_listed_with_codex_or_eu_mrl")}, indent=1, default=str))
+    print(M[["food", "measure", "k_studies", "n", "pooled", "lo", "hi", "i2", "pi_lo", "pi_hi"]].round(3).to_string())
 
 
 if __name__ == "__main__":

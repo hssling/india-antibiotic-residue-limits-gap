@@ -1,0 +1,46 @@
+record_id,periods,certain,basis,evidence
+R0006,P2,TRUE,text_evidence (author decision 1),no sampling dates; ethics 2020 and 'same time period' as EU 2021-22 data
+R0011,P2,TRUE,publication_year_minus_1,published 2025; 2024 is before the Apr 2025 boundary
+R0013,P2,TRUE,sampling_date,Mar-Nov 2022
+R0026,P1b;P2,FALSE,sampling_date,2018-2019 straddles 20 Jul 2018
+R0028,P2,TRUE,sampling_date,Jan-Aug 2019 (export evidence)
+R0032,P2,TRUE,received_date,received 24 Jan 2021
+R0033,P2,TRUE,received_date,received 8 Jun 2020
+R0036,P2,TRUE,sampling_date,Nov 2019-Mar 2020
+R0037,P1b;P2,FALSE,publication_year_minus_1,published 2019; 2018 straddles 20 Jul 2018
+R0038,P1b;P2,FALSE,received_date,received Jun 2019 (within 12 months after 20 Jul 2018)
+R0040,P1b,TRUE,received_date,received 4 Jan 2017
+R0047,P0;P1a,FALSE,sampling_date,Feb 2011-Jan 2012 straddles 5 Aug 2011
+R0049,P0,TRUE,sampling_date,Nov 2009 (before the FSS Contaminants Regulations)
+R0051,P0;P1a,FALSE,sampling_date,2011-2012 straddles 5 Aug 2011
+R0062,P0,TRUE,received_date,received 2 Sep 1993
+R0069,P2,TRUE,publication_year_minus_1,published 2023-24
+R0070,P1b;P2,FALSE,received_date,received 3 Jan 2019 (within 12 months after 20 Jul 2018)
+R0071,P2,TRUE,received_date,preprint posted 4 Jan 2021
+R0116,P2,TRUE,sampling_date,Apr-Jun 2022
+R0202,P2,TRUE,sampling_date,Sep 2018-Aug 2019
+R0259,P2,TRUE,publication_year_minus_1,published 2023
+R0271,P1b;P2,FALSE,publication_year_minus_1,published 2020; 2019 within 12 months after 20 Jul 2018
+R0275,P2,TRUE,sampling_date,Jun-Aug 2024
+R0321,P2,TRUE,received_date_minus_processing (author decision 10),received 25 Apr 2025; sampling and analysis cannot fit after 1 Apr 2025
+R0334,P2,TRUE,sampling_date,Sep 2022
+R0483,P2,TRUE,received_date,submitted 27 Feb 2022
+R0639,P2,TRUE,sampling_date,Nov 2018-Jan 2019
+C0218,P1a,TRUE,sampling_date,May 2013
+C0366,P0;P1a,FALSE,received_date,received 13 Sep 2011 (within 12 months after 5 Aug 2011)
+C0381,P1b,TRUE,sampling_date,Jan-Apr 2015
+C0412,P1b,TRUE,received_date,thesis submitted Aug 2016
+C0452,P1b;P2,FALSE,duplicate_received_date (R2 decision 4),same samples as C0533 received 27 Nov 2018
+C0487,P1b,TRUE,sampling_date,2016-2017
+C0529,P1b;P2,FALSE,sampling_date,Jul 2017-Jul 2018 (end month may cross 20 Jul 2018)
+C0530,P2,TRUE,received_date,received 19 Feb 2020
+C0544,P1b,TRUE,sampling_date,2016-2017 (export evidence)
+C0689,P2,TRUE,received_date,received Nov 2022
+C0847,P2,TRUE,sampling_date,Apr 2021-Sep 2022
+C0973,P2;P3,FALSE,received_date,received 2 Jan 2026 (within 12 months after 1 Apr 2025)
+C0980,P2,TRUE,publication_year_minus_1,published 2025; 2024 before Apr 2025
+C0988,P2,TRUE,received_date,received 2 Aug 2019
+G01,P2,TRUE,text_evidence (R2 decision),7 May-31 Oct 2018 tested against the 2018 limits; sensitivity in P1b
+G02,P2,TRUE,sampling_date,27-28 Oct 2022
+G05,P1a,TRUE,sampling_date,Aug 2013-Jun 2014
+G06,P0,TRUE,sampling_date,Jul 2009 (before the FSS Contaminants Regulations)
