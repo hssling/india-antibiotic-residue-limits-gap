@@ -1,0 +1,25 @@
+{
+ "records_identified": {
+  "crossref": 1500,
+  "europepmc": 76,
+  "pubmed": 62
+ },
+ "records_identified_total": 1638,
+ "duplicates_removed": 504,
+ "records_screened": 1134,
+ "records_excluded_title_abstract": 1098,
+ "reports_sought": 36,
+ "reports_not_retrieved_assessed_on_abstract": 4,
+ "reports_assessed": 36,
+ "reports_excluded_by_reason": {
+  "E2": 1,
+  "E3": 1,
+  "E5": 2,
+  "E6": 5
+ },
+ "studies_included": 26,
+ "export_evidence_included": 1,
+ "included_on_abstract_only": 2,
+ "ft_agreement_ai_vs_author": "36/36",
+ "note": "Database searches only; grey literature, reference lists and citation searching to be added."
+}

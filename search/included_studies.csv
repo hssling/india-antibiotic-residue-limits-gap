@@ -1,0 +1,28 @@
+record_id,basis,first_author,year,author_ft_decision,author_note
+R0006,full_text,Pelligand L,2026,include,
+R0011,full_text,Negi R,2025,include,
+R0013,full_text,Bishnoi K,2025,include,
+R0026,full_text,Kumar A,2022,include,
+R0028,full_text,Davis RP,2021,export_evidence,
+R0032,full_text,Kumar H,2021,include,
+R0033,full_text,Jindal P,2021,include,Include; retain as a distinct study from R0037 and R0070. Link related studies and address the group in sensitivity analysis.
+R0036,full_text,Hebbal MA,2020,include,
+R0037,full_text,Moudgil P,2019,include,Include; retain as a distinct study from R0033 and R0070. Link related studies and address the group in sensitivity analysis.
+R0038,full_text,Kurjogi M,2019,include,
+R0040,full_text,Moumita M,2019,include,
+R0047,full_text,Palaniyappan V,2013,include,
+R0049,full_text,Fahrion AS,2014,include,
+R0051,full_text,Palaniyappan V,2013,include,
+R0062,full_text,Sudershan RV,1995,include,
+R0069,abstract,Sharma A,2023,include,Include on abstract under D3. Preserve the reported 11/223 and 9.2% discrepancy; do not infer a corrected count.
+R0070,full_text,Moudgil P,2019,include,Include; retain as a distinct study from R0033 and R0037. Link related studies and address the group in sensitivity analysis.
+R0071,full_text,Nair BMN,2021,include,Include market milk and collection-centre baseline samples only. Keep post-intervention results out of prevalence pooling.
+R0116,full_text,Chidananda AH,2023,include,
+R0202,full_text,Murugesan D,2023,include,"Include. The 79-versus-92 positive-count discrepancy is a data-quality concern, not an exclusion criterion."
+R0259,abstract,Chandrakar C,2023,include,Include on abstract under D3. The reported counts come from a third-party index summary and remain unverified pending the source text.
+R0271,full_text,Naga Hanusha M (corresponding author: Sridevi P),2020,include,Include: reported field samples and concentrations meet the minimum eligibility rule despite the conflicting n (10 vs 20) and one value per area; retain these as quality/extraction limitations.
+R0275,full_text,Kafle A,2025,include,
+R0321,full_text,Kharate A,2025,include,"Include. The impossible screening/HPLC subgroup counts are data-quality concerns, not exclusion criteria."
+R0334,full_text,Kola VDHN,2023,include,"Include. Implausible concentration values are data-quality concerns, not exclusion criteria."
+R0483,full_text,Porwal P,2022,include,Include; the supermarket location is not explicit and the n conflicts (20 each vs 100 overall). Carry these uncertainties into extraction/quality review.
+R0639,full_text,Patel NM,2022,include,Include the eligible pooled farm-milk results. Exclude the individual post-treatment/withdrawal-period rows from prevalence extraction (E3 scope).
