@@ -89,3 +89,36 @@ A sensitivity analysis reads "all edible animal tissues" narrowly, as terrestria
 - (Added 29 November 2026, before results were interpreted.) The 2011 clause (2) prohibits use only "in any unit
   processing sea foods". Detections in P1 seafood sampled outside processing units are therefore classified
   separately, as "prohibited in processing units", not as prohibited.
+
+## D8. Exploratory policy analyses (29 November 2026; rules fixed here before any of them was run)
+
+These analyses go beyond the plan. They are reported as exploratory, are hypothesis-generating, and are not used to
+reinterpret the planned estimates. The code is in `src/21_advanced.py`.
+
+- **A1. Evidence-to-regulation responsiveness.** For each drug x food pair detected in samples taken before the 2024
+  amendment, record its FSSAI status in each later period: closed by a tolerance limit, closed by a prohibition, still
+  not listed, or coverage lost (a pair that had a limit and then became "not listed"). Reported as counts and a
+  pair-level table.
+- **A2. Benchmark dependence of compliance.** For detected rows that report a maximum concentration, convert units to
+  ug/kg (ng/g = ppb = ug/kg; ug/g = ppm = mg/kg x 1000; ng/mL = ug/L, taken as ug/kg for milk and honey; ug/mL = mg/L
+  x 1000). Compare the maximum with the FSSAI limit in force at sampling, the FSSAI limit in P3, the Codex MRL and the
+  EU MRL. Report the share of detected pairs whose maximum exceeds each benchmark, and the pairs where the verdict
+  depends on the benchmark. Rows flagged as implausible (ppm values in R0334) are excluded. This is a pair-level
+  measure (does any sample exceed?), not a prevalence.
+- **A3. Meta-regression of positivity.** Mixed-effects logit-proportion regression (Paule-Mandel tau-squared, Knapp-Hartung
+  standard errors) on the study x food estimates. Moderators are entered one at a time (univariable): method
+  (confirmatory vs screening), food (milk vs others), period (P1 vs P2+), setting (farm vs retail/market vs other),
+  search arm (database vs citation/grey) and quality score (count of "yes" on Q1-Q7). One multivariable model with
+  method, food and period is fitted only if at least 10 estimates per parameter are available.
+- **A4. Testing panel vs detection yield, and domestic vs export.** For each drug, count the domestic studies that
+  tested it and those that detected it (any food), with its WHO category and FSSAI status. Compare the drugs behind EU
+  border notifications for Indian products (RASFF 2020-2026, EU audits) with the drugs tested in domestic surveys.
+- **A5. Regulatory priority matrix.** For each detected drug x food pair, list three transparent components with no
+  composite weighting: (i) WHO MIA 2024 category, (ii) current FSSAI status (P3/P4), (iii) breadth of evidence (number of
+  studies detecting it and the pooled detection proportion where at least 2 studies exist). Pairs that are
+  HPCIA/CIA, detected in at least 2 studies, and not listed or prohibited are tabulated as "priority for regulatory
+  action". The matrix is shown in full so that readers can apply their own weights.
+- **A6. Surveillance sample-size adequacy.** For the national FSSAI milk survey (G01) state rows, compute for each State
+  the probability of detecting at least one non-compliant sample if the true prevalence were 1% (1 - 0.99^n), and the
+  half-width of the 95% Clopper-Pearson interval for the observed proportion. Report the number of States sampled below
+  n = 299 (the size needed to detect a 1% prevalence with 95% probability).
