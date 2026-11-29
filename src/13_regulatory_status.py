@@ -129,7 +129,7 @@ def list_rows():
         s = r["substance"].lower()
         members = []
         for cls, mem in CLASS_MEMBERS.items():
-            if s.startswith(cls) or s.startswith(cls[:-1]):
+            if s.startswith(cls):                    # class names only (plural); 'tetracycline' is the single drug
                 members = [m for m in mem if not ("except" in s and m in ("sulfadimethoxine",))]
         if not members:
             members = {"streptomycin and dihydrostreptomycin": ["streptomycin", "dihydrostreptomycin"],

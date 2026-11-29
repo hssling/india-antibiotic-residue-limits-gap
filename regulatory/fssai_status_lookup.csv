@@ -11,9 +11,7 @@ P1,chloroform,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
 P1,chloroform,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
 P1,chlorpromazine,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
 P1,chlorpromazine,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,chlortetracycline,fish,tolerance,0.1,2.3.2(1) (tolerance)
 P1,chlortetracycline,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,chlortetracycline,shrimp_prawn,tolerance,0.1,2.3.2(1) (tolerance)
 P1,ciprofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
 P1,ciprofloxacin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
 P1,ciprofloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
@@ -31,9 +29,6 @@ P1,difloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
 P1,difloxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
 P1,dimetridazole,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
 P1,dimetridazole,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
-P1,doxycycline,fish,tolerance,0.1,2.3.2(1) (tolerance)
-P1,doxycycline,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P1,doxycycline,shrimp_prawn,tolerance,0.1,2.3.2(1) (tolerance)
 P1,enoxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
 P1,enoxacin,shrimp_prawn,prohibited_processing_units,,2.3.2(2) (prohibited)
 P1,enrofloxacin,fish,prohibited_processing_units,,2.3.2(2) (prohibited)
@@ -291,13 +286,12 @@ P2,chlorpromazine,meat,prohibited,0.001,2.3.2(2) (prohibited)
 P2,chlorpromazine,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P2,chlorpromazine,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
 P2,chlortetracycline,eggs,tolerance,0.4,2.3.2(4) row 5 p.44
-P2,chlortetracycline,fish,tolerance,0.1,2.3.2(1) (tolerance)
 P2,chlortetracycline,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
 P2,chlortetracycline,meat,tolerance,0.2,2.3.2(4) row 5 p.44
 P2,chlortetracycline,milk,tolerance,0.1,2.3.2(4) row 5 p.44
 P2,chlortetracycline,milk_product,tolerance,0.1,2.3.2(4) row 5 p.44
 P2,chlortetracycline,poultry_meat,tolerance,0.2,2.3.2(4) row 5 p.44
-P2,chlortetracycline,shrimp_prawn,tolerance,0.1,2.3.2(1) (tolerance); 2.3.2(4) row 5 p.44
+P2,chlortetracycline,shrimp_prawn,tolerance,0.2,2.3.2(4) row 5 p.44
 P2,ciprofloxacin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
 P2,clenbuterol,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P2,clenbuterol,fish,prohibited,0.001,2.3.2(2) (prohibited)
@@ -392,9 +386,6 @@ P2,dinitolmide,shrimp_prawn,tolerance,0.01,2.3.2(4) row 54 p.53
 P2,doramectin,meat,tolerance,0.005,2.3.2(4) row 55 p.53
 P2,doramectin,milk,tolerance,0.015,2.3.2(4) row 55 p.53
 P2,doramectin,milk_product,tolerance,0.015,2.3.2(4) row 55 p.53
-P2,doxycycline,fish,tolerance,0.1,2.3.2(1) (tolerance)
-P2,doxycycline,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
-P2,doxycycline,shrimp_prawn,tolerance,0.1,2.3.2(1) (tolerance)
 P2,enrofloxacin,fish,tolerance,0.01,2.3.2(4) row 25 p.48
 P2,enrofloxacin,honey,tolerance,0.005,"2.3.2(3) (tolerance (LOQ, LC-MS/MS))"
 P2,enrofloxacin,meat,tolerance,0.01,2.3.2(4) row 25 p.48
@@ -928,13 +919,12 @@ P3,chlorpromazine,milk_product,prohibited,0.001,2.3.2(2) (prohibited)
 P3,chlorpromazine,poultry_meat,prohibited,0.001,2.3.2(2) (prohibited)
 P3,chlorpromazine,shrimp_prawn,prohibited,0.001,2.3.2(2) (prohibited)
 P3,chlortetracycline,eggs,tolerance,0.4,2.3.2(4) row 7 p.19
-P3,chlortetracycline,fish,tolerance,0.1,2.3.2(1) (tolerance)
 P3,chlortetracycline,honey,prohibited,0.01,2.3.2(3) (MRPL)
 P3,chlortetracycline,meat,tolerance,0.2,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P3,chlortetracycline,milk,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P3,chlortetracycline,milk_product,tolerance,0.1,2.3.2(4) row 7 p.19; 2.3.2(4) row 7 p.20
 P3,chlortetracycline,poultry_meat,tolerance,0.2,2.3.2(4) row 7 p.19
-P3,chlortetracycline,shrimp_prawn,tolerance,0.1,2.3.2(1) (tolerance); 2.3.2(4) row 7 p.19
+P3,chlortetracycline,shrimp_prawn,tolerance,0.2,2.3.2(4) row 7 p.19
 P3,ciprofloxacin,honey,prohibited,0.01,2.3.2(3) (MRPL)
 P3,clenbuterol,eggs,prohibited,0.001,2.3.2(2) (prohibited)
 P3,clenbuterol,fish,prohibited,0.001,2.3.2(2) (prohibited)
@@ -991,9 +981,6 @@ P3,diminazene,milk_product,tolerance,0.15,2.3.2(4) row 16 p.21
 P3,doramectin,meat,tolerance,0.005,2.3.2(4) row 15 p.21
 P3,doramectin,milk,tolerance,0.015,2.3.2(4) row 15 p.21
 P3,doramectin,milk_product,tolerance,0.015,2.3.2(4) row 15 p.21
-P3,doxycycline,fish,tolerance,0.1,2.3.2(1) (tolerance)
-P3,doxycycline,honey,prohibited,0.01,2.3.2(3) (MRPL)
-P3,doxycycline,shrimp_prawn,tolerance,0.1,2.3.2(1) (tolerance)
 P3,enrofloxacin,honey,prohibited,0.01,2.3.2(3) (MRPL)
 P3,erythromycin,eggs,tolerance,0.05,2.3.2(4) row 17 p.21
 P3,erythromycin,honey,prohibited,0.01,2.3.2(3) (MRPL)
@@ -1400,7 +1387,6 @@ P4,diminazene,milk_product,tolerance,0.15,2.3.2(4) row 16 p.21
 P4,doramectin,meat,tolerance,0.005,2.3.2(4) row 15 p.21
 P4,doramectin,milk,tolerance,0.015,2.3.2(4) row 15 p.21
 P4,doramectin,milk_product,tolerance,0.015,2.3.2(4) row 15 p.21
-P4,doxycycline,honey,prohibited,0.01,2.3.2(3) (MRPL)
 P4,enrofloxacin,honey,prohibited,0.01,2.3.2(3) (MRPL)
 P4,erythromycin,eggs,tolerance,0.05,2.3.2(4) row 17 p.21
 P4,erythromycin,honey,prohibited,0.01,2.3.2(3) (MRPL)

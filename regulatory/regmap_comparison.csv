@@ -101,8 +101,8 @@ chlortetracycline,milk,100.0,100.0,Tetracyclines,HIA,MRL,MRL,tolerance,100.0,P2,
 chlortetracycline,meat,200.0,100.0,Tetracyclines,HIA,MRL,MRL,tolerance,200.0,P2,1.0,2.0
 chlortetracycline,poultry_meat,200.0,100.0,Tetracyclines,HIA,MRL,MRL,tolerance,200.0,P2,1.0,2.0
 chlortetracycline,eggs,400.0,200.0,Tetracyclines,HIA,MRL,MRL,tolerance,400.0,P2,1.0,2.0
-chlortetracycline,fish,200.0,100.0,Tetracyclines,HIA,MRL,MRL,tolerance,100.0,P2,0.5,1.0
-chlortetracycline,shrimp_prawn,200.0,100.0,Tetracyclines,HIA,MRL,MRL,tolerance,100.0,P2,0.5,1.0
+chlortetracycline,fish,200.0,100.0,Tetracyclines,HIA,MRL,MRL,not listed,,P2,,
+chlortetracycline,shrimp_prawn,200.0,100.0,Tetracyclines,HIA,MRL,MRL,tolerance,200.0,P2,1.0,2.0
 chlortetracycline,honey,,,Tetracyclines,HIA,no Codex MRL,not authorised,tolerance,5.0,P2,,
 ciprofloxacin,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised,not listed,,P2,,
 ciprofloxacin,meat,,,Quinolones,HPCIA,no Codex MRL,not authorised,not listed,,P2,,
@@ -171,9 +171,9 @@ doxycycline,milk,,,Tetracyclines,HIA,no Codex MRL,not authorised,not listed,,P2,
 doxycycline,meat,,100.0,Tetracyclines,HIA,no Codex MRL,MRL,not listed,,P2,,
 doxycycline,poultry_meat,,100.0,Tetracyclines,HIA,no Codex MRL,MRL,not listed,,P2,,
 doxycycline,eggs,,,Tetracyclines,HIA,no Codex MRL,not authorised,not listed,,P2,,
-doxycycline,fish,,100.0,Tetracyclines,HIA,no Codex MRL,MRL,tolerance,100.0,P2,,1.0
-doxycycline,shrimp_prawn,,100.0,Tetracyclines,HIA,no Codex MRL,MRL,tolerance,100.0,P2,,1.0
-doxycycline,honey,,,Tetracyclines,HIA,no Codex MRL,not authorised,tolerance,5.0,P2,,
+doxycycline,fish,,100.0,Tetracyclines,HIA,no Codex MRL,MRL,not listed,,P2,,
+doxycycline,shrimp_prawn,,100.0,Tetracyclines,HIA,no Codex MRL,MRL,not listed,,P2,,
+doxycycline,honey,,,Tetracyclines,HIA,no Codex MRL,not authorised,not listed,,P2,,
 enoxacin,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised,not listed,,P2,,
 enoxacin,meat,,,Quinolones,HPCIA,no Codex MRL,not authorised,not listed,,P2,,
 enoxacin,poultry_meat,,,Quinolones,HPCIA,no Codex MRL,not authorised,not listed,,P2,,
@@ -717,8 +717,8 @@ chlortetracycline,milk,100.0,100.0,Tetracyclines,HIA,MRL,MRL,tolerance,100.0,P3,
 chlortetracycline,meat,200.0,100.0,Tetracyclines,HIA,MRL,MRL,tolerance,200.0,P3,1.0,2.0
 chlortetracycline,poultry_meat,200.0,100.0,Tetracyclines,HIA,MRL,MRL,tolerance,200.0,P3,1.0,2.0
 chlortetracycline,eggs,400.0,200.0,Tetracyclines,HIA,MRL,MRL,tolerance,400.0,P3,1.0,2.0
-chlortetracycline,fish,200.0,100.0,Tetracyclines,HIA,MRL,MRL,tolerance,100.0,P3,0.5,1.0
-chlortetracycline,shrimp_prawn,200.0,100.0,Tetracyclines,HIA,MRL,MRL,tolerance,100.0,P3,0.5,1.0
+chlortetracycline,fish,200.0,100.0,Tetracyclines,HIA,MRL,MRL,not listed,,P3,,
+chlortetracycline,shrimp_prawn,200.0,100.0,Tetracyclines,HIA,MRL,MRL,tolerance,200.0,P3,1.0,2.0
 chlortetracycline,honey,,,Tetracyclines,HIA,no Codex MRL,not authorised,prohibited,10.0,P3,,
 ciprofloxacin,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised,not listed,,P3,,
 ciprofloxacin,meat,,,Quinolones,HPCIA,no Codex MRL,not authorised,not listed,,P3,,
@@ -787,9 +787,9 @@ doxycycline,milk,,,Tetracyclines,HIA,no Codex MRL,not authorised,not listed,,P3,
 doxycycline,meat,,100.0,Tetracyclines,HIA,no Codex MRL,MRL,not listed,,P3,,
 doxycycline,poultry_meat,,100.0,Tetracyclines,HIA,no Codex MRL,MRL,not listed,,P3,,
 doxycycline,eggs,,,Tetracyclines,HIA,no Codex MRL,not authorised,not listed,,P3,,
-doxycycline,fish,,100.0,Tetracyclines,HIA,no Codex MRL,MRL,tolerance,100.0,P3,,1.0
-doxycycline,shrimp_prawn,,100.0,Tetracyclines,HIA,no Codex MRL,MRL,tolerance,100.0,P3,,1.0
-doxycycline,honey,,,Tetracyclines,HIA,no Codex MRL,not authorised,prohibited,10.0,P3,,
+doxycycline,fish,,100.0,Tetracyclines,HIA,no Codex MRL,MRL,not listed,,P3,,
+doxycycline,shrimp_prawn,,100.0,Tetracyclines,HIA,no Codex MRL,MRL,not listed,,P3,,
+doxycycline,honey,,,Tetracyclines,HIA,no Codex MRL,not authorised,not listed,,P3,,
 enoxacin,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised,not listed,,P3,,
 enoxacin,meat,,,Quinolones,HPCIA,no Codex MRL,not authorised,not listed,,P3,,
 enoxacin,poultry_meat,,,Quinolones,HPCIA,no Codex MRL,not authorised,not listed,,P3,,
