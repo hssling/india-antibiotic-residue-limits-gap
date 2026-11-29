@@ -1,0 +1,85 @@
+{
+ "decisions_accepted": 17,
+ "rows_checked": 240,
+ "rows_ok": 217,
+ "rows_with_notes": 23,
+ "value_corrections": 1,
+ "changes": [
+  {
+   "target": "R0006",
+   "field": "sampling_period_assigned",
+   "old": [
+    "P3"
+   ],
+   "new": "P2",
+   "source": "decision 1 (accepted)"
+  },
+  {
+   "target": "R0006",
+   "field": "period_basis",
+   "old": [
+    "received_date"
+   ],
+   "new": "text_evidence",
+   "source": "decision 1 (accepted)"
+  },
+  {
+   "target": "R0006",
+   "field": "method_type",
+   "old": [
+    "confirmatory"
+   ],
+   "new": "screening",
+   "source": "decision 2 (accepted): authors describe a semi-quantitative screen"
+  },
+  {
+   "target": "R0037",
+   "field": "sampling_period_assigned",
+   "old": [
+    "P1"
+   ],
+   "new": "unknown_P1_P2",
+   "source": "decision 4 (accepted)"
+  },
+  {
+   "target": "R0321",
+   "field": "sampling_period_assigned",
+   "old": [
+    "P3"
+   ],
+   "new": "P2",
+   "source": "decision 10 (accepted)"
+  },
+  {
+   "target": "R0321",
+   "field": "period_basis",
+   "old": [
+    "received_date"
+   ],
+   "new": "received_date_minus_processing",
+   "source": "decision 10 (accepted)"
+  },
+  {
+   "target": "R0036-02",
+   "field": "n_tested",
+   "old": [
+    "215.0"
+   ],
+   "new": 22,
+   "source": "author row check: ELISA retest denominator is 22 (Table 2)"
+  },
+  {
+   "target": "R0202-03,R0202-05,R0202-06,R0202-07",
+   "field": "use_prevalence",
+   "old": "True",
+   "new": "False",
+   "source": "decision 9 (accepted): percentage-derived class rows are detection pairs only"
+  }
+ ],
+ "periods": {
+  "P2": 21,
+  "P1": 5,
+  "unknown_P1_P2": 1
+ },
+ "rows_use_prevalence": 181
+}
