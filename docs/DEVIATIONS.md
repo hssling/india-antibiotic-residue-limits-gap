@@ -49,3 +49,13 @@ second, independent AI-assisted extraction, blind to the first, is run and compa
 discrepancies are resolved against the source document; (4) the author checks every value in the final dataset against
 the quoted source. Counts are never inferred; values derived from percentages are flagged. Agreement between the two
 extractions (exact match by numeric field) is reported.
+
+## D5. Period boundaries set from the official notification dates (29 November 2026, before any extracted result was analysed)
+
+The plan's periods used approximate dates. They are now fixed from the texts in `regulatory/sources.csv`:
+- P1 runs from 5 August 2011 to 19 July 2018. Within P1, the honey limits apply from 3 December 2014 (notification F. No. 1-12/Sci.Panel/(Notification)/FSSAI/2012).
+- P2 runs from 20 July 2018 (notification No. 1-100/SP(PAR)-Notification/Enf/FSSAI/2014; the plan said 1 August 2018) to 31 March 2025.
+- P3 runs from 1 April 2025 to 30 November 2026.
+- P4 runs from 1 December 2026.
+
+Two facts from the official texts that secondary summaries miss are also recorded. The 2018 prohibited list (2.3.2(2)) did not cover milk; milk was added in 2024. In P1, clause (2) prohibited use only in units processing seafood.

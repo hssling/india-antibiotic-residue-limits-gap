@@ -1,0 +1,130 @@
+period,clause,food_scope,substance,kind,limit_value,limit_unit,source,note
+P1 (2011-08-05 to 2018-07-19),2.3.2(1),"sea foods including shrimps, prawns or any other variety of fish and fishery products",tetracycline,tolerance,0.1,mg/kg,compendium vII p.?,
+P1 (2011-08-05 to 2018-07-19),2.3.2(1),"sea foods including shrimps, prawns or any other variety of fish and fishery products",oxytetracycline,tolerance,0.1,mg/kg,compendium vII p.?,
+P1 (2011-08-05 to 2018-07-19),2.3.2(1),"sea foods including shrimps, prawns or any other variety of fish and fishery products",trimethoprim,tolerance,0.05,mg/kg,compendium vII p.?,
+P1 (2011-08-05 to 2018-07-19),2.3.2(1),"sea foods including shrimps, prawns or any other variety of fish and fishery products",oxolinic acid,tolerance,0.3,mg/kg,compendium vII p.?,
+P2 (2018-07-20 to 2025-03-31),2.3.2(1),"sea foods including shrimps, prawns or any other variety of fish and fishery products",tetracycline,tolerance,0.1,mg/kg,compendium vV p.40,
+P2 (2018-07-20 to 2025-03-31),2.3.2(1),"sea foods including shrimps, prawns or any other variety of fish and fishery products",oxytetracycline,tolerance,0.1,mg/kg,compendium vV p.40,
+P2 (2018-07-20 to 2025-03-31),2.3.2(1),"sea foods including shrimps, prawns or any other variety of fish and fishery products",trimethoprim,tolerance,0.05,mg/kg,compendium vV p.40,
+P2 (2018-07-20 to 2025-03-31),2.3.2(1),"sea foods including shrimps, prawns or any other variety of fish and fishery products",oxolinic acid,tolerance,0.3,mg/kg,compendium vV p.40,
+P3 (2025-04-01 to 2026-11-30),2.3.2(1),"sea foods including shrimps, prawns or any other variety of fish and fishery products",tetracycline,tolerance,0.1,mg/kg,2011 text unchanged by 2024 amendment,
+P3 (2025-04-01 to 2026-11-30),2.3.2(1),"sea foods including shrimps, prawns or any other variety of fish and fishery products",oxytetracycline,tolerance,0.1,mg/kg,2011 text unchanged by 2024 amendment,
+P3 (2025-04-01 to 2026-11-30),2.3.2(1),"sea foods including shrimps, prawns or any other variety of fish and fishery products",trimethoprim,tolerance,0.05,mg/kg,2011 text unchanged by 2024 amendment,
+P3 (2025-04-01 to 2026-11-30),2.3.2(1),"sea foods including shrimps, prawns or any other variety of fish and fishery products",oxolinic acid,tolerance,0.3,mg/kg,2011 text unchanged by 2024 amendment,
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products","nitrofurans (furaltadone, furazolidone, furylfuramide, nifuratel, nifuroxime, nifurprazine, nitrofurantoin, nitrofurazone)",prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",chloramphenicol,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",neomycin,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",nalidixic acid,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",sulfamethoxazole,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",aristolochia spp,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",chloroform,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",chlorpromazine,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",colchicine,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",dapsone,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",dimetridazole,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",metronidazole,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",ronidazole,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",ipronidazole,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",other nitroimidazoles,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",clenbuterol,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",diethylstilbestrol,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products","sulfonamides (except sulfadimethoxine, sulfabromomethazine, sulfaethoxypyridazine)",prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",fluoroquinolones,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P1 (2011-08-05 to 2018-07-19),2.3.2(2),"units processing sea foods including shrimps, prawns or any other variety of fish and fishery products",glycopeptides,prohibited,,,compendium vII,use prohibited in seafood processing units; no EMRL stated
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)","nitrofurans (furaltadone, furazolidone, nitrofurantoin, nitrofurazone)",prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",chloramphenicol,prohibited,0.0003,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",sulfamethoxazole,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",aristolochia spp,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",chloroform,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",chlorpromazine,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",colchicine,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",dapsone,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",dimetridazole,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",metronidazole,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",ronidazole,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",ipronidazole and other nitroimidazoles,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",clenbuterol,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",diethylstilbestrol,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",glycopeptides,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",stilbenes and other steroids,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",crystal violet,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",malachite green,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P2 (2018-07-20 to 2025-03-31),2.3.2(2),"meat and meat products, poultry and eggs, sea foods including shrimps, prawns or any other variety of fish and fishery products (milk not covered)",carbadox,prohibited,0.001,mg/kg,compendium vV p.40,EMRL
+P3 (2025-04-01 to 2026-11-30),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",carbadox,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P3 (2025-04-01 to 2026-11-30),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",chloramphenicol,prohibited,0.0003,mg/kg,2024 gazette p.17-18,EMRL
+P3 (2025-04-01 to 2026-11-30),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",chlorpromazine,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P3 (2025-04-01 to 2026-11-30),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",clenbuterol,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P3 (2025-04-01 to 2026-11-30),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",colistin,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P3 (2025-04-01 to 2026-11-30),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",crystal violet (sum with leucocrystal violet),prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P3 (2025-04-01 to 2026-11-30),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",glycopeptides,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P3 (2025-04-01 to 2026-11-30),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",malachite green (sum with leucomalachite green),prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P3 (2025-04-01 to 2026-11-30),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products","nitrofurans and metabolites (AOZ, SEM, AMOZ, AHD)",prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P3 (2025-04-01 to 2026-11-30),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",streptomycin and dihydrostreptomycin,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P3 (2025-04-01 to 2026-11-30),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products","nitroimidazoles (dimetridazole, ronidazole, ipronidazole, metronidazole and metabolites)",prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P3 (2025-04-01 to 2026-11-30),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",steroids,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P3 (2025-04-01 to 2026-11-30),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",stilbenes,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P3 (2025-04-01 to 2026-11-30),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",sulfamethoxazole,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P4 (from 2026-12-01),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",carbadox,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P4 (from 2026-12-01),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",chloramphenicol,prohibited,0.0003,mg/kg,2024 gazette p.17-18,EMRL
+P4 (from 2026-12-01),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",chlorpromazine,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P4 (from 2026-12-01),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",clenbuterol,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P4 (from 2026-12-01),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",colistin,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P4 (from 2026-12-01),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",crystal violet (sum with leucocrystal violet),prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P4 (from 2026-12-01),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",glycopeptides,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P4 (from 2026-12-01),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",malachite green (sum with leucomalachite green),prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P4 (from 2026-12-01),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products","nitrofurans and metabolites (AOZ, SEM, AMOZ, AHD)",prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P4 (from 2026-12-01),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",streptomycin and dihydrostreptomycin,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P4 (from 2026-12-01),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products","nitroimidazoles (dimetridazole, ronidazole, ipronidazole, metronidazole and metabolites)",prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P4 (from 2026-12-01),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",steroids,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P4 (from 2026-12-01),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",stilbenes,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P4 (from 2026-12-01),2.3.2(2),"meat and meat products, milk and milk products, poultry and eggs, aquaculture and its products",sulfamethoxazole,prohibited,0.001,mg/kg,2024 gazette p.17-18,EMRL
+P1h (2014-12-03 to 2018-07-19),2.3.2(3),honey,chloramphenicol,"tolerance (LOQ, LC-MS/MS)",0.3,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P1h (2014-12-03 to 2018-07-19),2.3.2(3),honey,nitrofurans and metabolites,"tolerance (LOQ, LC-MS/MS)",0.5,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P1h (2014-12-03 to 2018-07-19),2.3.2(3),honey,sulfonamides and metabolites,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P1h (2014-12-03 to 2018-07-19),2.3.2(3),honey,streptomycin,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P1h (2014-12-03 to 2018-07-19),2.3.2(3),honey,tetracycline,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P1h (2014-12-03 to 2018-07-19),2.3.2(3),honey,oxytetracycline,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P1h (2014-12-03 to 2018-07-19),2.3.2(3),honey,chlortetracycline,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P1h (2014-12-03 to 2018-07-19),2.3.2(3),honey,ampicillin,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P1h (2014-12-03 to 2018-07-19),2.3.2(3),honey,enrofloxacin,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P1h (2014-12-03 to 2018-07-19),2.3.2(3),honey,ciprofloxacin,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P1h (2014-12-03 to 2018-07-19),2.3.2(3),honey,erythromycin,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P1h (2014-12-03 to 2018-07-19),2.3.2(3),honey,tylosin,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P2 (2018-07-20 to 2025-03-31),2.3.2(3),honey,chloramphenicol,"tolerance (LOQ, LC-MS/MS)",0.3,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P2 (2018-07-20 to 2025-03-31),2.3.2(3),honey,nitrofurans and metabolites,"tolerance (LOQ, LC-MS/MS)",0.5,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P2 (2018-07-20 to 2025-03-31),2.3.2(3),honey,sulfonamides and metabolites,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P2 (2018-07-20 to 2025-03-31),2.3.2(3),honey,streptomycin,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P2 (2018-07-20 to 2025-03-31),2.3.2(3),honey,tetracycline,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P2 (2018-07-20 to 2025-03-31),2.3.2(3),honey,oxytetracycline,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P2 (2018-07-20 to 2025-03-31),2.3.2(3),honey,chlortetracycline,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P2 (2018-07-20 to 2025-03-31),2.3.2(3),honey,ampicillin,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P2 (2018-07-20 to 2025-03-31),2.3.2(3),honey,enrofloxacin,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P2 (2018-07-20 to 2025-03-31),2.3.2(3),honey,ciprofloxacin,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P2 (2018-07-20 to 2025-03-31),2.3.2(3),honey,erythromycin,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P2 (2018-07-20 to 2025-03-31),2.3.2(3),honey,tylosin,"tolerance (LOQ, LC-MS/MS)",5.0,ug/kg,compendium vII/vV,inserted by notification of 3 Dec 2014
+P3 (2025-04-01 to 2026-11-30),2.3.2(3),honey (no antibiotic use permitted in honey production),chloramphenicol,MRPL,0.3,ug/kg,2024 gazette p.18,
+P3 (2025-04-01 to 2026-11-30),2.3.2(3),honey (no antibiotic use permitted in honey production),nitrofurans and metabolites,MRPL,1,ug/kg,2024 gazette p.18,
+P3 (2025-04-01 to 2026-11-30),2.3.2(3),honey (no antibiotic use permitted in honey production),sulfonamides and metabolites,MRPL,10,ug/kg,2024 gazette p.18,
+P3 (2025-04-01 to 2026-11-30),2.3.2(3),honey (no antibiotic use permitted in honey production),streptomycin,MRPL,10,ug/kg,2024 gazette p.18,
+P3 (2025-04-01 to 2026-11-30),2.3.2(3),honey (no antibiotic use permitted in honey production),tetracycline,MRPL,10,ug/kg,2024 gazette p.18,
+P3 (2025-04-01 to 2026-11-30),2.3.2(3),honey (no antibiotic use permitted in honey production),oxytetracycline,MRPL,10,ug/kg,2024 gazette p.18,
+P3 (2025-04-01 to 2026-11-30),2.3.2(3),honey (no antibiotic use permitted in honey production),chlortetracycline,MRPL,10,ug/kg,2024 gazette p.18,
+P3 (2025-04-01 to 2026-11-30),2.3.2(3),honey (no antibiotic use permitted in honey production),ampicillin,MRPL,10,ug/kg,2024 gazette p.18,
+P3 (2025-04-01 to 2026-11-30),2.3.2(3),honey (no antibiotic use permitted in honey production),enrofloxacin,MRPL,10,ug/kg,2024 gazette p.18,
+P3 (2025-04-01 to 2026-11-30),2.3.2(3),honey (no antibiotic use permitted in honey production),ciprofloxacin,MRPL,10,ug/kg,2024 gazette p.18,
+P3 (2025-04-01 to 2026-11-30),2.3.2(3),honey (no antibiotic use permitted in honey production),erythromycin,MRPL,10,ug/kg,2024 gazette p.18,
+P3 (2025-04-01 to 2026-11-30),2.3.2(3),honey (no antibiotic use permitted in honey production),tylosin,MRPL,10,ug/kg,2024 gazette p.18,
+P4 (from 2026-12-01),2.3.2(3),honey (no antibiotic use permitted in honey production),chloramphenicol,MRPL,0.3,ug/kg,2024 gazette p.18,
+P4 (from 2026-12-01),2.3.2(3),honey (no antibiotic use permitted in honey production),nitrofurans and metabolites,MRPL,1,ug/kg,2024 gazette p.18,
+P4 (from 2026-12-01),2.3.2(3),honey (no antibiotic use permitted in honey production),sulfonamides and metabolites,MRPL,10,ug/kg,2024 gazette p.18,
+P4 (from 2026-12-01),2.3.2(3),honey (no antibiotic use permitted in honey production),streptomycin,MRPL,10,ug/kg,2024 gazette p.18,
+P4 (from 2026-12-01),2.3.2(3),honey (no antibiotic use permitted in honey production),tetracycline,MRPL,10,ug/kg,2024 gazette p.18,
+P4 (from 2026-12-01),2.3.2(3),honey (no antibiotic use permitted in honey production),oxytetracycline,MRPL,10,ug/kg,2024 gazette p.18,
+P4 (from 2026-12-01),2.3.2(3),honey (no antibiotic use permitted in honey production),chlortetracycline,MRPL,10,ug/kg,2024 gazette p.18,
+P4 (from 2026-12-01),2.3.2(3),honey (no antibiotic use permitted in honey production),ampicillin,MRPL,10,ug/kg,2024 gazette p.18,
+P4 (from 2026-12-01),2.3.2(3),honey (no antibiotic use permitted in honey production),enrofloxacin,MRPL,10,ug/kg,2024 gazette p.18,
+P4 (from 2026-12-01),2.3.2(3),honey (no antibiotic use permitted in honey production),ciprofloxacin,MRPL,10,ug/kg,2024 gazette p.18,
+P4 (from 2026-12-01),2.3.2(3),honey (no antibiotic use permitted in honey production),erythromycin,MRPL,10,ug/kg,2024 gazette p.18,
+P4 (from 2026-12-01),2.3.2(3),honey (no antibiotic use permitted in honey production),tylosin,MRPL,10,ug/kg,2024 gazette p.18,
+P4 (from 2026-12-01),2.3.2(4) row 45,"sea foods including shrimps, prawns or any other variety of fish and fishery products",trimethoprim,tolerance,0.05,mg/kg,2026 gazette p.6,2.3.2(1) omitted from 1 Dec 2026
+P4 (from 2026-12-01),2.3.2(4) row 50,"sea foods including shrimps, prawns or any other variety of fish and fishery products",oxolinic acid,tolerance,0.3,mg/kg,2026 gazette p.6,new row

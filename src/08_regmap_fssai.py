@@ -89,6 +89,10 @@ def main():
     print("P3 rows:", len(p3), "| drugs:", p3["serial"].nunique(), "| serials:", sorted(p3["serial"].unique()))
     missing = sorted(set(range(1, 50)) - set(p3["serial"]))
     print("serials with no limit row:", missing)
+    p2 = parse_tolerance("FSSAI_CTR_compendium_vV_2020-08-19.pdf", range(41, 60))
+    p2.to_csv(os.path.join(OUT, "fssai_tolerance_P2_2018-07-20.csv"), index=False)
+    print("P2 rows:", len(p2), "| drugs:", p2["serial"].nunique(), "| missing serials:", sorted(set(range(1, 104)) - set(p2["serial"])))
+    # Clauses (1)-(3) and the 2026 changes are short lists, entered by hand from the same sources: regulatory/fssai_lists.csv
 
 
 if __name__ == "__main__":
