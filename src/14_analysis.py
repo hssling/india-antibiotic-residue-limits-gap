@@ -72,7 +72,19 @@ def gap_pairs(R, L):
                          "fssai_basis": st["basis"] if st is not None else ""})
     G = pd.DataFrame(rows)
     # one pair per study x drug x food x period (subgroups collapse)
-    return G.drop_duplicates(["record_id", "drug_inn", "food", "period"])
+    G = G.drop_duplicates(["record_id", "drug_inn", "food", "period"])
+    C = pd.read_csv(os.path.join(REPO, "regulatory", "comparator_lookup.csv"))[
+        ["drug_inn", "food_cat", "codex_status", "codex_mrl", "eu_status", "eu_mrl"]]
+    G = G.merge(C.rename(columns={"food_cat": "food"}), how="left", on=["drug_inn", "food"])
+    G["codex_status"] = G["codex_status"].fillna("no Codex MRL")
+    G["eu_status"] = G["eu_status"].fillna("not authorised")
+    W = pd.read_csv(os.path.join(REPO, "regulatory", "who_mia_map.csv"))[["drug_inn", "who_category"]]
+    G = G.merge(W, how="left", on="drug_inn")
+    by_class = {"tetracyclines": "HIA", "sulfonamides": "HIA", "diaminopyrimidines": "HIA", "fluoroquinolones": "HPCIA",
+                "quinolones": "HPCIA", "aminoglycosides": "CIA", "amphenicols": "HIA", "nitrofurans": "IA",
+                "nitroimidazoles": "HIA", "macrolides": "CIA", "polymyxins": "HPCIA"}       # WHO MIA 2024 class level
+    G["who_category"] = G["who_category"].fillna(G["drug_class"].map(by_class))
+    return G
 
 
 def pooled(df, k_col, n_col):
@@ -144,6 +156,9 @@ def main():
         "studies_with_prohibited_detection": sorted(surv.loc[surv["status"] == "prohibited", "record_id"].unique()),
         "prohibited_pairs": surv.loc[surv["status"] == "prohibited", ["record_id", "drug_inn", "food", "period"]].to_dict("records"),
         "not_listed_drugs": surv.loc[surv["status"] == "not listed"].groupby(["drug_inn", "food"]).size().to_dict(),
+        "who_category_of_detected_pairs": surv["who_category"].fillna("unclassified").value_counts().to_dict(),
+        "not_listed_with_codex_or_eu_mrl": int(((surv["status"] == "not listed") & ((surv["codex_status"] == "MRL") | (surv["eu_status"] == "MRL"))).sum()),
+        "not_listed_hpcia": sorted(set(surv.loc[(surv["status"] == "not listed") & (surv["who_category"] == "HPCIA"), "drug_inn"])),
         "uncertain_period_pairs": G[G["period_uncertain"]][["record_id", "drug_inn", "food", "period", "status"]].to_dict("records"),
     }
     summ["not_listed_drugs"] = {f"{k[0]}|{k[1]}": v for k, v in summ["not_listed_drugs"].items()}
@@ -181,7 +196,8 @@ def main():
     summ["export_evidence"] = G[G["evidence_type"] == "export_evidence"][["record_id", "drug_inn", "food", "status"]].to_dict("records")
     json.dump(summ, open(os.path.join(OUT, "gap_summary.json"), "w"), indent=1, default=str)
     print(json.dumps({k: summ[k] for k in ("detected_pairs_primary", "status_share_primary", "status_by_period",
-                                           "studies_with_prohibited_detection", "not_listed_drugs")}, indent=1, default=str))
+                                           "studies_with_prohibited_detection", "who_category_of_detected_pairs",
+                                           "not_listed_with_codex_or_eu_mrl", "not_listed_hpcia")}, indent=1, default=str))
     print(M[M["subset"] == "all"][["food", "measure", "k_studies", "n", "pooled", "lo", "hi", "i2", "pi_lo", "pi_hi"]].round(3).to_string())
 
 

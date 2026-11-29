@@ -1,0 +1,1310 @@
+drug_inn,food_cat,codex_mrl,eu_mrl,who_class,who_category,codex_status,eu_status
+acepromazine,milk,,,,,no Codex MRL,not authorised
+acepromazine,meat,,,,,no Codex MRL,not authorised
+acepromazine,poultry_meat,,,,,no Codex MRL,not authorised
+acepromazine,eggs,,,,,no Codex MRL,not authorised
+acepromazine,fish,,,,,no Codex MRL,not authorised
+acepromazine,shrimp_prawn,,,,,no Codex MRL,not authorised
+acepromazine,honey,,,,,no Codex MRL,not authorised
+albendazole,milk,,,,,no Codex MRL,not authorised
+albendazole,meat,,,,,no Codex MRL,not authorised
+albendazole,poultry_meat,,,,,no Codex MRL,not authorised
+albendazole,eggs,,,,,no Codex MRL,not authorised
+albendazole,fish,,,,,no Codex MRL,not authorised
+albendazole,shrimp_prawn,,,,,no Codex MRL,not authorised
+albendazole,honey,,,,,no Codex MRL,not authorised
+amitraz,milk,,,,,no Codex MRL,not authorised
+amitraz,meat,,,,,no Codex MRL,not authorised
+amitraz,poultry_meat,,,,,no Codex MRL,not authorised
+amitraz,eggs,,,,,no Codex MRL,not authorised
+amitraz,fish,,,,,no Codex MRL,not authorised
+amitraz,shrimp_prawn,,,,,no Codex MRL,not authorised
+amitraz,honey,,,,,no Codex MRL,not authorised
+amoxicillin,milk,4.0,4.0,Penicillins (aminopenicillins),HIA,MRL,MRL
+amoxicillin,meat,50.0,50.0,Penicillins (aminopenicillins),HIA,MRL,MRL
+amoxicillin,poultry_meat,,50.0,Penicillins (aminopenicillins),HIA,no Codex MRL,MRL
+amoxicillin,eggs,,,Penicillins (aminopenicillins),HIA,no Codex MRL,not authorised
+amoxicillin,fish,50.0,50.0,Penicillins (aminopenicillins),HIA,MRL,MRL
+amoxicillin,shrimp_prawn,,50.0,Penicillins (aminopenicillins),HIA,no Codex MRL,MRL
+amoxicillin,honey,,,Penicillins (aminopenicillins),HIA,no Codex MRL,not authorised
+ampicillin,milk,,4.0,Penicillins (aminopenicillins),HIA,no Codex MRL,MRL
+ampicillin,meat,,50.0,Penicillins (aminopenicillins),HIA,no Codex MRL,MRL
+ampicillin,poultry_meat,,50.0,Penicillins (aminopenicillins),HIA,no Codex MRL,MRL
+ampicillin,eggs,,,Penicillins (aminopenicillins),HIA,no Codex MRL,not authorised
+ampicillin,fish,50.0,50.0,Penicillins (aminopenicillins),HIA,MRL,MRL
+ampicillin,shrimp_prawn,,50.0,Penicillins (aminopenicillins),HIA,no Codex MRL,MRL
+ampicillin,honey,,,Penicillins (aminopenicillins),HIA,no Codex MRL,not authorised
+amprolium,milk,,,,,no Codex MRL,not authorised
+amprolium,meat,,,,,no Codex MRL,not authorised
+amprolium,poultry_meat,,,,,no Codex MRL,not authorised
+amprolium,eggs,,,,,no Codex MRL,not authorised
+amprolium,fish,,,,,no Codex MRL,not authorised
+amprolium,shrimp_prawn,,,,,no Codex MRL,not authorised
+amprolium,honey,,,,,no Codex MRL,not authorised
+apramycin,milk,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+apramycin,meat,,1000.0,Aminoglycosides,CIA,no Codex MRL,MRL
+apramycin,poultry_meat,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+apramycin,eggs,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+apramycin,fish,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+apramycin,shrimp_prawn,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+apramycin,honey,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+aristolochia spp,milk,,,,,no Codex MRL,not authorised
+aristolochia spp,meat,,,,,no Codex MRL,not authorised
+aristolochia spp,poultry_meat,,,,,no Codex MRL,not authorised
+aristolochia spp,eggs,,,,,no Codex MRL,not authorised
+aristolochia spp,fish,,,,,no Codex MRL,not authorised
+aristolochia spp,shrimp_prawn,,,,,no Codex MRL,not authorised
+aristolochia spp,honey,,,,,no Codex MRL,not authorised
+aspirin,milk,,,,,no Codex MRL,not authorised
+aspirin,meat,,,,,no Codex MRL,not authorised
+aspirin,poultry_meat,,,,,no Codex MRL,not authorised
+aspirin,eggs,,,,,no Codex MRL,not authorised
+aspirin,fish,,,,,no Codex MRL,not authorised
+aspirin,shrimp_prawn,,,,,no Codex MRL,not authorised
+aspirin,honey,,,,,no Codex MRL,not authorised
+avilamycin,milk,,,Orthosomycins,not medically important,no Codex MRL,not authorised
+avilamycin,meat,200.0,50.0,Orthosomycins,not medically important,MRL,MRL
+avilamycin,poultry_meat,200.0,50.0,Orthosomycins,not medically important,MRL,MRL
+avilamycin,eggs,,,Orthosomycins,not medically important,no Codex MRL,not authorised
+avilamycin,fish,,,Orthosomycins,not medically important,no Codex MRL,not authorised
+avilamycin,shrimp_prawn,,,Orthosomycins,not medically important,no Codex MRL,not authorised
+avilamycin,honey,,,Orthosomycins,not medically important,no Codex MRL,not authorised
+avoparcin,milk,,,,,no Codex MRL,not authorised
+avoparcin,meat,,,,,no Codex MRL,not authorised
+avoparcin,poultry_meat,,,,,no Codex MRL,not authorised
+avoparcin,eggs,,,,,no Codex MRL,not authorised
+avoparcin,fish,,,,,no Codex MRL,not authorised
+avoparcin,shrimp_prawn,,,,,no Codex MRL,not authorised
+avoparcin,honey,,,,,no Codex MRL,not authorised
+bacitracin,milk,,100.0,Cyclic polypeptides,IA,no Codex MRL,MRL
+bacitracin,meat,,150.0,Cyclic polypeptides,IA,no Codex MRL,MRL
+bacitracin,poultry_meat,,,Cyclic polypeptides,IA,no Codex MRL,not authorised
+bacitracin,eggs,,,Cyclic polypeptides,IA,no Codex MRL,not authorised
+bacitracin,fish,,,Cyclic polypeptides,IA,no Codex MRL,not authorised
+bacitracin,shrimp_prawn,,,Cyclic polypeptides,IA,no Codex MRL,not authorised
+bacitracin,honey,,,Cyclic polypeptides,IA,no Codex MRL,not authorised
+bambermycin,milk,,,Phosphoglycolipids,not medically important,no Codex MRL,not authorised
+bambermycin,meat,,,Phosphoglycolipids,not medically important,no Codex MRL,not authorised
+bambermycin,poultry_meat,,100.0,Phosphoglycolipids,not medically important,no Codex MRL,MRL
+bambermycin,eggs,,,Phosphoglycolipids,not medically important,no Codex MRL,not authorised
+bambermycin,fish,,,Phosphoglycolipids,not medically important,no Codex MRL,not authorised
+bambermycin,shrimp_prawn,,,Phosphoglycolipids,not medically important,no Codex MRL,not authorised
+bambermycin,honey,,,Phosphoglycolipids,not medically important,no Codex MRL,not authorised
+baquiloprim,milk,,30.0,,,no Codex MRL,MRL
+baquiloprim,meat,,,,,no Codex MRL,not authorised
+baquiloprim,poultry_meat,,,,,no Codex MRL,not authorised
+baquiloprim,eggs,,,,,no Codex MRL,not authorised
+baquiloprim,fish,,,,,no Codex MRL,not authorised
+baquiloprim,shrimp_prawn,,,,,no Codex MRL,not authorised
+baquiloprim,honey,,,,,no Codex MRL,not authorised
+benzylpenicillin,milk,4.0,4.0,Penicillins (narrow spectrum),HIA,MRL,MRL
+benzylpenicillin,meat,50.0,50.0,Penicillins (narrow spectrum),HIA,MRL,MRL
+benzylpenicillin,poultry_meat,50.0,50.0,Penicillins (narrow spectrum),HIA,MRL,MRL
+benzylpenicillin,eggs,,,Penicillins (narrow spectrum),HIA,no Codex MRL,not authorised
+benzylpenicillin,fish,,50.0,Penicillins (narrow spectrum),HIA,no Codex MRL,MRL
+benzylpenicillin,shrimp_prawn,,50.0,Penicillins (narrow spectrum),HIA,no Codex MRL,MRL
+benzylpenicillin,honey,,,Penicillins (narrow spectrum),HIA,no Codex MRL,not authorised
+buqarvaquone,milk,,,,,no Codex MRL,not authorised
+buqarvaquone,meat,,,,,no Codex MRL,not authorised
+buqarvaquone,poultry_meat,,,,,no Codex MRL,not authorised
+buqarvaquone,eggs,,,,,no Codex MRL,not authorised
+buqarvaquone,fish,,,,,no Codex MRL,not authorised
+buqarvaquone,shrimp_prawn,,,,,no Codex MRL,not authorised
+buqarvaquone,honey,,,,,no Codex MRL,not authorised
+buserelin,milk,,,,,no Codex MRL,not authorised
+buserelin,meat,,,,,no Codex MRL,not authorised
+buserelin,poultry_meat,,,,,no Codex MRL,not authorised
+buserelin,eggs,,,,,no Codex MRL,not authorised
+buserelin,fish,,,,,no Codex MRL,not authorised
+buserelin,shrimp_prawn,,,,,no Codex MRL,not authorised
+buserelin,honey,,,,,no Codex MRL,not authorised
+butafosfane,milk,,,,,no Codex MRL,not authorised
+butafosfane,meat,,,,,no Codex MRL,not authorised
+butafosfane,poultry_meat,,,,,no Codex MRL,not authorised
+butafosfane,eggs,,,,,no Codex MRL,not authorised
+butafosfane,fish,,,,,no Codex MRL,not authorised
+butafosfane,shrimp_prawn,,,,,no Codex MRL,not authorised
+butafosfane,honey,,,,,no Codex MRL,not authorised
+butaphosphan,milk,,,,,no Codex MRL,not authorised
+butaphosphan,meat,,,,,no Codex MRL,not authorised
+butaphosphan,poultry_meat,,,,,no Codex MRL,not authorised
+butaphosphan,eggs,,,,,no Codex MRL,not authorised
+butaphosphan,fish,,,,,no Codex MRL,not authorised
+butaphosphan,shrimp_prawn,,,,,no Codex MRL,not authorised
+butaphosphan,honey,,,,,no Codex MRL,not authorised
+calcium,milk,,,,,no Codex MRL,not authorised
+calcium,meat,,,,,no Codex MRL,not authorised
+calcium,poultry_meat,,,,,no Codex MRL,not authorised
+calcium,eggs,,,,,no Codex MRL,not authorised
+calcium,fish,,,,,no Codex MRL,not authorised
+calcium,shrimp_prawn,,,,,no Codex MRL,not authorised
+calcium,honey,,,,,no Codex MRL,not authorised
+carbadox,milk,,,Quinoxalines,not medically important,RMR,not authorised
+carbadox,meat,,,Quinoxalines,not medically important,RMR,not authorised
+carbadox,poultry_meat,,,Quinoxalines,not medically important,RMR,not authorised
+carbadox,eggs,,,Quinoxalines,not medically important,RMR,not authorised
+carbadox,fish,,,Quinoxalines,not medically important,RMR,not authorised
+carbadox,shrimp_prawn,,,Quinoxalines,not medically important,RMR,not authorised
+carbadox,honey,,,Quinoxalines,not medically important,RMR,not authorised
+carboprost,milk,,,,,no Codex MRL,not authorised
+carboprost,meat,,,,,no Codex MRL,not authorised
+carboprost,poultry_meat,,,,,no Codex MRL,not authorised
+carboprost,eggs,,,,,no Codex MRL,not authorised
+carboprost,fish,,,,,no Codex MRL,not authorised
+carboprost,shrimp_prawn,,,,,no Codex MRL,not authorised
+carboprost,honey,,,,,no Codex MRL,not authorised
+cefacetrile,milk,,125.0,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,MRL
+cefacetrile,meat,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefacetrile,poultry_meat,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefacetrile,eggs,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefacetrile,fish,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefacetrile,shrimp_prawn,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefacetrile,honey,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefalexin,milk,,100.0,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,MRL
+cefalexin,meat,,200.0,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,MRL
+cefalexin,poultry_meat,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefalexin,eggs,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefalexin,fish,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefalexin,shrimp_prawn,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefalexin,honey,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefalonium,milk,,20.0,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,MRL
+cefalonium,meat,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefalonium,poultry_meat,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefalonium,eggs,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefalonium,fish,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefalonium,shrimp_prawn,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefalonium,honey,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefapirin,milk,,60.0,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,MRL
+cefapirin,meat,,50.0,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,MRL
+cefapirin,poultry_meat,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefapirin,eggs,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefapirin,fish,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefapirin,shrimp_prawn,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefapirin,honey,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefazolin,milk,,50.0,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,MRL
+cefazolin,meat,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefazolin,poultry_meat,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefazolin,eggs,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefazolin,fish,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefazolin,shrimp_prawn,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefazolin,honey,,,Cephalosporins (1st and 2nd generation) and cephamycins,HIA,no Codex MRL,not authorised
+cefoperazone,milk,,50.0,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,MRL
+cefoperazone,meat,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+cefoperazone,poultry_meat,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+cefoperazone,eggs,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+cefoperazone,fish,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+cefoperazone,shrimp_prawn,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+cefoperazone,honey,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+cefquinome,milk,,20.0,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,MRL
+cefquinome,meat,,50.0,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,MRL
+cefquinome,poultry_meat,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+cefquinome,eggs,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+cefquinome,fish,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+cefquinome,shrimp_prawn,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+cefquinome,honey,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+cefquinone,milk,,,,,no Codex MRL,not authorised
+cefquinone,meat,,,,,no Codex MRL,not authorised
+cefquinone,poultry_meat,,,,,no Codex MRL,not authorised
+cefquinone,eggs,,,,,no Codex MRL,not authorised
+cefquinone,fish,,,,,no Codex MRL,not authorised
+cefquinone,shrimp_prawn,,,,,no Codex MRL,not authorised
+cefquinone,honey,,,,,no Codex MRL,not authorised
+ceftiofur,milk,100.0,100.0,"Cephalosporins (3rd, 4th generation)",HPCIA,MRL,MRL
+ceftiofur,meat,1000.0,1000.0,"Cephalosporins (3rd, 4th generation)",HPCIA,MRL,MRL
+ceftiofur,poultry_meat,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+ceftiofur,eggs,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+ceftiofur,fish,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+ceftiofur,shrimp_prawn,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+ceftiofur,honey,,,"Cephalosporins (3rd, 4th generation)",HPCIA,no Codex MRL,not authorised
+chloral,milk,,,,,no Codex MRL,not authorised
+chloral,meat,,,,,no Codex MRL,not authorised
+chloral,poultry_meat,,,,,no Codex MRL,not authorised
+chloral,eggs,,,,,no Codex MRL,not authorised
+chloral,fish,,,,,no Codex MRL,not authorised
+chloral,shrimp_prawn,,,,,no Codex MRL,not authorised
+chloral,honey,,,,,no Codex MRL,not authorised
+chloramphenicol,milk,,,Amphenicols,HIA,RMR,prohibited
+chloramphenicol,meat,,,Amphenicols,HIA,RMR,prohibited
+chloramphenicol,poultry_meat,,,Amphenicols,HIA,RMR,prohibited
+chloramphenicol,eggs,,,Amphenicols,HIA,RMR,prohibited
+chloramphenicol,fish,,,Amphenicols,HIA,RMR,prohibited
+chloramphenicol,shrimp_prawn,,,Amphenicols,HIA,RMR,prohibited
+chloramphenicol,honey,,,Amphenicols,HIA,RMR,prohibited
+chloroform,milk,,,,,no Codex MRL,not authorised
+chloroform,meat,,,,,no Codex MRL,not authorised
+chloroform,poultry_meat,,,,,no Codex MRL,not authorised
+chloroform,eggs,,,,,no Codex MRL,not authorised
+chloroform,fish,,,,,no Codex MRL,not authorised
+chloroform,shrimp_prawn,,,,,no Codex MRL,not authorised
+chloroform,honey,,,,,no Codex MRL,not authorised
+chlorpromazine,milk,,,,,RMR,prohibited
+chlorpromazine,meat,,,,,RMR,prohibited
+chlorpromazine,poultry_meat,,,,,RMR,prohibited
+chlorpromazine,eggs,,,,,RMR,prohibited
+chlorpromazine,fish,,,,,RMR,prohibited
+chlorpromazine,shrimp_prawn,,,,,RMR,prohibited
+chlorpromazine,honey,,,,,RMR,prohibited
+chlortetracycline,milk,100.0,100.0,Tetracyclines,HIA,MRL,MRL
+chlortetracycline,meat,200.0,100.0,Tetracyclines,HIA,MRL,MRL
+chlortetracycline,poultry_meat,200.0,100.0,Tetracyclines,HIA,MRL,MRL
+chlortetracycline,eggs,400.0,200.0,Tetracyclines,HIA,MRL,MRL
+chlortetracycline,fish,200.0,100.0,Tetracyclines,HIA,MRL,MRL
+chlortetracycline,shrimp_prawn,200.0,100.0,Tetracyclines,HIA,MRL,MRL
+chlortetracycline,honey,,,Tetracyclines,HIA,no Codex MRL,not authorised
+ciprofloxacin,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised
+ciprofloxacin,meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+ciprofloxacin,poultry_meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+ciprofloxacin,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+ciprofloxacin,fish,,,Quinolones,HPCIA,no Codex MRL,not authorised
+ciprofloxacin,shrimp_prawn,,,Quinolones,HPCIA,no Codex MRL,not authorised
+ciprofloxacin,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+clavulanic acid,milk,,200.0,,,no Codex MRL,MRL
+clavulanic acid,meat,,100.0,,,no Codex MRL,MRL
+clavulanic acid,poultry_meat,,,,,no Codex MRL,not authorised
+clavulanic acid,eggs,,,,,no Codex MRL,not authorised
+clavulanic acid,fish,,,,,no Codex MRL,not authorised
+clavulanic acid,shrimp_prawn,,,,,no Codex MRL,not authorised
+clavulanic acid,honey,,,,,no Codex MRL,not authorised
+clenbuterol,milk,,,,,no Codex MRL,not authorised
+clenbuterol,meat,,,,,no Codex MRL,not authorised
+clenbuterol,poultry_meat,,,,,no Codex MRL,not authorised
+clenbuterol,eggs,,,,,no Codex MRL,not authorised
+clenbuterol,fish,,,,,no Codex MRL,not authorised
+clenbuterol,shrimp_prawn,,,,,no Codex MRL,not authorised
+clenbuterol,honey,,,,,no Codex MRL,not authorised
+clenbutrol,milk,,,,,no Codex MRL,not authorised
+clenbutrol,meat,,,,,no Codex MRL,not authorised
+clenbutrol,poultry_meat,,,,,no Codex MRL,not authorised
+clenbutrol,eggs,,,,,no Codex MRL,not authorised
+clenbutrol,fish,,,,,no Codex MRL,not authorised
+clenbutrol,shrimp_prawn,,,,,no Codex MRL,not authorised
+clenbutrol,honey,,,,,no Codex MRL,not authorised
+clopidol,milk,,,,,no Codex MRL,not authorised
+clopidol,meat,,,,,no Codex MRL,not authorised
+clopidol,poultry_meat,,,,,no Codex MRL,not authorised
+clopidol,eggs,,,,,no Codex MRL,not authorised
+clopidol,fish,,,,,no Codex MRL,not authorised
+clopidol,shrimp_prawn,,,,,no Codex MRL,not authorised
+clopidol,honey,,,,,no Codex MRL,not authorised
+clorsulon,milk,,,,,no Codex MRL,not authorised
+clorsulon,meat,,,,,no Codex MRL,not authorised
+clorsulon,poultry_meat,,,,,no Codex MRL,not authorised
+clorsulon,eggs,,,,,no Codex MRL,not authorised
+clorsulon,fish,,,,,no Codex MRL,not authorised
+clorsulon,shrimp_prawn,,,,,no Codex MRL,not authorised
+clorsulon,honey,,,,,no Codex MRL,not authorised
+closantel,milk,,,,,no Codex MRL,not authorised
+closantel,meat,,,,,no Codex MRL,not authorised
+closantel,poultry_meat,,,,,no Codex MRL,not authorised
+closantel,eggs,,,,,no Codex MRL,not authorised
+closantel,fish,,,,,no Codex MRL,not authorised
+closantel,shrimp_prawn,,,,,no Codex MRL,not authorised
+closantel,honey,,,,,no Codex MRL,not authorised
+closprostenol,milk,,,,,no Codex MRL,not authorised
+closprostenol,meat,,,,,no Codex MRL,not authorised
+closprostenol,poultry_meat,,,,,no Codex MRL,not authorised
+closprostenol,eggs,,,,,no Codex MRL,not authorised
+closprostenol,fish,,,,,no Codex MRL,not authorised
+closprostenol,shrimp_prawn,,,,,no Codex MRL,not authorised
+closprostenol,honey,,,,,no Codex MRL,not authorised
+cloxacillin,milk,,30.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+cloxacillin,meat,,300.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+cloxacillin,poultry_meat,,300.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+cloxacillin,eggs,,,Penicillins (anti-staphylococcal),HIA,no Codex MRL,not authorised
+cloxacillin,fish,,300.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+cloxacillin,shrimp_prawn,,300.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+cloxacillin,honey,,,Penicillins (anti-staphylococcal),HIA,no Codex MRL,not authorised
+colchicine,milk,,,,,no Codex MRL,not authorised
+colchicine,meat,,,,,no Codex MRL,not authorised
+colchicine,poultry_meat,,,,,no Codex MRL,not authorised
+colchicine,eggs,,,,,no Codex MRL,not authorised
+colchicine,fish,,,,,no Codex MRL,not authorised
+colchicine,shrimp_prawn,,,,,no Codex MRL,not authorised
+colchicine,honey,,,,,no Codex MRL,not authorised
+colistin,milk,50.0,50.0,Polymyxins,HPCIA,MRL,MRL
+colistin,meat,150.0,150.0,Polymyxins,HPCIA,MRL,MRL
+colistin,poultry_meat,150.0,150.0,Polymyxins,HPCIA,MRL,MRL
+colistin,eggs,300.0,300.0,Polymyxins,HPCIA,MRL,MRL
+colistin,fish,,150.0,Polymyxins,HPCIA,no Codex MRL,MRL
+colistin,shrimp_prawn,,150.0,Polymyxins,HPCIA,no Codex MRL,MRL
+colistin,honey,,,Polymyxins,HPCIA,no Codex MRL,not authorised
+crystal violet,milk,,,,,no Codex MRL,not authorised
+crystal violet,meat,,,,,no Codex MRL,not authorised
+crystal violet,poultry_meat,,,,,no Codex MRL,not authorised
+crystal violet,eggs,,,,,no Codex MRL,not authorised
+crystal violet,fish,,,,,no Codex MRL,not authorised
+crystal violet,shrimp_prawn,,,,,no Codex MRL,not authorised
+crystal violet,honey,,,,,no Codex MRL,not authorised
+danofloxacin,milk,,30.0,Quinolones,HPCIA,no Codex MRL,MRL
+danofloxacin,meat,100.0,100.0,Quinolones,HPCIA,MRL,MRL
+danofloxacin,poultry_meat,200.0,100.0,Quinolones,HPCIA,MRL,MRL
+danofloxacin,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+danofloxacin,fish,,100.0,Quinolones,HPCIA,no Codex MRL,MRL
+danofloxacin,shrimp_prawn,,100.0,Quinolones,HPCIA,no Codex MRL,MRL
+danofloxacin,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+dapsone,milk,,,Sulfones,HUO,no Codex MRL,prohibited
+dapsone,meat,,,Sulfones,HUO,no Codex MRL,prohibited
+dapsone,poultry_meat,,,Sulfones,HUO,no Codex MRL,prohibited
+dapsone,eggs,,,Sulfones,HUO,no Codex MRL,prohibited
+dapsone,fish,,,Sulfones,HUO,no Codex MRL,prohibited
+dapsone,shrimp_prawn,,,Sulfones,HUO,no Codex MRL,prohibited
+dapsone,honey,,,Sulfones,HUO,no Codex MRL,prohibited
+dexcloprostenolum,milk,,,,,no Codex MRL,not authorised
+dexcloprostenolum,meat,,,,,no Codex MRL,not authorised
+dexcloprostenolum,poultry_meat,,,,,no Codex MRL,not authorised
+dexcloprostenolum,eggs,,,,,no Codex MRL,not authorised
+dexcloprostenolum,fish,,,,,no Codex MRL,not authorised
+dexcloprostenolum,shrimp_prawn,,,,,no Codex MRL,not authorised
+dexcloprostenolum,honey,,,,,no Codex MRL,not authorised
+dicloxacillin,milk,,30.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+dicloxacillin,meat,,300.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+dicloxacillin,poultry_meat,,300.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+dicloxacillin,eggs,,,Penicillins (anti-staphylococcal),HIA,no Codex MRL,not authorised
+dicloxacillin,fish,,300.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+dicloxacillin,shrimp_prawn,,300.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+dicloxacillin,honey,,,Penicillins (anti-staphylococcal),HIA,no Codex MRL,not authorised
+diethylcarbamazine,milk,,,,,no Codex MRL,not authorised
+diethylcarbamazine,meat,,,,,no Codex MRL,not authorised
+diethylcarbamazine,poultry_meat,,,,,no Codex MRL,not authorised
+diethylcarbamazine,eggs,,,,,no Codex MRL,not authorised
+diethylcarbamazine,fish,,,,,no Codex MRL,not authorised
+diethylcarbamazine,shrimp_prawn,,,,,no Codex MRL,not authorised
+diethylcarbamazine,honey,,,,,no Codex MRL,not authorised
+diethylstilbestrol,milk,,,,,no Codex MRL,not authorised
+diethylstilbestrol,meat,,,,,no Codex MRL,not authorised
+diethylstilbestrol,poultry_meat,,,,,no Codex MRL,not authorised
+diethylstilbestrol,eggs,,,,,no Codex MRL,not authorised
+diethylstilbestrol,fish,,,,,no Codex MRL,not authorised
+diethylstilbestrol,shrimp_prawn,,,,,no Codex MRL,not authorised
+diethylstilbestrol,honey,,,,,no Codex MRL,not authorised
+difloxacin,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised
+difloxacin,meat,,300.0,Quinolones,HPCIA,no Codex MRL,MRL
+difloxacin,poultry_meat,,300.0,Quinolones,HPCIA,no Codex MRL,MRL
+difloxacin,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+difloxacin,fish,,300.0,Quinolones,HPCIA,no Codex MRL,MRL
+difloxacin,shrimp_prawn,,300.0,Quinolones,HPCIA,no Codex MRL,MRL
+difloxacin,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+dihydrostreptomycin,milk,200.0,200.0,Aminoglycosides,CIA,MRL,MRL
+dihydrostreptomycin,meat,600.0,500.0,Aminoglycosides,CIA,MRL,MRL
+dihydrostreptomycin,poultry_meat,600.0,,Aminoglycosides,CIA,MRL,not authorised
+dihydrostreptomycin,eggs,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+dihydrostreptomycin,fish,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+dihydrostreptomycin,shrimp_prawn,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+dihydrostreptomycin,honey,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+dimetridazole,milk,,,Nitroimidazoles,HIA,RMR,prohibited
+dimetridazole,meat,,,Nitroimidazoles,HIA,RMR,prohibited
+dimetridazole,poultry_meat,,,Nitroimidazoles,HIA,RMR,prohibited
+dimetridazole,eggs,,,Nitroimidazoles,HIA,RMR,prohibited
+dimetridazole,fish,,,Nitroimidazoles,HIA,RMR,prohibited
+dimetridazole,shrimp_prawn,,,Nitroimidazoles,HIA,RMR,prohibited
+dimetridazole,honey,,,Nitroimidazoles,HIA,RMR,prohibited
+diminazene,milk,,,,,no Codex MRL,not authorised
+diminazene,meat,,,,,no Codex MRL,not authorised
+diminazene,poultry_meat,,,,,no Codex MRL,not authorised
+diminazene,eggs,,,,,no Codex MRL,not authorised
+diminazene,fish,,,,,no Codex MRL,not authorised
+diminazene,shrimp_prawn,,,,,no Codex MRL,not authorised
+diminazene,honey,,,,,no Codex MRL,not authorised
+dinitolmide,milk,,,,,no Codex MRL,not authorised
+dinitolmide,meat,,,,,no Codex MRL,not authorised
+dinitolmide,poultry_meat,,,,,no Codex MRL,not authorised
+dinitolmide,eggs,,,,,no Codex MRL,not authorised
+dinitolmide,fish,,,,,no Codex MRL,not authorised
+dinitolmide,shrimp_prawn,,,,,no Codex MRL,not authorised
+dinitolmide,honey,,,,,no Codex MRL,not authorised
+doramectin,milk,,,,,no Codex MRL,not authorised
+doramectin,meat,,,,,no Codex MRL,not authorised
+doramectin,poultry_meat,,,,,no Codex MRL,not authorised
+doramectin,eggs,,,,,no Codex MRL,not authorised
+doramectin,fish,,,,,no Codex MRL,not authorised
+doramectin,shrimp_prawn,,,,,no Codex MRL,not authorised
+doramectin,honey,,,,,no Codex MRL,not authorised
+doxycycline,milk,,,Tetracyclines,HIA,no Codex MRL,not authorised
+doxycycline,meat,,100.0,Tetracyclines,HIA,no Codex MRL,MRL
+doxycycline,poultry_meat,,100.0,Tetracyclines,HIA,no Codex MRL,MRL
+doxycycline,eggs,,,Tetracyclines,HIA,no Codex MRL,not authorised
+doxycycline,fish,,100.0,Tetracyclines,HIA,no Codex MRL,MRL
+doxycycline,shrimp_prawn,,100.0,Tetracyclines,HIA,no Codex MRL,MRL
+doxycycline,honey,,,Tetracyclines,HIA,no Codex MRL,not authorised
+enoxacin,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised
+enoxacin,meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+enoxacin,poultry_meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+enoxacin,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+enoxacin,fish,,,Quinolones,HPCIA,no Codex MRL,not authorised
+enoxacin,shrimp_prawn,,,Quinolones,HPCIA,no Codex MRL,not authorised
+enoxacin,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+enrofloxacin,milk,,100.0,Quinolones,HPCIA,no Codex MRL,MRL
+enrofloxacin,meat,,100.0,Quinolones,HPCIA,no Codex MRL,MRL
+enrofloxacin,poultry_meat,,100.0,Quinolones,HPCIA,no Codex MRL,MRL
+enrofloxacin,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+enrofloxacin,fish,,100.0,Quinolones,HPCIA,no Codex MRL,MRL
+enrofloxacin,shrimp_prawn,,100.0,Quinolones,HPCIA,no Codex MRL,MRL
+enrofloxacin,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+erythromycin,milk,,40.0,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,MRL
+erythromycin,meat,,200.0,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,MRL
+erythromycin,poultry_meat,100.0,200.0,"Macrolides (14, 15, 16-membered ring)",CIA,MRL,MRL
+erythromycin,eggs,50.0,150.0,"Macrolides (14, 15, 16-membered ring)",CIA,MRL,MRL
+erythromycin,fish,,200.0,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,MRL
+erythromycin,shrimp_prawn,,200.0,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,MRL
+erythromycin,honey,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+ethopabate,milk,,,,,no Codex MRL,not authorised
+ethopabate,meat,,,,,no Codex MRL,not authorised
+ethopabate,poultry_meat,,,,,no Codex MRL,not authorised
+ethopabate,eggs,,,,,no Codex MRL,not authorised
+ethopabate,fish,,,,,no Codex MRL,not authorised
+ethopabate,shrimp_prawn,,,,,no Codex MRL,not authorised
+ethopabate,honey,,,,,no Codex MRL,not authorised
+febantel,milk,,,,,no Codex MRL,not authorised
+febantel,meat,,,,,no Codex MRL,not authorised
+febantel,poultry_meat,,,,,no Codex MRL,not authorised
+febantel,eggs,,,,,no Codex MRL,not authorised
+febantel,fish,,,,,no Codex MRL,not authorised
+febantel,shrimp_prawn,,,,,no Codex MRL,not authorised
+febantel,honey,,,,,no Codex MRL,not authorised
+florfenicol,milk,,,Amphenicols,HIA,no Codex MRL,not authorised
+florfenicol,meat,,100.0,Amphenicols,HIA,no Codex MRL,MRL
+florfenicol,poultry_meat,,100.0,Amphenicols,HIA,no Codex MRL,MRL
+florfenicol,eggs,,,Amphenicols,HIA,no Codex MRL,not authorised
+florfenicol,fish,,100.0,Amphenicols,HIA,no Codex MRL,MRL
+florfenicol,shrimp_prawn,,100.0,Amphenicols,HIA,no Codex MRL,MRL
+florfenicol,honey,,,Amphenicols,HIA,no Codex MRL,not authorised
+flumequine,milk,,50.0,Quinolones,HPCIA,no Codex MRL,MRL
+flumequine,meat,500.0,200.0,Quinolones,HPCIA,MRL,MRL
+flumequine,poultry_meat,500.0,200.0,Quinolones,HPCIA,MRL,MRL
+flumequine,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+flumequine,fish,500.0,200.0,Quinolones,HPCIA,MRL,MRL
+flumequine,shrimp_prawn,,200.0,Quinolones,HPCIA,no Codex MRL,MRL
+flumequine,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+flunixin,milk,,,,,no Codex MRL,not authorised
+flunixin,meat,,,,,no Codex MRL,not authorised
+flunixin,poultry_meat,,,,,no Codex MRL,not authorised
+flunixin,eggs,,,,,no Codex MRL,not authorised
+flunixin,fish,,,,,no Codex MRL,not authorised
+flunixin,shrimp_prawn,,,,,no Codex MRL,not authorised
+flunixin,honey,,,,,no Codex MRL,not authorised
+furaltadone,milk,,,Nitrofuran derivatives,IA,RMR,prohibited
+furaltadone,meat,,,Nitrofuran derivatives,IA,RMR,prohibited
+furaltadone,poultry_meat,,,Nitrofuran derivatives,IA,RMR,prohibited
+furaltadone,eggs,,,Nitrofuran derivatives,IA,RMR,prohibited
+furaltadone,fish,,,Nitrofuran derivatives,IA,RMR,prohibited
+furaltadone,shrimp_prawn,,,Nitrofuran derivatives,IA,RMR,prohibited
+furaltadone,honey,,,Nitrofuran derivatives,IA,RMR,prohibited
+furazolidone,milk,,,Nitrofuran derivatives,IA,RMR,prohibited
+furazolidone,meat,,,Nitrofuran derivatives,IA,RMR,prohibited
+furazolidone,poultry_meat,,,Nitrofuran derivatives,IA,RMR,prohibited
+furazolidone,eggs,,,Nitrofuran derivatives,IA,RMR,prohibited
+furazolidone,fish,,,Nitrofuran derivatives,IA,RMR,prohibited
+furazolidone,shrimp_prawn,,,Nitrofuran derivatives,IA,RMR,prohibited
+furazolidone,honey,,,Nitrofuran derivatives,IA,RMR,prohibited
+gamithromycin,milk,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+gamithromycin,meat,,50.0,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,MRL
+gamithromycin,poultry_meat,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+gamithromycin,eggs,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+gamithromycin,fish,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+gamithromycin,shrimp_prawn,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+gamithromycin,honey,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+gentamicin,milk,200.0,100.0,Aminoglycosides,CIA,MRL,MRL
+gentamicin,meat,100.0,50.0,Aminoglycosides,CIA,MRL,MRL
+gentamicin,poultry_meat,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+gentamicin,eggs,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+gentamicin,fish,,50.0,Aminoglycosides,CIA,no Codex MRL,MRL
+gentamicin,shrimp_prawn,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+gentamicin,honey,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+halofuginone,milk,,,,,no Codex MRL,not authorised
+halofuginone,meat,,,,,no Codex MRL,not authorised
+halofuginone,poultry_meat,,,,,no Codex MRL,not authorised
+halofuginone,eggs,,,,,no Codex MRL,not authorised
+halofuginone,fish,,,,,no Codex MRL,not authorised
+halofuginone,shrimp_prawn,,,,,no Codex MRL,not authorised
+halofuginone,honey,,,,,no Codex MRL,not authorised
+haloxon,milk,,,,,no Codex MRL,not authorised
+haloxon,meat,,,,,no Codex MRL,not authorised
+haloxon,poultry_meat,,,,,no Codex MRL,not authorised
+haloxon,eggs,,,,,no Codex MRL,not authorised
+haloxon,fish,,,,,no Codex MRL,not authorised
+haloxon,shrimp_prawn,,,,,no Codex MRL,not authorised
+haloxon,honey,,,,,no Codex MRL,not authorised
+halquinol,milk,,,Halogenated 8-hydroxyquinolines,not medically important,no Codex MRL,not authorised
+halquinol,meat,40.0,,Halogenated 8-hydroxyquinolines,not medically important,MRL,not authorised
+halquinol,poultry_meat,,,Halogenated 8-hydroxyquinolines,not medically important,no Codex MRL,not authorised
+halquinol,eggs,,,Halogenated 8-hydroxyquinolines,not medically important,no Codex MRL,not authorised
+halquinol,fish,,,Halogenated 8-hydroxyquinolines,not medically important,no Codex MRL,not authorised
+halquinol,shrimp_prawn,,,Halogenated 8-hydroxyquinolines,not medically important,no Codex MRL,not authorised
+halquinol,honey,,,Halogenated 8-hydroxyquinolines,not medically important,no Codex MRL,not authorised
+hydrocortisone,milk,,,,,no Codex MRL,not authorised
+hydrocortisone,meat,,,,,no Codex MRL,not authorised
+hydrocortisone,poultry_meat,,,,,no Codex MRL,not authorised
+hydrocortisone,eggs,,,,,no Codex MRL,not authorised
+hydrocortisone,fish,,,,,no Codex MRL,not authorised
+hydrocortisone,shrimp_prawn,,,,,no Codex MRL,not authorised
+hydrocortisone,honey,,,,,no Codex MRL,not authorised
+ipronidazole,milk,,,Nitroimidazoles,HIA,RMR,not authorised
+ipronidazole,meat,,,Nitroimidazoles,HIA,RMR,not authorised
+ipronidazole,poultry_meat,,,Nitroimidazoles,HIA,RMR,not authorised
+ipronidazole,eggs,,,Nitroimidazoles,HIA,RMR,not authorised
+ipronidazole,fish,,,Nitroimidazoles,HIA,RMR,not authorised
+ipronidazole,shrimp_prawn,,,Nitroimidazoles,HIA,RMR,not authorised
+ipronidazole,honey,,,Nitroimidazoles,HIA,RMR,not authorised
+ipronidazole and other nitroimidazoles,milk,,,,,no Codex MRL,not authorised
+ipronidazole and other nitroimidazoles,meat,,,,,no Codex MRL,not authorised
+ipronidazole and other nitroimidazoles,poultry_meat,,,,,no Codex MRL,not authorised
+ipronidazole and other nitroimidazoles,eggs,,,,,no Codex MRL,not authorised
+ipronidazole and other nitroimidazoles,fish,,,,,no Codex MRL,not authorised
+ipronidazole and other nitroimidazoles,shrimp_prawn,,,,,no Codex MRL,not authorised
+ipronidazole and other nitroimidazoles,honey,,,,,no Codex MRL,not authorised
+ivermectin,milk,,,,,no Codex MRL,not authorised
+ivermectin,meat,,,,,no Codex MRL,not authorised
+ivermectin,poultry_meat,,,,,no Codex MRL,not authorised
+ivermectin,eggs,,,,,no Codex MRL,not authorised
+ivermectin,fish,,,,,no Codex MRL,not authorised
+ivermectin,shrimp_prawn,,,,,no Codex MRL,not authorised
+ivermectin,honey,,,,,no Codex MRL,not authorised
+kanamycin,milk,,150.0,Aminoglycosides,CIA,no Codex MRL,MRL
+kanamycin,meat,,100.0,Aminoglycosides,CIA,no Codex MRL,MRL
+kanamycin,poultry_meat,,100.0,Aminoglycosides,CIA,no Codex MRL,MRL
+kanamycin,eggs,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+kanamycin,fish,,100.0,Aminoglycosides,CIA,no Codex MRL,MRL
+kanamycin,shrimp_prawn,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+kanamycin,honey,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+kaolin,milk,,,,,no Codex MRL,not authorised
+kaolin,meat,,,,,no Codex MRL,not authorised
+kaolin,poultry_meat,,,,,no Codex MRL,not authorised
+kaolin,eggs,,,,,no Codex MRL,not authorised
+kaolin,fish,,,,,no Codex MRL,not authorised
+kaolin,shrimp_prawn,,,,,no Codex MRL,not authorised
+kaolin,honey,,,,,no Codex MRL,not authorised
+ketamine,milk,,,,,no Codex MRL,not authorised
+ketamine,meat,,,,,no Codex MRL,not authorised
+ketamine,poultry_meat,,,,,no Codex MRL,not authorised
+ketamine,eggs,,,,,no Codex MRL,not authorised
+ketamine,fish,,,,,no Codex MRL,not authorised
+ketamine,shrimp_prawn,,,,,no Codex MRL,not authorised
+ketamine,honey,,,,,no Codex MRL,not authorised
+lasalocid,milk,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+lasalocid,meat,,10.0,Ionophores (including polyethers),not medically important,no Codex MRL,MRL
+lasalocid,poultry_meat,,60.0,Ionophores (including polyethers),not medically important,no Codex MRL,MRL
+lasalocid,eggs,,150.0,Ionophores (including polyethers),not medically important,no Codex MRL,MRL
+lasalocid,fish,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+lasalocid,shrimp_prawn,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+lasalocid,honey,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+levamisole,milk,,,,,no Codex MRL,not authorised
+levamisole,meat,,,,,no Codex MRL,not authorised
+levamisole,poultry_meat,,,,,no Codex MRL,not authorised
+levamisole,eggs,,,,,no Codex MRL,not authorised
+levamisole,fish,,,,,no Codex MRL,not authorised
+levamisole,shrimp_prawn,,,,,no Codex MRL,not authorised
+levamisole,honey,,,,,no Codex MRL,not authorised
+levofloxacin,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised
+levofloxacin,meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+levofloxacin,poultry_meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+levofloxacin,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+levofloxacin,fish,,,Quinolones,HPCIA,no Codex MRL,not authorised
+levofloxacin,shrimp_prawn,,,Quinolones,HPCIA,no Codex MRL,not authorised
+levofloxacin,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+lincomycin,milk,150.0,150.0,Lincosamides,HIA,MRL,MRL
+lincomycin,meat,200.0,100.0,Lincosamides,HIA,MRL,MRL
+lincomycin,poultry_meat,200.0,100.0,Lincosamides,HIA,MRL,MRL
+lincomycin,eggs,,50.0,Lincosamides,HIA,no Codex MRL,MRL
+lincomycin,fish,,100.0,Lincosamides,HIA,no Codex MRL,MRL
+lincomycin,shrimp_prawn,,100.0,Lincosamides,HIA,no Codex MRL,MRL
+lincomycin,honey,,,Lincosamides,HIA,no Codex MRL,not authorised
+lithium,milk,,,,,no Codex MRL,not authorised
+lithium,meat,,,,,no Codex MRL,not authorised
+lithium,poultry_meat,,,,,no Codex MRL,not authorised
+lithium,eggs,,,,,no Codex MRL,not authorised
+lithium,fish,,,,,no Codex MRL,not authorised
+lithium,shrimp_prawn,,,,,no Codex MRL,not authorised
+lithium,honey,,,,,no Codex MRL,not authorised
+lomefloxacin,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised
+lomefloxacin,meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+lomefloxacin,poultry_meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+lomefloxacin,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+lomefloxacin,fish,,,Quinolones,HPCIA,no Codex MRL,not authorised
+lomefloxacin,shrimp_prawn,,,Quinolones,HPCIA,no Codex MRL,not authorised
+lomefloxacin,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+luprostiol,milk,,,,,no Codex MRL,not authorised
+luprostiol,meat,,,,,no Codex MRL,not authorised
+luprostiol,poultry_meat,,,,,no Codex MRL,not authorised
+luprostiol,eggs,,,,,no Codex MRL,not authorised
+luprostiol,fish,,,,,no Codex MRL,not authorised
+luprostiol,shrimp_prawn,,,,,no Codex MRL,not authorised
+luprostiol,honey,,,,,no Codex MRL,not authorised
+maduramicin,milk,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+maduramicin,meat,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+maduramicin,poultry_meat,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+maduramicin,eggs,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+maduramicin,fish,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+maduramicin,shrimp_prawn,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+maduramicin,honey,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+magnesium,milk,,,,,no Codex MRL,not authorised
+magnesium,meat,,,,,no Codex MRL,not authorised
+magnesium,poultry_meat,,,,,no Codex MRL,not authorised
+magnesium,eggs,,,,,no Codex MRL,not authorised
+magnesium,fish,,,,,no Codex MRL,not authorised
+magnesium,shrimp_prawn,,,,,no Codex MRL,not authorised
+magnesium,honey,,,,,no Codex MRL,not authorised
+malachite green,milk,,,,,RMR,not authorised
+malachite green,meat,,,,,RMR,not authorised
+malachite green,poultry_meat,,,,,RMR,not authorised
+malachite green,eggs,,,,,RMR,not authorised
+malachite green,fish,,,,,RMR,not authorised
+malachite green,shrimp_prawn,,,,,RMR,not authorised
+malachite green,honey,,,,,RMR,not authorised
+marbofloxacin,milk,,75.0,Quinolones,HPCIA,no Codex MRL,MRL
+marbofloxacin,meat,,150.0,Quinolones,HPCIA,no Codex MRL,MRL
+marbofloxacin,poultry_meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+marbofloxacin,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+marbofloxacin,fish,,,Quinolones,HPCIA,no Codex MRL,not authorised
+marbofloxacin,shrimp_prawn,,,Quinolones,HPCIA,no Codex MRL,not authorised
+marbofloxacin,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+meloxicam,milk,,,,,no Codex MRL,not authorised
+meloxicam,meat,,,,,no Codex MRL,not authorised
+meloxicam,poultry_meat,,,,,no Codex MRL,not authorised
+meloxicam,eggs,,,,,no Codex MRL,not authorised
+meloxicam,fish,,,,,no Codex MRL,not authorised
+meloxicam,shrimp_prawn,,,,,no Codex MRL,not authorised
+meloxicam,honey,,,,,no Codex MRL,not authorised
+mepyramine,milk,,,,,no Codex MRL,not authorised
+mepyramine,meat,,,,,no Codex MRL,not authorised
+mepyramine,poultry_meat,,,,,no Codex MRL,not authorised
+mepyramine,eggs,,,,,no Codex MRL,not authorised
+mepyramine,fish,,,,,no Codex MRL,not authorised
+mepyramine,shrimp_prawn,,,,,no Codex MRL,not authorised
+mepyramine,honey,,,,,no Codex MRL,not authorised
+methyl,milk,,,,,no Codex MRL,not authorised
+methyl,meat,,,,,no Codex MRL,not authorised
+methyl,poultry_meat,,,,,no Codex MRL,not authorised
+methyl,eggs,,,,,no Codex MRL,not authorised
+methyl,fish,,,,,no Codex MRL,not authorised
+methyl,shrimp_prawn,,,,,no Codex MRL,not authorised
+methyl,honey,,,,,no Codex MRL,not authorised
+metronidazole,milk,,,Nitroimidazoles,HIA,RMR,prohibited
+metronidazole,meat,,,Nitroimidazoles,HIA,RMR,prohibited
+metronidazole,poultry_meat,,,Nitroimidazoles,HIA,RMR,prohibited
+metronidazole,eggs,,,Nitroimidazoles,HIA,RMR,prohibited
+metronidazole,fish,,,Nitroimidazoles,HIA,RMR,prohibited
+metronidazole,shrimp_prawn,,,Nitroimidazoles,HIA,RMR,prohibited
+metronidazole,honey,,,Nitroimidazoles,HIA,RMR,prohibited
+monensin,milk,2.0,2.0,Ionophores (including polyethers),not medically important,MRL,MRL
+monensin,meat,10.0,2.0,Ionophores (including polyethers),not medically important,MRL,MRL
+monensin,poultry_meat,10.0,,Ionophores (including polyethers),not medically important,MRL,not authorised
+monensin,eggs,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+monensin,fish,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+monensin,shrimp_prawn,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+monensin,honey,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+moxidectin,milk,,,,,no Codex MRL,not authorised
+moxidectin,meat,,,,,no Codex MRL,not authorised
+moxidectin,poultry_meat,,,,,no Codex MRL,not authorised
+moxidectin,eggs,,,,,no Codex MRL,not authorised
+moxidectin,fish,,,,,no Codex MRL,not authorised
+moxidectin,shrimp_prawn,,,,,no Codex MRL,not authorised
+moxidectin,honey,,,,,no Codex MRL,not authorised
+nafcillin,milk,,30.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+nafcillin,meat,,300.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+nafcillin,poultry_meat,,,Penicillins (anti-staphylococcal),HIA,no Codex MRL,not authorised
+nafcillin,eggs,,,Penicillins (anti-staphylococcal),HIA,no Codex MRL,not authorised
+nafcillin,fish,,,Penicillins (anti-staphylococcal),HIA,no Codex MRL,not authorised
+nafcillin,shrimp_prawn,,,Penicillins (anti-staphylococcal),HIA,no Codex MRL,not authorised
+nafcillin,honey,,,Penicillins (anti-staphylococcal),HIA,no Codex MRL,not authorised
+nalidixic acid,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised
+nalidixic acid,meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+nalidixic acid,poultry_meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+nalidixic acid,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+nalidixic acid,fish,,,Quinolones,HPCIA,no Codex MRL,not authorised
+nalidixic acid,shrimp_prawn,,,Quinolones,HPCIA,no Codex MRL,not authorised
+nalidixic acid,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+nandrolone,milk,,,,,no Codex MRL,not authorised
+nandrolone,meat,,,,,no Codex MRL,not authorised
+nandrolone,poultry_meat,,,,,no Codex MRL,not authorised
+nandrolone,eggs,,,,,no Codex MRL,not authorised
+nandrolone,fish,,,,,no Codex MRL,not authorised
+nandrolone,shrimp_prawn,,,,,no Codex MRL,not authorised
+nandrolone,honey,,,,,no Codex MRL,not authorised
+narasin,milk,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+narasin,meat,15.0,,Ionophores (including polyethers),not medically important,MRL,not authorised
+narasin,poultry_meat,15.0,,Ionophores (including polyethers),not medically important,MRL,not authorised
+narasin,eggs,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+narasin,fish,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+narasin,shrimp_prawn,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+narasin,honey,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+neomycin,milk,1500.0,1500.0,Aminoglycosides,CIA,MRL,MRL
+neomycin,meat,500.0,500.0,Aminoglycosides,CIA,MRL,MRL
+neomycin,poultry_meat,500.0,500.0,Aminoglycosides,CIA,MRL,MRL
+neomycin,eggs,500.0,500.0,Aminoglycosides,CIA,MRL,MRL
+neomycin,fish,,500.0,Aminoglycosides,CIA,no Codex MRL,MRL
+neomycin,shrimp_prawn,,500.0,Aminoglycosides,CIA,no Codex MRL,MRL
+neomycin,honey,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+nicarbazin,milk,,,,,no Codex MRL,not authorised
+nicarbazin,meat,,,,,no Codex MRL,not authorised
+nicarbazin,poultry_meat,,,,,no Codex MRL,not authorised
+nicarbazin,eggs,,,,,no Codex MRL,not authorised
+nicarbazin,fish,,,,,no Codex MRL,not authorised
+nicarbazin,shrimp_prawn,,,,,no Codex MRL,not authorised
+nicarbazin,honey,,,,,no Codex MRL,not authorised
+niclosamide,milk,,,,,no Codex MRL,not authorised
+niclosamide,meat,,,,,no Codex MRL,not authorised
+niclosamide,poultry_meat,,,,,no Codex MRL,not authorised
+niclosamide,eggs,,,,,no Codex MRL,not authorised
+niclosamide,fish,,,,,no Codex MRL,not authorised
+niclosamide,shrimp_prawn,,,,,no Codex MRL,not authorised
+niclosamide,honey,,,,,no Codex MRL,not authorised
+nifursol,milk,,,,,no Codex MRL,not authorised
+nifursol,meat,,,,,no Codex MRL,not authorised
+nifursol,poultry_meat,,,,,no Codex MRL,not authorised
+nifursol,eggs,,,,,no Codex MRL,not authorised
+nifursol,fish,,,,,no Codex MRL,not authorised
+nifursol,shrimp_prawn,,,,,no Codex MRL,not authorised
+nifursol,honey,,,,,no Codex MRL,not authorised
+nimesulide,milk,,,,,no Codex MRL,not authorised
+nimesulide,meat,,,,,no Codex MRL,not authorised
+nimesulide,poultry_meat,,,,,no Codex MRL,not authorised
+nimesulide,eggs,,,,,no Codex MRL,not authorised
+nimesulide,fish,,,,,no Codex MRL,not authorised
+nimesulide,shrimp_prawn,,,,,no Codex MRL,not authorised
+nimesulide,honey,,,,,no Codex MRL,not authorised
+nitrofurantoin,milk,,,Nitrofuran derivatives,IA,RMR,prohibited
+nitrofurantoin,meat,,,Nitrofuran derivatives,IA,RMR,prohibited
+nitrofurantoin,poultry_meat,,,Nitrofuran derivatives,IA,RMR,prohibited
+nitrofurantoin,eggs,,,Nitrofuran derivatives,IA,RMR,prohibited
+nitrofurantoin,fish,,,Nitrofuran derivatives,IA,RMR,prohibited
+nitrofurantoin,shrimp_prawn,,,Nitrofuran derivatives,IA,RMR,prohibited
+nitrofurantoin,honey,,,Nitrofuran derivatives,IA,RMR,prohibited
+nitrofurazone,milk,,,Nitrofuran derivatives,IA,RMR,prohibited
+nitrofurazone,meat,,,Nitrofuran derivatives,IA,RMR,prohibited
+nitrofurazone,poultry_meat,,,Nitrofuran derivatives,IA,RMR,prohibited
+nitrofurazone,eggs,,,Nitrofuran derivatives,IA,RMR,prohibited
+nitrofurazone,fish,,,Nitrofuran derivatives,IA,RMR,prohibited
+nitrofurazone,shrimp_prawn,,,Nitrofuran derivatives,IA,RMR,prohibited
+nitrofurazone,honey,,,Nitrofuran derivatives,IA,RMR,prohibited
+nitroscanate,milk,,,,,no Codex MRL,not authorised
+nitroscanate,meat,,,,,no Codex MRL,not authorised
+nitroscanate,poultry_meat,,,,,no Codex MRL,not authorised
+nitroscanate,eggs,,,,,no Codex MRL,not authorised
+nitroscanate,fish,,,,,no Codex MRL,not authorised
+nitroscanate,shrimp_prawn,,,,,no Codex MRL,not authorised
+nitroscanate,honey,,,,,no Codex MRL,not authorised
+nitroxynil,milk,,,,,no Codex MRL,not authorised
+nitroxynil,meat,,,,,no Codex MRL,not authorised
+nitroxynil,poultry_meat,,,,,no Codex MRL,not authorised
+nitroxynil,eggs,,,,,no Codex MRL,not authorised
+nitroxynil,fish,,,,,no Codex MRL,not authorised
+nitroxynil,shrimp_prawn,,,,,no Codex MRL,not authorised
+nitroxynil,honey,,,,,no Codex MRL,not authorised
+norfloxacin,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised
+norfloxacin,meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+norfloxacin,poultry_meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+norfloxacin,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+norfloxacin,fish,,,Quinolones,HPCIA,no Codex MRL,not authorised
+norfloxacin,shrimp_prawn,,,Quinolones,HPCIA,no Codex MRL,not authorised
+norfloxacin,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+novobiocin,milk,,50.0,Aminocoumarins,not medically important,no Codex MRL,MRL
+novobiocin,meat,,,Aminocoumarins,not medically important,no Codex MRL,not authorised
+novobiocin,poultry_meat,,,Aminocoumarins,not medically important,no Codex MRL,not authorised
+novobiocin,eggs,,,Aminocoumarins,not medically important,no Codex MRL,not authorised
+novobiocin,fish,,,Aminocoumarins,not medically important,no Codex MRL,not authorised
+novobiocin,shrimp_prawn,,,Aminocoumarins,not medically important,no Codex MRL,not authorised
+novobiocin,honey,,,Aminocoumarins,not medically important,no Codex MRL,not authorised
+ofloxacin,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised
+ofloxacin,meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+ofloxacin,poultry_meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+ofloxacin,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+ofloxacin,fish,,,Quinolones,HPCIA,no Codex MRL,not authorised
+ofloxacin,shrimp_prawn,,,Quinolones,HPCIA,no Codex MRL,not authorised
+ofloxacin,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+orbifloxacin,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised
+orbifloxacin,meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+orbifloxacin,poultry_meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+orbifloxacin,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+orbifloxacin,fish,,,Quinolones,HPCIA,no Codex MRL,not authorised
+orbifloxacin,shrimp_prawn,,,Quinolones,HPCIA,no Codex MRL,not authorised
+orbifloxacin,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+other nitroimidazoles,milk,,,,,no Codex MRL,not authorised
+other nitroimidazoles,meat,,,,,no Codex MRL,not authorised
+other nitroimidazoles,poultry_meat,,,,,no Codex MRL,not authorised
+other nitroimidazoles,eggs,,,,,no Codex MRL,not authorised
+other nitroimidazoles,fish,,,,,no Codex MRL,not authorised
+other nitroimidazoles,shrimp_prawn,,,,,no Codex MRL,not authorised
+other nitroimidazoles,honey,,,,,no Codex MRL,not authorised
+oxacillin,milk,,30.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+oxacillin,meat,,300.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+oxacillin,poultry_meat,,300.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+oxacillin,eggs,,,Penicillins (anti-staphylococcal),HIA,no Codex MRL,not authorised
+oxacillin,fish,,300.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+oxacillin,shrimp_prawn,,300.0,Penicillins (anti-staphylococcal),HIA,no Codex MRL,MRL
+oxacillin,honey,,,Penicillins (anti-staphylococcal),HIA,no Codex MRL,not authorised
+oxolinic acid,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised
+oxolinic acid,meat,,100.0,Quinolones,HPCIA,no Codex MRL,MRL
+oxolinic acid,poultry_meat,,100.0,Quinolones,HPCIA,no Codex MRL,MRL
+oxolinic acid,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+oxolinic acid,fish,,100.0,Quinolones,HPCIA,no Codex MRL,MRL
+oxolinic acid,shrimp_prawn,,100.0,Quinolones,HPCIA,no Codex MRL,MRL
+oxolinic acid,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+oxybendazole,milk,,,,,no Codex MRL,not authorised
+oxybendazole,meat,,,,,no Codex MRL,not authorised
+oxybendazole,poultry_meat,,,,,no Codex MRL,not authorised
+oxybendazole,eggs,,,,,no Codex MRL,not authorised
+oxybendazole,fish,,,,,no Codex MRL,not authorised
+oxybendazole,shrimp_prawn,,,,,no Codex MRL,not authorised
+oxybendazole,honey,,,,,no Codex MRL,not authorised
+oxyclozanide,milk,,,,,no Codex MRL,not authorised
+oxyclozanide,meat,,,,,no Codex MRL,not authorised
+oxyclozanide,poultry_meat,,,,,no Codex MRL,not authorised
+oxyclozanide,eggs,,,,,no Codex MRL,not authorised
+oxyclozanide,fish,,,,,no Codex MRL,not authorised
+oxyclozanide,shrimp_prawn,,,,,no Codex MRL,not authorised
+oxyclozanide,honey,,,,,no Codex MRL,not authorised
+oxytetracycline,milk,100.0,100.0,Tetracyclines,HIA,MRL,MRL
+oxytetracycline,meat,200.0,100.0,Tetracyclines,HIA,MRL,MRL
+oxytetracycline,poultry_meat,200.0,100.0,Tetracyclines,HIA,MRL,MRL
+oxytetracycline,eggs,400.0,200.0,Tetracyclines,HIA,MRL,MRL
+oxytetracycline,fish,200.0,100.0,Tetracyclines,HIA,MRL,MRL
+oxytetracycline,shrimp_prawn,200.0,100.0,Tetracyclines,HIA,MRL,MRL
+oxytetracycline,honey,,,Tetracyclines,HIA,no Codex MRL,not authorised
+parbendazole,milk,,,,,no Codex MRL,not authorised
+parbendazole,meat,,,,,no Codex MRL,not authorised
+parbendazole,poultry_meat,,,,,no Codex MRL,not authorised
+parbendazole,eggs,,,,,no Codex MRL,not authorised
+parbendazole,fish,,,,,no Codex MRL,not authorised
+parbendazole,shrimp_prawn,,,,,no Codex MRL,not authorised
+parbendazole,honey,,,,,no Codex MRL,not authorised
+paromomycin,milk,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+paromomycin,meat,,500.0,Aminoglycosides,CIA,no Codex MRL,MRL
+paromomycin,poultry_meat,,500.0,Aminoglycosides,CIA,no Codex MRL,MRL
+paromomycin,eggs,,200.0,Aminoglycosides,CIA,no Codex MRL,MRL
+paromomycin,fish,,500.0,Aminoglycosides,CIA,no Codex MRL,MRL
+paromomycin,shrimp_prawn,,500.0,Aminoglycosides,CIA,no Codex MRL,MRL
+paromomycin,honey,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+pefloxacin,milk,,,Quinolones,HPCIA,no Codex MRL,not authorised
+pefloxacin,meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+pefloxacin,poultry_meat,,,Quinolones,HPCIA,no Codex MRL,not authorised
+pefloxacin,eggs,,,Quinolones,HPCIA,no Codex MRL,not authorised
+pefloxacin,fish,,,Quinolones,HPCIA,no Codex MRL,not authorised
+pefloxacin,shrimp_prawn,,,Quinolones,HPCIA,no Codex MRL,not authorised
+pefloxacin,honey,,,Quinolones,HPCIA,no Codex MRL,not authorised
+penethamate,milk,,4.0,,,no Codex MRL,MRL
+penethamate,meat,,50.0,,,no Codex MRL,MRL
+penethamate,poultry_meat,,,,,no Codex MRL,not authorised
+penethamate,eggs,,,,,no Codex MRL,not authorised
+penethamate,fish,,,,,no Codex MRL,not authorised
+penethamate,shrimp_prawn,,,,,no Codex MRL,not authorised
+penethamate,honey,,,,,no Codex MRL,not authorised
+pentobarbitone,milk,,,,,no Codex MRL,not authorised
+pentobarbitone,meat,,,,,no Codex MRL,not authorised
+pentobarbitone,poultry_meat,,,,,no Codex MRL,not authorised
+pentobarbitone,eggs,,,,,no Codex MRL,not authorised
+pentobarbitone,fish,,,,,no Codex MRL,not authorised
+pentobarbitone,shrimp_prawn,,,,,no Codex MRL,not authorised
+pentobarbitone,honey,,,,,no Codex MRL,not authorised
+phenazone,milk,,,,,no Codex MRL,not authorised
+phenazone,meat,,,,,no Codex MRL,not authorised
+phenazone,poultry_meat,,,,,no Codex MRL,not authorised
+phenazone,eggs,,,,,no Codex MRL,not authorised
+phenazone,fish,,,,,no Codex MRL,not authorised
+phenazone,shrimp_prawn,,,,,no Codex MRL,not authorised
+phenazone,honey,,,,,no Codex MRL,not authorised
+phenoxymethylpenicillin,milk,,,Penicillins (narrow spectrum),HIA,no Codex MRL,not authorised
+phenoxymethylpenicillin,meat,,25.0,Penicillins (narrow spectrum),HIA,no Codex MRL,MRL
+phenoxymethylpenicillin,poultry_meat,,25.0,Penicillins (narrow spectrum),HIA,no Codex MRL,MRL
+phenoxymethylpenicillin,eggs,,25.0,Penicillins (narrow spectrum),HIA,no Codex MRL,MRL
+phenoxymethylpenicillin,fish,,,Penicillins (narrow spectrum),HIA,no Codex MRL,not authorised
+phenoxymethylpenicillin,shrimp_prawn,,,Penicillins (narrow spectrum),HIA,no Codex MRL,not authorised
+phenoxymethylpenicillin,honey,,,Penicillins (narrow spectrum),HIA,no Codex MRL,not authorised
+pirlimycin,milk,100.0,100.0,Lincosamides,HIA,MRL,MRL
+pirlimycin,meat,100.0,100.0,Lincosamides,HIA,MRL,MRL
+pirlimycin,poultry_meat,,,Lincosamides,HIA,no Codex MRL,not authorised
+pirlimycin,eggs,,,Lincosamides,HIA,no Codex MRL,not authorised
+pirlimycin,fish,,,Lincosamides,HIA,no Codex MRL,not authorised
+pirlimycin,shrimp_prawn,,,Lincosamides,HIA,no Codex MRL,not authorised
+pirlimycin,honey,,,Lincosamides,HIA,no Codex MRL,not authorised
+praziquantel,milk,,,,,no Codex MRL,not authorised
+praziquantel,meat,,,,,no Codex MRL,not authorised
+praziquantel,poultry_meat,,,,,no Codex MRL,not authorised
+praziquantel,eggs,,,,,no Codex MRL,not authorised
+praziquantel,fish,,,,,no Codex MRL,not authorised
+praziquantel,shrimp_prawn,,,,,no Codex MRL,not authorised
+praziquantel,honey,,,,,no Codex MRL,not authorised
+pregnant,milk,,,,,no Codex MRL,not authorised
+pregnant,meat,,,,,no Codex MRL,not authorised
+pregnant,poultry_meat,,,,,no Codex MRL,not authorised
+pregnant,eggs,,,,,no Codex MRL,not authorised
+pregnant,fish,,,,,no Codex MRL,not authorised
+pregnant,shrimp_prawn,,,,,no Codex MRL,not authorised
+pregnant,honey,,,,,no Codex MRL,not authorised
+proligestone,milk,,,,,no Codex MRL,not authorised
+proligestone,meat,,,,,no Codex MRL,not authorised
+proligestone,poultry_meat,,,,,no Codex MRL,not authorised
+proligestone,eggs,,,,,no Codex MRL,not authorised
+proligestone,fish,,,,,no Codex MRL,not authorised
+proligestone,shrimp_prawn,,,,,no Codex MRL,not authorised
+proligestone,honey,,,,,no Codex MRL,not authorised
+promazine,milk,,,,,no Codex MRL,not authorised
+promazine,meat,,,,,no Codex MRL,not authorised
+promazine,poultry_meat,,,,,no Codex MRL,not authorised
+promazine,eggs,,,,,no Codex MRL,not authorised
+promazine,fish,,,,,no Codex MRL,not authorised
+promazine,shrimp_prawn,,,,,no Codex MRL,not authorised
+promazine,honey,,,,,no Codex MRL,not authorised
+propofol,milk,,,,,no Codex MRL,not authorised
+propofol,meat,,,,,no Codex MRL,not authorised
+propofol,poultry_meat,,,,,no Codex MRL,not authorised
+propofol,eggs,,,,,no Codex MRL,not authorised
+propofol,fish,,,,,no Codex MRL,not authorised
+propofol,shrimp_prawn,,,,,no Codex MRL,not authorised
+propofol,honey,,,,,no Codex MRL,not authorised
+prosolvin,milk,,,,,no Codex MRL,not authorised
+prosolvin,meat,,,,,no Codex MRL,not authorised
+prosolvin,poultry_meat,,,,,no Codex MRL,not authorised
+prosolvin,eggs,,,,,no Codex MRL,not authorised
+prosolvin,fish,,,,,no Codex MRL,not authorised
+prosolvin,shrimp_prawn,,,,,no Codex MRL,not authorised
+prosolvin,honey,,,,,no Codex MRL,not authorised
+quinapyramine,milk,,,,,no Codex MRL,not authorised
+quinapyramine,meat,,,,,no Codex MRL,not authorised
+quinapyramine,poultry_meat,,,,,no Codex MRL,not authorised
+quinapyramine,eggs,,,,,no Codex MRL,not authorised
+quinapyramine,fish,,,,,no Codex MRL,not authorised
+quinapyramine,shrimp_prawn,,,,,no Codex MRL,not authorised
+quinapyramine,honey,,,,,no Codex MRL,not authorised
+rafoxanide,milk,,,,,no Codex MRL,not authorised
+rafoxanide,meat,,,,,no Codex MRL,not authorised
+rafoxanide,poultry_meat,,,,,no Codex MRL,not authorised
+rafoxanide,eggs,,,,,no Codex MRL,not authorised
+rafoxanide,fish,,,,,no Codex MRL,not authorised
+rafoxanide,shrimp_prawn,,,,,no Codex MRL,not authorised
+rafoxanide,honey,,,,,no Codex MRL,not authorised
+rifaximin,milk,,60.0,Ansamycins,CIA,no Codex MRL,MRL
+rifaximin,meat,,,Ansamycins,CIA,no Codex MRL,not authorised
+rifaximin,poultry_meat,,,Ansamycins,CIA,no Codex MRL,not authorised
+rifaximin,eggs,,,Ansamycins,CIA,no Codex MRL,not authorised
+rifaximin,fish,,,Ansamycins,CIA,no Codex MRL,not authorised
+rifaximin,shrimp_prawn,,,Ansamycins,CIA,no Codex MRL,not authorised
+rifaximin,honey,,,Ansamycins,CIA,no Codex MRL,not authorised
+ronidazole,milk,,,Nitroimidazoles,HIA,RMR,prohibited
+ronidazole,meat,,,Nitroimidazoles,HIA,RMR,prohibited
+ronidazole,poultry_meat,,,Nitroimidazoles,HIA,RMR,prohibited
+ronidazole,eggs,,,Nitroimidazoles,HIA,RMR,prohibited
+ronidazole,fish,,,Nitroimidazoles,HIA,RMR,prohibited
+ronidazole,shrimp_prawn,,,Nitroimidazoles,HIA,RMR,prohibited
+ronidazole,honey,,,Nitroimidazoles,HIA,RMR,prohibited
+salinomycin,milk,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+salinomycin,meat,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+salinomycin,poultry_meat,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+salinomycin,eggs,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+salinomycin,fish,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+salinomycin,shrimp_prawn,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+salinomycin,honey,,,Ionophores (including polyethers),not medically important,no Codex MRL,not authorised
+sarafloxacin,milk,,,,,no Codex MRL,not authorised
+sarafloxacin,meat,,,,,no Codex MRL,not authorised
+sarafloxacin,poultry_meat,10.0,,,,MRL,not authorised
+sarafloxacin,eggs,,,,,no Codex MRL,not authorised
+sarafloxacin,fish,,30.0,,,no Codex MRL,MRL
+sarafloxacin,shrimp_prawn,,,,,no Codex MRL,not authorised
+sarafloxacin,honey,,,,,no Codex MRL,not authorised
+semduramycin,milk,,,,,no Codex MRL,not authorised
+semduramycin,meat,,,,,no Codex MRL,not authorised
+semduramycin,poultry_meat,,,,,no Codex MRL,not authorised
+semduramycin,eggs,,,,,no Codex MRL,not authorised
+semduramycin,fish,,,,,no Codex MRL,not authorised
+semduramycin,shrimp_prawn,,,,,no Codex MRL,not authorised
+semduramycin,honey,,,,,no Codex MRL,not authorised
+spectinomycin,milk,200.0,200.0,Aminocyclitols,IA,MRL,MRL
+spectinomycin,meat,500.0,300.0,Aminocyclitols,IA,MRL,MRL
+spectinomycin,poultry_meat,500.0,300.0,Aminocyclitols,IA,MRL,MRL
+spectinomycin,eggs,2000.0,,Aminocyclitols,IA,MRL,not authorised
+spectinomycin,fish,,300.0,Aminocyclitols,IA,no Codex MRL,MRL
+spectinomycin,shrimp_prawn,,300.0,Aminocyclitols,IA,no Codex MRL,MRL
+spectinomycin,honey,,,Aminocyclitols,IA,no Codex MRL,not authorised
+spiramycin,milk,200.0,200.0,"Macrolides (14, 15, 16-membered ring)",CIA,MRL,MRL
+spiramycin,meat,200.0,200.0,"Macrolides (14, 15, 16-membered ring)",CIA,MRL,MRL
+spiramycin,poultry_meat,200.0,200.0,"Macrolides (14, 15, 16-membered ring)",CIA,MRL,MRL
+spiramycin,eggs,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+spiramycin,fish,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+spiramycin,shrimp_prawn,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+spiramycin,honey,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+steroids,milk,,,,,no Codex MRL,not authorised
+steroids,meat,,,,,no Codex MRL,not authorised
+steroids,poultry_meat,,,,,no Codex MRL,not authorised
+steroids,eggs,,,,,no Codex MRL,not authorised
+steroids,fish,,,,,no Codex MRL,not authorised
+steroids,shrimp_prawn,,,,,no Codex MRL,not authorised
+steroids,honey,,,,,no Codex MRL,not authorised
+stilbenes,milk,,,,,RMR,not authorised
+stilbenes,meat,,,,,RMR,not authorised
+stilbenes,poultry_meat,,,,,RMR,not authorised
+stilbenes,eggs,,,,,RMR,not authorised
+stilbenes,fish,,,,,RMR,not authorised
+stilbenes,shrimp_prawn,,,,,RMR,not authorised
+stilbenes,honey,,,,,RMR,not authorised
+stilbenes and other steroids,milk,,,,,no Codex MRL,not authorised
+stilbenes and other steroids,meat,,,,,no Codex MRL,not authorised
+stilbenes and other steroids,poultry_meat,,,,,no Codex MRL,not authorised
+stilbenes and other steroids,eggs,,,,,no Codex MRL,not authorised
+stilbenes and other steroids,fish,,,,,no Codex MRL,not authorised
+stilbenes and other steroids,shrimp_prawn,,,,,no Codex MRL,not authorised
+stilbenes and other steroids,honey,,,,,no Codex MRL,not authorised
+streptomycin,milk,200.0,200.0,Aminoglycosides,CIA,MRL,MRL
+streptomycin,meat,600.0,500.0,Aminoglycosides,CIA,MRL,MRL
+streptomycin,poultry_meat,600.0,,Aminoglycosides,CIA,MRL,not authorised
+streptomycin,eggs,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+streptomycin,fish,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+streptomycin,shrimp_prawn,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+streptomycin,honey,,,Aminoglycosides,CIA,no Codex MRL,not authorised
+sulfabenzamide,milk,,100.0,,,no Codex MRL,MRL
+sulfabenzamide,meat,,100.0,,,no Codex MRL,MRL
+sulfabenzamide,poultry_meat,,100.0,,,no Codex MRL,MRL
+sulfabenzamide,eggs,,,,,no Codex MRL,not authorised
+sulfabenzamide,fish,,100.0,,,no Codex MRL,MRL
+sulfabenzamide,shrimp_prawn,,100.0,,,no Codex MRL,MRL
+sulfabenzamide,honey,,,,,no Codex MRL,not authorised
+sulfachlorpyridazine,milk,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfachlorpyridazine,meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfachlorpyridazine,poultry_meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfachlorpyridazine,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfachlorpyridazine,fish,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfachlorpyridazine,shrimp_prawn,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfachlorpyridazine,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfaclozine,milk,,100.0,,,no Codex MRL,MRL
+sulfaclozine,meat,,100.0,,,no Codex MRL,MRL
+sulfaclozine,poultry_meat,,100.0,,,no Codex MRL,MRL
+sulfaclozine,eggs,,,,,no Codex MRL,not authorised
+sulfaclozine,fish,,100.0,,,no Codex MRL,MRL
+sulfaclozine,shrimp_prawn,,100.0,,,no Codex MRL,MRL
+sulfaclozine,honey,,,,,no Codex MRL,not authorised
+sulfadiazine,milk,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfadiazine,meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfadiazine,poultry_meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfadiazine,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfadiazine,fish,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfadiazine,shrimp_prawn,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfadiazine,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfadimethoxine,milk,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfadimethoxine,meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfadimethoxine,poultry_meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfadimethoxine,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfadimethoxine,fish,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfadimethoxine,shrimp_prawn,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfadimethoxine,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfadoxine,milk,,100.0,,,no Codex MRL,MRL
+sulfadoxine,meat,,100.0,,,no Codex MRL,MRL
+sulfadoxine,poultry_meat,,100.0,,,no Codex MRL,MRL
+sulfadoxine,eggs,,,,,no Codex MRL,not authorised
+sulfadoxine,fish,,100.0,,,no Codex MRL,MRL
+sulfadoxine,shrimp_prawn,,100.0,,,no Codex MRL,MRL
+sulfadoxine,honey,,,,,no Codex MRL,not authorised
+sulfafurazole,milk,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfafurazole,meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfafurazole,poultry_meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfafurazole,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfafurazole,fish,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfafurazole,shrimp_prawn,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfafurazole,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfaguanidine,milk,,100.0,,,no Codex MRL,MRL
+sulfaguanidine,meat,,100.0,,,no Codex MRL,MRL
+sulfaguanidine,poultry_meat,,100.0,,,no Codex MRL,MRL
+sulfaguanidine,eggs,,,,,no Codex MRL,not authorised
+sulfaguanidine,fish,,100.0,,,no Codex MRL,MRL
+sulfaguanidine,shrimp_prawn,,100.0,,,no Codex MRL,MRL
+sulfaguanidine,honey,,,,,no Codex MRL,not authorised
+sulfamerazine,milk,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamerazine,meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamerazine,poultry_meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamerazine,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfamerazine,fish,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamerazine,shrimp_prawn,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamerazine,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfamethazine,milk,25.0,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,MRL,MRL
+sulfamethazine,meat,100.0,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,MRL,MRL
+sulfamethazine,poultry_meat,100.0,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,MRL,MRL
+sulfamethazine,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfamethazine,fish,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethazine,shrimp_prawn,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethazine,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfamethizole,milk,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethizole,meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethizole,poultry_meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethizole,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfamethizole,fish,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethizole,shrimp_prawn,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethizole,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfamethoxazole,milk,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethoxazole,meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethoxazole,poultry_meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethoxazole,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfamethoxazole,fish,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethoxazole,shrimp_prawn,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethoxazole,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfamethoxypyridazine,milk,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethoxypyridazine,meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethoxypyridazine,poultry_meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethoxypyridazine,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfamethoxypyridazine,fish,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethoxypyridazine,shrimp_prawn,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamethoxypyridazine,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfamoxole,milk,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamoxole,meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamoxole,poultry_meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamoxole,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfamoxole,fish,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamoxole,shrimp_prawn,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfamoxole,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfanilamide,milk,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfanilamide,meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfanilamide,poultry_meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfanilamide,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfanilamide,fish,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfanilamide,shrimp_prawn,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfanilamide,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfapyridine,milk,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfapyridine,meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfapyridine,poultry_meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfapyridine,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfapyridine,fish,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfapyridine,shrimp_prawn,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfapyridine,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfaquinoxaline,milk,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfaquinoxaline,meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfaquinoxaline,poultry_meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfaquinoxaline,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfaquinoxaline,fish,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfaquinoxaline,shrimp_prawn,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfaquinoxaline,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfathiazole,milk,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfathiazole,meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfathiazole,poultry_meat,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfathiazole,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+sulfathiazole,fish,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfathiazole,shrimp_prawn,,100.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+sulfathiazole,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+suramin,milk,,,,,no Codex MRL,not authorised
+suramin,meat,,,,,no Codex MRL,not authorised
+suramin,poultry_meat,,,,,no Codex MRL,not authorised
+suramin,eggs,,,,,no Codex MRL,not authorised
+suramin,fish,,,,,no Codex MRL,not authorised
+suramin,shrimp_prawn,,,,,no Codex MRL,not authorised
+suramin,honey,,,,,no Codex MRL,not authorised
+teicoplanin,milk,,,Glycopeptides and lipoglycopeptides,HUO,no Codex MRL,not authorised
+teicoplanin,meat,,,Glycopeptides and lipoglycopeptides,HUO,no Codex MRL,not authorised
+teicoplanin,poultry_meat,,,Glycopeptides and lipoglycopeptides,HUO,no Codex MRL,not authorised
+teicoplanin,eggs,,,Glycopeptides and lipoglycopeptides,HUO,no Codex MRL,not authorised
+teicoplanin,fish,,,Glycopeptides and lipoglycopeptides,HUO,no Codex MRL,not authorised
+teicoplanin,shrimp_prawn,,,Glycopeptides and lipoglycopeptides,HUO,no Codex MRL,not authorised
+teicoplanin,honey,,,Glycopeptides and lipoglycopeptides,HUO,no Codex MRL,not authorised
+tetracycline,milk,100.0,100.0,Tetracyclines,HIA,MRL,MRL
+tetracycline,meat,200.0,100.0,Tetracyclines,HIA,MRL,MRL
+tetracycline,poultry_meat,200.0,100.0,Tetracyclines,HIA,MRL,MRL
+tetracycline,eggs,400.0,200.0,Tetracyclines,HIA,MRL,MRL
+tetracycline,fish,200.0,100.0,Tetracyclines,HIA,MRL,MRL
+tetracycline,shrimp_prawn,200.0,100.0,Tetracyclines,HIA,MRL,MRL
+tetracycline,honey,,,Tetracyclines,HIA,no Codex MRL,not authorised
+thiabendazole,milk,,,,,no Codex MRL,not authorised
+thiabendazole,meat,,,,,no Codex MRL,not authorised
+thiabendazole,poultry_meat,,,,,no Codex MRL,not authorised
+thiabendazole,eggs,,,,,no Codex MRL,not authorised
+thiabendazole,fish,,,,,no Codex MRL,not authorised
+thiabendazole,shrimp_prawn,,,,,no Codex MRL,not authorised
+thiabendazole,honey,,,,,no Codex MRL,not authorised
+thiamphenicol,milk,,50.0,Amphenicols,HIA,no Codex MRL,MRL
+thiamphenicol,meat,,50.0,Amphenicols,HIA,no Codex MRL,MRL
+thiamphenicol,poultry_meat,,50.0,Amphenicols,HIA,no Codex MRL,MRL
+thiamphenicol,eggs,,,Amphenicols,HIA,no Codex MRL,not authorised
+thiamphenicol,fish,,50.0,Amphenicols,HIA,no Codex MRL,MRL
+thiamphenicol,shrimp_prawn,,50.0,Amphenicols,HIA,no Codex MRL,MRL
+thiamphenicol,honey,,,Amphenicols,HIA,no Codex MRL,not authorised
+tiamulin,milk,,,Pleuromutilins,IA,no Codex MRL,not authorised
+tiamulin,meat,,100.0,Pleuromutilins,IA,no Codex MRL,MRL
+tiamulin,poultry_meat,,100.0,Pleuromutilins,IA,no Codex MRL,MRL
+tiamulin,eggs,,1000.0,Pleuromutilins,IA,no Codex MRL,MRL
+tiamulin,fish,,,Pleuromutilins,IA,no Codex MRL,not authorised
+tiamulin,shrimp_prawn,,,Pleuromutilins,IA,no Codex MRL,not authorised
+tiamulin,honey,,,Pleuromutilins,IA,no Codex MRL,not authorised
+tiaprost,milk,,,,,no Codex MRL,not authorised
+tiaprost,meat,,,,,no Codex MRL,not authorised
+tiaprost,poultry_meat,,,,,no Codex MRL,not authorised
+tiaprost,eggs,,,,,no Codex MRL,not authorised
+tiaprost,fish,,,,,no Codex MRL,not authorised
+tiaprost,shrimp_prawn,,,,,no Codex MRL,not authorised
+tiaprost,honey,,,,,no Codex MRL,not authorised
+tildipirosin,milk,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tildipirosin,meat,,400.0,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,MRL
+tildipirosin,poultry_meat,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tildipirosin,eggs,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tildipirosin,fish,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tildipirosin,shrimp_prawn,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tildipirosin,honey,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tilmicosin,milk,,50.0,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,MRL
+tilmicosin,meat,100.0,50.0,"Macrolides (14, 15, 16-membered ring)",CIA,MRL,MRL
+tilmicosin,poultry_meat,100.0,50.0,"Macrolides (14, 15, 16-membered ring)",CIA,MRL,MRL
+tilmicosin,eggs,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tilmicosin,fish,,50.0,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,MRL
+tilmicosin,shrimp_prawn,,50.0,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,MRL
+tilmicosin,honey,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+totrazuril,milk,,,,,no Codex MRL,not authorised
+totrazuril,meat,,,,,no Codex MRL,not authorised
+totrazuril,poultry_meat,,,,,no Codex MRL,not authorised
+totrazuril,eggs,,,,,no Codex MRL,not authorised
+totrazuril,fish,,,,,no Codex MRL,not authorised
+totrazuril,shrimp_prawn,,,,,no Codex MRL,not authorised
+totrazuril,honey,,,,,no Codex MRL,not authorised
+triclabendazole,milk,,,,,no Codex MRL,not authorised
+triclabendazole,meat,,,,,no Codex MRL,not authorised
+triclabendazole,poultry_meat,,,,,no Codex MRL,not authorised
+triclabendazole,eggs,,,,,no Codex MRL,not authorised
+triclabendazole,fish,,,,,no Codex MRL,not authorised
+triclabendazole,shrimp_prawn,,,,,no Codex MRL,not authorised
+triclabendazole,honey,,,,,no Codex MRL,not authorised
+trimethoprim,milk,,50.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+trimethoprim,meat,,50.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+trimethoprim,poultry_meat,,50.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+trimethoprim,eggs,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+trimethoprim,fish,,50.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+trimethoprim,shrimp_prawn,,50.0,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,MRL
+trimethoprim,honey,,,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA,no Codex MRL,not authorised
+tulathromycin,milk,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tulathromycin,meat,,300.0,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,MRL
+tulathromycin,poultry_meat,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tulathromycin,eggs,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tulathromycin,fish,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tulathromycin,shrimp_prawn,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tulathromycin,honey,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tylosin,milk,100.0,50.0,"Macrolides (14, 15, 16-membered ring)",CIA,MRL,MRL
+tylosin,meat,100.0,100.0,"Macrolides (14, 15, 16-membered ring)",CIA,MRL,MRL
+tylosin,poultry_meat,100.0,100.0,"Macrolides (14, 15, 16-membered ring)",CIA,MRL,MRL
+tylosin,eggs,300.0,200.0,"Macrolides (14, 15, 16-membered ring)",CIA,MRL,MRL
+tylosin,fish,,100.0,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,MRL
+tylosin,shrimp_prawn,,100.0,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,MRL
+tylosin,honey,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tylvalosin,milk,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tylvalosin,meat,,50.0,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,MRL
+tylvalosin,poultry_meat,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tylvalosin,eggs,,200.0,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,MRL
+tylvalosin,fish,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tylvalosin,shrimp_prawn,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+tylvalosin,honey,,,"Macrolides (14, 15, 16-membered ring)",CIA,no Codex MRL,not authorised
+valnemulin,milk,,,Pleuromutilins,IA,no Codex MRL,not authorised
+valnemulin,meat,,50.0,Pleuromutilins,IA,no Codex MRL,MRL
+valnemulin,poultry_meat,,,Pleuromutilins,IA,no Codex MRL,not authorised
+valnemulin,eggs,,,Pleuromutilins,IA,no Codex MRL,not authorised
+valnemulin,fish,,,Pleuromutilins,IA,no Codex MRL,not authorised
+valnemulin,shrimp_prawn,,,Pleuromutilins,IA,no Codex MRL,not authorised
+valnemulin,honey,,,Pleuromutilins,IA,no Codex MRL,not authorised
+vancomycin,milk,,,Glycopeptides and lipoglycopeptides,HUO,no Codex MRL,not authorised
+vancomycin,meat,,,Glycopeptides and lipoglycopeptides,HUO,no Codex MRL,not authorised
+vancomycin,poultry_meat,,,Glycopeptides and lipoglycopeptides,HUO,no Codex MRL,not authorised
+vancomycin,eggs,,,Glycopeptides and lipoglycopeptides,HUO,no Codex MRL,not authorised
+vancomycin,fish,,,Glycopeptides and lipoglycopeptides,HUO,no Codex MRL,not authorised
+vancomycin,shrimp_prawn,,,Glycopeptides and lipoglycopeptides,HUO,no Codex MRL,not authorised
+vancomycin,honey,,,Glycopeptides and lipoglycopeptides,HUO,no Codex MRL,not authorised
+virginiamycin,milk,,,Streptogramins,HIA,no Codex MRL,not authorised
+virginiamycin,meat,,,Streptogramins,HIA,no Codex MRL,not authorised
+virginiamycin,poultry_meat,,10.0,Streptogramins,HIA,no Codex MRL,MRL
+virginiamycin,eggs,,,Streptogramins,HIA,no Codex MRL,not authorised
+virginiamycin,fish,,,Streptogramins,HIA,no Codex MRL,not authorised
+virginiamycin,shrimp_prawn,,,Streptogramins,HIA,no Codex MRL,not authorised
+virginiamycin,honey,,,Streptogramins,HIA,no Codex MRL,not authorised
+xylazine,milk,,,,,no Codex MRL,not authorised
+xylazine,meat,,,,,no Codex MRL,not authorised
+xylazine,poultry_meat,,,,,no Codex MRL,not authorised
+xylazine,eggs,,,,,no Codex MRL,not authorised
+xylazine,fish,,,,,no Codex MRL,not authorised
+xylazine,shrimp_prawn,,,,,no Codex MRL,not authorised
+xylazine,honey,,,,,no Codex MRL,not authorised

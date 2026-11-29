@@ -1,0 +1,324 @@
+drug_inn,who_class,who_category
+plazomicin,Aminoglycosides: plazomicin,HUO
+omadacycline,Aminomethylcyclines,HUO
+azlocillin,Anti-pseudomonal penicillins (carboxypenicillins and ureidopenicillins),HUO
+carbenicillin,Anti-pseudomonal penicillins (carboxypenicillins and ureidopenicillins),HUO
+carindacillin,Anti-pseudomonal penicillins (carboxypenicillins and ureidopenicillins),HUO
+mezlocillin,Anti-pseudomonal penicillins (carboxypenicillins and ureidopenicillins),HUO
+piperacillin,Anti-pseudomonal penicillins (carboxypenicillins and ureidopenicillins),HUO
+sulbenicillin,Anti-pseudomonal penicillins (carboxypenicillins and ureidopenicillins),HUO
+ticarcillin,Anti-pseudomonal penicillins (carboxypenicillins and ureidopenicillins),HUO
+biapenem,Carbapenems with or without inhibitors,HUO
+doripenem,Carbapenems with or without inhibitors,HUO
+ertapenem,Carbapenems with or without inhibitors,HUO
+faropenem,Carbapenems with or without inhibitors,HUO
+imipenem,Carbapenems with or without inhibitors,HUO
+meropenem,Carbapenems with or without inhibitors,HUO
+panipenem,Carbapenems with or without inhibitors,HUO
+ceftaroline,5th-generation cephalosporins,HUO
+ceftobiprole,5th-generation cephalosporins,HUO
+cefiderocol,Siderophore cephalosporins,HUO
+eravacycline,Fluorocyclines,HUO
+dalbavancin,Glycopeptides and lipoglycopeptides,HUO
+oritavancin,Glycopeptides and lipoglycopeptides,HUO
+ramoplanin,Glycopeptides and lipoglycopeptides,HUO
+teicoplanin,Glycopeptides and lipoglycopeptides,HUO
+telavancin,Glycopeptides and lipoglycopeptides,HUO
+vancomycin,Glycopeptides and lipoglycopeptides,HUO
+tigecycline,Glycylcyclines,HUO
+nitroxoline,8-Hydroxy-5-nitroquinolines,HUO
+telithromycin,Ketolides,HUO
+daptomycin,Lipopeptides,HUO
+fidaxomicin,18-Membered-ring macrolides,HUO
+aztreonam,Monobactams,HUO
+carumonam,Monobactams,HUO
+cadazolid,Oxazolidinones,HUO
+linezolid,Oxazolidinones,HUO
+radezolid,Oxazolidinones,HUO
+tedizolid,Oxazolidinones,HUO
+clofoctol,Phenol derivatives,HUO
+mupirocin,Pseudomonic acids,HUO
+clofazimine,Riminofenazines,HUO
+aldesulfone sodium,Sulfones,HUO
+dapsone,Sulfones,HUO
+aminosalicylate calcium,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+bedaquiline,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+capreomycin,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+cycloserine,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+delamanid,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+ethambutol,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+ethionamide,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+isoniazid,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+morinamide,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+pretomanid,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+protionamide,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+pyrazinamide,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+sodium aminosalicylate,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+terizidone,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+tiocarlide,Drugs used solely to treat tuberculosis or other mycobacterial diseases,HUO
+cefcapene,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefdinir,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefditoren,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefepime,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefetamet,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefixime,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefmenoxime,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefodizime,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefoperazone,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefoselis,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefotaxime,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefovecin,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefozopran,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefpiramide,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefpirome,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefpodoxime,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefquinome,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefsulodin,"Cephalosporins (3rd, 4th generation)",HPCIA
+ceftazidime,"Cephalosporins (3rd, 4th generation)",HPCIA
+cefteram pivoxil,"Cephalosporins (3rd, 4th generation)",HPCIA
+ceftibuten,"Cephalosporins (3rd, 4th generation)",HPCIA
+ceftiofur,"Cephalosporins (3rd, 4th generation)",HPCIA
+ceftizoxime,"Cephalosporins (3rd, 4th generation)",HPCIA
+ceftolozane,"Cephalosporins (3rd, 4th generation)",HPCIA
+ceftriaxone,"Cephalosporins (3rd, 4th generation)",HPCIA
+latamoxef,"Cephalosporins (3rd, 4th generation)",HPCIA
+besifloxacin,Quinolones,HPCIA
+cinoxacin,Quinolones,HPCIA
+ciprofloxacin,Quinolones,HPCIA
+danofloxacin,Quinolones,HPCIA
+delafloxacin,Quinolones,HPCIA
+difloxacin,Quinolones,HPCIA
+enoxacin,Quinolones,HPCIA
+enrofloxacin,Quinolones,HPCIA
+fleroxacin,Quinolones,HPCIA
+flumequine,Quinolones,HPCIA
+garenoxacin,Quinolones,HPCIA
+gatifloxacin,Quinolones,HPCIA
+gemifloxacin,Quinolones,HPCIA
+grepafloxacin,Quinolones,HPCIA
+ibafloxacin,Quinolones,HPCIA
+lascufloxacin,Quinolones,HPCIA
+levofloxacin,Quinolones,HPCIA
+levonadifloxacin,Quinolones,HPCIA
+lomefloxacin,Quinolones,HPCIA
+marbofloxacin,Quinolones,HPCIA
+moxifloxacin,Quinolones,HPCIA
+nadifloxacin,Quinolones,HPCIA
+nalidixic acid,Quinolones,HPCIA
+nemonoxacin,Quinolones,HPCIA
+norfloxacin,Quinolones,HPCIA
+ofloxacin,Quinolones,HPCIA
+orbifloxacin,Quinolones,HPCIA
+oxolinic acid,Quinolones,HPCIA
+ozenoxacin,Quinolones,HPCIA
+pazufloxacin,Quinolones,HPCIA
+pefloxacin,Quinolones,HPCIA
+pipemidic acid,Quinolones,HPCIA
+piromidic acid,Quinolones,HPCIA
+pradofloxacin,Quinolones,HPCIA
+prulifloxacin,Quinolones,HPCIA
+rosoxacin,Quinolones,HPCIA
+rufloxacin,Quinolones,HPCIA
+sitafloxacin,Quinolones,HPCIA
+sparfloxacin,Quinolones,HPCIA
+temafloxacin,Quinolones,HPCIA
+trovafloxacin,Quinolones,HPCIA
+colistin,Polymyxins,HPCIA
+polymyxin b,Polymyxins,HPCIA
+fosfomycin,Phosphonic acid derivatives,HPCIA
+amikacin,Aminoglycosides,CIA
+apramycin,Aminoglycosides,CIA
+arbekacin,Aminoglycosides,CIA
+astromicin,Aminoglycosides,CIA
+bekanamycin,Aminoglycosides,CIA
+dibekacin,Aminoglycosides,CIA
+dihydrostreptomycin,Aminoglycosides,CIA
+framycetin,Aminoglycosides,CIA
+gentamicin,Aminoglycosides,CIA
+isepamicin,Aminoglycosides,CIA
+kanamycin,Aminoglycosides,CIA
+micronomicin,Aminoglycosides,CIA
+neomycin,Aminoglycosides,CIA
+netilmicin,Aminoglycosides,CIA
+paromomycin,Aminoglycosides,CIA
+ribostamycin,Aminoglycosides,CIA
+sisomicin,Aminoglycosides,CIA
+streptoduocin,Aminoglycosides,CIA
+streptomycin,Aminoglycosides,CIA
+tobramycin,Aminoglycosides,CIA
+rifabutin,Ansamycins,CIA
+rifampicin,Ansamycins,CIA
+rifamycin,Ansamycins,CIA
+rifapentine,Ansamycins,CIA
+rifaximin,Ansamycins,CIA
+azithromycin,"Macrolides (14, 15, 16-membered ring)",CIA
+cethromycin,"Macrolides (14, 15, 16-membered ring)",CIA
+clarithromycin,"Macrolides (14, 15, 16-membered ring)",CIA
+dirithromycin,"Macrolides (14, 15, 16-membered ring)",CIA
+erythromycin,"Macrolides (14, 15, 16-membered ring)",CIA
+flurithromycin,"Macrolides (14, 15, 16-membered ring)",CIA
+gamithromycin,"Macrolides (14, 15, 16-membered ring)",CIA
+josamycin,"Macrolides (14, 15, 16-membered ring)",CIA
+kitasamycin,"Macrolides (14, 15, 16-membered ring)",CIA
+midecamycin,"Macrolides (14, 15, 16-membered ring)",CIA
+miocamycin,"Macrolides (14, 15, 16-membered ring)",CIA
+oleandomycin,"Macrolides (14, 15, 16-membered ring)",CIA
+rokitamycin,"Macrolides (14, 15, 16-membered ring)",CIA
+roxithromycin,"Macrolides (14, 15, 16-membered ring)",CIA
+spiramycin,"Macrolides (14, 15, 16-membered ring)",CIA
+tildipirosin,"Macrolides (14, 15, 16-membered ring)",CIA
+tilmicosin,"Macrolides (14, 15, 16-membered ring)",CIA
+troleandomycin,"Macrolides (14, 15, 16-membered ring)",CIA
+tulathromycin,"Macrolides (14, 15, 16-membered ring)",CIA
+tylosin,"Macrolides (14, 15, 16-membered ring)",CIA
+tylvalosin,"Macrolides (14, 15, 16-membered ring)",CIA
+chloramphenicol,Amphenicols,HIA
+florfenicol,Amphenicols,HIA
+thiamphenicol,Amphenicols,HIA
+cefacetrile,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefaclor,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefadroxil,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefalexin,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefalonium,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefaloridine,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefalotin,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefamandole,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefapirin,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefatrizine,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefazedone,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefazolin,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefbuperazone,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefmetazole,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefminox,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefonicid,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+ceforanide,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefotetan,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefotiam,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefoxitin,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefprozil,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefradine,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefroxadine,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+ceftezole,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+cefuroxime,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+flomoxef,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+loracarbef,Cephalosporins (1st and 2nd generation) and cephamycins,HIA
+clindamycin,Lincosamides,HIA
+lincomycin,Lincosamides,HIA
+pirlimycin,Lincosamides,HIA
+metronidazole,Nitroimidazoles,HIA
+ornidazole,Nitroimidazoles,HIA
+ronidazole,Nitroimidazoles,HIA
+secnidazole,Nitroimidazoles,HIA
+tinidazole,Nitroimidazoles,HIA
+mecillinam,Penicillins (amidinopenicillins),HIA
+pivmecillinam,Penicillins (amidinopenicillins),HIA
+amoxicillin,Penicillins (aminopenicillins),HIA
+ampicillin,Penicillins (aminopenicillins),HIA
+azidocillin,Penicillins (aminopenicillins),HIA
+bacampicillin,Penicillins (aminopenicillins),HIA
+epicillin,Penicillins (aminopenicillins),HIA
+hetacillin,Penicillins (aminopenicillins),HIA
+metampicillin,Penicillins (aminopenicillins),HIA
+pivampicillin,Penicillins (aminopenicillins),HIA
+sultamicillin,Penicillins (aminopenicillins),HIA
+talampicillin,Penicillins (aminopenicillins),HIA
+temocillin,Penicillins (aminopenicillins),HIA
+cloxacillin,Penicillins (anti-staphylococcal),HIA
+dicloxacillin,Penicillins (anti-staphylococcal),HIA
+flucloxacillin,Penicillins (anti-staphylococcal),HIA
+meticillin,Penicillins (anti-staphylococcal),HIA
+nafcillin,Penicillins (anti-staphylococcal),HIA
+oxacillin,Penicillins (anti-staphylococcal),HIA
+clometocillin,Penicillins (narrow spectrum),HIA
+penamecillin,Penicillins (narrow spectrum),HIA
+penethamate hydriodide,Penicillins (narrow spectrum),HIA
+pheneticillin,Penicillins (narrow spectrum),HIA
+phenoxymethylpenicillin,Penicillins (narrow spectrum),HIA
+procaine benzylpenicillin,Penicillins (narrow spectrum),HIA
+propicillin,Penicillins (narrow spectrum),HIA
+pristinamycin,Streptogramins,HIA
+virginiamycin,Streptogramins,HIA
+brodimoprim,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+formosulfathiazole,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+iclaprim,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+ormetoprim,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+phthalylsulfathiazole,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+pyrimethamine,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfachlorpyridazine,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfadiazine,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfadimethoxine,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfadimidine,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfafurazole,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfaguanidin,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfaisodimidine,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfalene,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfamazone,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfamerazine,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfamethazine,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfamethizole,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfamethoxazole,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfamethoxypyridazine,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfametomidine,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfametoxydiazine,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfametrole,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfamoxole,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfanilamide,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfaperin,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfaphenazole,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfapyridine,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfaquinoxaline,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfathiazole,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+sulfathiourea,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+tetroxoprim,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+trimethoprim,"Sulfonamides, dihydrofolate reductase inhibitors and combinations",HIA
+fusidic acid,Fusidanes,HIA
+chlortetracycline,Tetracyclines,HIA
+clomocycline,Tetracyclines,HIA
+demeclocycline,Tetracyclines,HIA
+doxycycline,Tetracyclines,HIA
+lymecycline,Tetracyclines,HIA
+metacycline,Tetracyclines,HIA
+minocycline,Tetracyclines,HIA
+oxytetracycline,Tetracyclines,HIA
+penimepicycline,Tetracyclines,HIA
+rolitetracycline,Tetracyclines,HIA
+sarecycline,Tetracyclines,HIA
+tetracycline,Tetracyclines,HIA
+spectinomycin,Aminocyclitols,IA
+bacitracin,Cyclic polypeptides,IA
+enramycin,Cyclic polypeptides,IA
+methenamine hippurate,Heterocyclic compounds,IA
+methenamine mandelate,Heterocyclic compounds,IA
+furaltadone,Nitrofuran derivatives,IA
+furazidine,Nitrofuran derivatives,IA
+furazolidone,Nitrofuran derivatives,IA
+nifuroxazide,Nitrofuran derivatives,IA
+nifurtoinol,Nitrofuran derivatives,IA
+nitrofural,Nitrofuran derivatives,IA
+nitrofurantoin,Nitrofuran derivatives,IA
+lefamulin,Pleuromutilins,IA
+retapamulin,Pleuromutilins,IA
+tiamulin,Pleuromutilins,IA
+valnemulin,Pleuromutilins,IA
+novobiocin,Aminocoumarins,not medically important
+nitarsone,Arsenicals,not medically important
+roxarsone,Arsenicals,not medically important
+bicozamycin,Bicyclomycins,not medically important
+halquinol,Halogenated 8-hydroxyquinolines,not medically important
+laidlomycin,Ionophores (including polyethers),not medically important
+lasalocid,Ionophores (including polyethers),not medically important
+maduramicin,Ionophores (including polyethers),not medically important
+monensin,Ionophores (including polyethers),not medically important
+narasin,Ionophores (including polyethers),not medically important
+salinomycin,Ionophores (including polyethers),not medically important
+semduramicin,Ionophores (including polyethers),not medically important
+avilamycin,Orthosomycins,not medically important
+bambermycin,Phosphoglycolipids,not medically important
+flavophospholipol,Phosphoglycolipids,not medically important
+moenomycin,Phosphoglycolipids,not medically important
+carbadox,Quinoxalines,not medically important
+olaquindox,Quinoxalines,not medically important
+benzylpenicillin,Penicillins (narrow spectrum),HIA
+dimetridazole,Nitroimidazoles,HIA
+ipronidazole,Nitroimidazoles,HIA
+nitrofurazone,Nitrofuran derivatives,IA
