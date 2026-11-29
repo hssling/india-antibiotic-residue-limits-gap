@@ -1,0 +1,22 @@
+{
+ "studies": 27,
+ "result_rows": 240,
+ "rows_use_prevalence": 185,
+ "rows_detection_pair": 185,
+ "adjudicated_discrepancies": 154,
+ "validation_errors": 0,
+ "rows_by_food": {
+  "milk": 110,
+  "shrimp_prawn": 89,
+  "poultry_meat": 28,
+  "eggs": 10,
+  "fish": 2,
+  "meat": 1
+ },
+ "studies_by_period": {
+  "P2": 19,
+  "P1": 6,
+  "P3": 2
+ },
+ "decisions_needed": 17
+}
