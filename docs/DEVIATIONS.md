@@ -131,3 +131,45 @@ detected pair when every member of the class has the same FSSAI status for that 
 nitroimidazoles). Only quantified detections count: positives, above-limit counts or concentrations. Mixed-status
 classes (tetracyclines, sulfonamides, beta-lactams) are not counted at class level. Effect: 77 to 78 detected pairs,
 plus one more prohibited-in-processing-units pair (P1). Testing counts in A4 include class-level rows.
+
+## D10. Corrections after an independent methods review (29 November 2026; logged before the corrected analyses were run)
+
+An independent reviewer, given only the code, the data and the official texts, found errors. These are corrected
+below, and the headline figures will change. The pre-correction outputs are kept in git history.
+
+1. **Periods.**
+   - P1 is split into P1a (5 Aug 2011 – 2 Dec 2014) and P1b (3 Dec 2014 – 19 Jul 2018), because the honey limits apply only from 3 Dec 2014.
+   - Samples taken before 5 Aug 2011 fall in P0. P0 predates the FSS (Contaminants, Toxins and Residues) Regulations, so these samples are not classified against FSSAI and are reported separately.
+   - One rule applies to every study (`regulatory/study_periods.csv`):
+     - Sampling dates set the period when they are reported.
+     - Otherwise the received or submission date sets it, and the study is uncertain between two periods when that date falls within 12 months after a boundary.
+     - Text evidence overrides the rule when the author has accepted it (R0006, R0321, G01).
+     - Uncertain studies are evaluated in both periods. Only certain assignments enter the primary coverage measure.
+2. **Lookup scope.**
+   - "Except in fish" no longer re-adds fish, which was a regex error.
+   - Cefquinome is now recognised.
+   - In P3/P4 the 2024 text states that "the use of any antibiotic is not permitted during the honey production", so every antibacterial in honey is classified as prohibited, at the MRPL where one is listed.
+   - The P3/P4 clause-(2) scope ("aquaculture and its products") is noted as not covering wild-caught seafood. No detected pair is affected.
+3. **Detections.**
+   - Class-level detections follow D9 as written: a class counts when every member shares one status. This is computed for every class, not a hard-coded list.
+   - A drug the source names as detected without a count (G01: "oxytetracycline was the main antibiotic detected") counts through an explicit, quoted allow-list.
+4. **Per-study estimates.**
+   - A study's "all" row is used when one exists; subgroups are summed only when no such row exists.
+   - Subgroups are keyed by row block, so labels shared between blocks no longer collide.
+   - For tissue-level poultry data, one muscle tissue is used, so the same bird is not counted more than once.
+5. **Pooling.**
+   - Pooled estimates are reported only when at least three studies contribute; foods with fewer are described study by study.
+   - Exceedance is pooled from confirmatory methods only, as the plan specifies. It is labelled "above the authors' benchmark" and stratified by whether that benchmark equals the FSSAI limit in force.
+   - The two planned sensitivity analyses that were missing are added: the authors' benchmark against the FSSAI-matched benchmark, and low risk of bias only. Low risk of bias is defined as Q5 and Q6 "yes" plus Q1 or Q2 "yes".
+   - The planned subgroups by setting and period are added.
+   - A binomial generalised linear mixed model is added as a sensitivity analysis for extreme proportions.
+6. **Data integrity.**
+   - Every measure (coverage, prohibited detections, A1, A5) is also reported excluding R0334, which reports implausible ppm values and names a gas chromatograph as its HPLC, and R0271, which conflicts on its sample size.
+   - Prohibited detections are reported with their study quality.
+7. **Exploratory analyses.**
+   - A1 looks up class pairs through a member drug.
+   - Honey in 2024 is labelled "use prohibited; MRPL relaxed from 5 to 10 ug/kg", not "tightened".
+   - A2 collapses to one pair per study x drug x food x period, using the maximum.
+   - A3 codes setting at three levels and leaves uncertain periods out of the period moderator. Its multivariable model needs at least 10 estimates per parameter, intercept included. Knapp-Hartung is stated as truncated at 1.
+   - A5 uses each study's prevalence rows (numerator and denominator from the same row), leaves out sequential re-test rows, and counts related records as one evidence source.
+8. **Reporting.** Coverage is reported as shares of distinct drug x food pairs and of studies, as well as of study-pairs.
