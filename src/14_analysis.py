@@ -43,6 +43,13 @@ def num(s):
 def load():
     S = pd.read_csv(os.path.join(FIN, "studies_checked.csv"), dtype=str)
     R = pd.read_csv(os.path.join(FIN, "results_checked.csv"), dtype=str)
+    S["search_arm"], R["search_arm"] = "database", "database"
+    r2s, r2r = os.path.join(FIN, "studies_checked_round2.csv"), os.path.join(FIN, "results_checked_round2.csv")
+    if os.path.exists(r2s):                                   # citation-search and grey-literature records (round 2)
+        S2, R2 = pd.read_csv(r2s, dtype=str), pd.read_csv(r2r, dtype=str)
+        S2["search_arm"] = S2["record_id"].str[0].map({"C": "citation", "G": "grey"})
+        R2["search_arm"] = R2["record_id"].str[0].map({"C": "citation", "G": "grey"})
+        S, R = pd.concat([S, S2], ignore_index=True), pd.concat([R, R2], ignore_index=True)
     R = R.merge(S[["record_id", "evidence_type", "sampling_period_assigned", "basis"]], on="record_id", how="left")
     for c in ("n_tested", "n_positive", "n_above_limit", "conc_mean", "conc_max"):
         R[c] = num(R[c])

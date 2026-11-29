@@ -9,6 +9,7 @@ Committed: search/extraction_final_summary.json (counts only)
 Usage:  python -X utf8 -I src/09_merge_final.py
 """
 import glob
+import sys
 import json
 import os
 
@@ -25,6 +26,7 @@ FOODS = {"milk", "milk_product", "meat", "poultry_meat", "eggs", "fish", "shrimp
 CLASSES = {"tetracyclines", "fluoroquinolones", "quinolones", "sulfonamides", "diaminopyrimidines", "beta-lactams",
            "aminoglycosides", "amphenicols", "nitrofurans", "nitroimidazoles", "macrolides", "polymyxins", "any_antibiotic"}
 
+DECISIONS_R2 = []   # filled after round-2 adjudication: (record, question, adjudicated value, recommendation)
 DECISIONS = [  # (record, question, adjudicator's value, recommendation)
     ("R0006", "Sampling period: no dates; received-date rule gives P3 (received Jan 2026), but ethics approval 2020 and 'same time period' as EU 2021-22 data", "P3", "P2, period_basis = text_evidence"),
     ("R0006", "Method: LC-MS/MS described by the authors as a semi-quantitative screen without confirmation", "confirmatory", "screening (the authors' own description; conservative)"),
@@ -47,8 +49,14 @@ DECISIONS = [  # (record, question, adjudicator's value, recommendation)
 
 
 def main():
+    global DECISIONS
+    rnd = sys.argv[1] if len(sys.argv) > 1 else ""            # "round2" -> citation + grey records
+    sfx = f"_{rnd}" if rnd else ""
+    pat = "adj_R2_*.json" if rnd else "adj_J*.json"
+    if rnd:
+        DECISIONS = DECISIONS_R2
     studies, rows, logs = [], [], []
-    for p in sorted(glob.glob(os.path.join(LOCAL, "extraction_final", "adj_J*.json"))):
+    for p in sorted(glob.glob(os.path.join(LOCAL, "extraction_final", pat))):
         for s in json.load(open(p, encoding="utf-8")):
             q = s.get("quality") or {}
             st = {k: v for k, v in s.items() if k not in ("results", "adjudication_log", "quality")}
@@ -65,7 +73,7 @@ def main():
                 logs.append({"record_id": s["record_id"], **{k: (json.dumps(v, ensure_ascii=False) if isinstance(v, (dict, list)) else v) for k, v in l.items()}})
     S, R, L = pd.DataFrame(studies), pd.DataFrame(rows), pd.DataFrame(logs)
 
-    inc = set(pd.read_csv(os.path.join(REPO, "search", "included_studies.csv"), dtype=str)["record_id"])
+    inc = set(pd.read_csv(os.path.join(REPO, "search", f"included_studies{sfx}.csv"), dtype=str)["record_id"])
     errors = []
     if set(S["record_id"]) != inc:
         errors.append(f"record set differs: missing {sorted(inc - set(S['record_id']))}, extra {sorted(set(S['record_id']) - inc)}")
@@ -82,22 +90,22 @@ def main():
 
     out = os.path.join(LOCAL, "final")
     os.makedirs(out, exist_ok=True)
-    S.to_csv(os.path.join(out, "studies_final.csv"), index=False)
-    R.to_csv(os.path.join(out, "results_final.csv"), index=False)
+    S.to_csv(os.path.join(out, f"studies_final{sfx}.csv"), index=False)
+    R.to_csv(os.path.join(out, f"results_final{sfx}.csv"), index=False)
     D = pd.DataFrame(DECISIONS, columns=["record", "question", "adjudicated_value", "recommendation"])
     D["author_decision"] = ""
     R2 = R.copy()
     R2["author_check"] = ""
     readme = ["Study 05 final extraction - author check (deviation D4, step 4).",
-              "1. Sheet decisions_needed: 17 judgement calls the adjudicators could not settle from the source. Type 'accept' "
+              f"1. Sheet decisions_needed: {len(D)} judgement calls the adjudicators could not settle from the source. Type 'accept' "
               "to take the recommendation, or write your decision.",
               "2. Sheet results: every number has the verbatim quote and location. Check each row against the source in "
               "data_local/fulltext/ and type ok or the corrected value in author_check. Rows with use_prevalence = true feed "
               "the pooled estimates; check those first.",
               "3. Sheet adjudication_log: how each disagreement between the two extractions was resolved.",
               "The AI never fills author_decision or author_check."]
-    guard_author_file(os.path.join(LOCAL, "EXTRACTION_CHECK_for_author.xlsx"), "results", ["author_check"])
-    with pd.ExcelWriter(os.path.join(LOCAL, "EXTRACTION_CHECK_for_author.xlsx"), engine="openpyxl") as w:
+    guard_author_file(os.path.join(LOCAL, f"EXTRACTION_CHECK{sfx}_for_author.xlsx"), "results", ["author_check"])
+    with pd.ExcelWriter(os.path.join(LOCAL, f"EXTRACTION_CHECK{sfx}_for_author.xlsx"), engine="openpyxl") as w:
         safe_frame(pd.DataFrame({"Instructions": readme})).to_excel(w, sheet_name="READ_ME", index=False)
         safe_frame(D).to_excel(w, sheet_name="decisions_needed", index=False)
         safe_frame(S).to_excel(w, sheet_name="studies", index=False)
@@ -109,7 +117,7 @@ def main():
             "rows_by_food": R["food_cat"].value_counts().to_dict(),
             "studies_by_period": S["sampling_period_assigned"].value_counts().to_dict(),
             "decisions_needed": len(D)}
-    json.dump(summ, open(os.path.join(REPO, "search", "extraction_final_summary.json"), "w"), indent=1)
+    json.dump(summ, open(os.path.join(REPO, "search", f"extraction_final_summary{sfx}.json"), "w"), indent=1)
     print(json.dumps(summ, indent=1))
 
 
