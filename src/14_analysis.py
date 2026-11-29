@@ -202,6 +202,21 @@ def main():
             p = pooled(gg.dropna(subset=["n_positive"]), "n_positive", "n_tested")
             if p:
                 sens.append({"analysis": name, "food": food, "measure": "positive", **p})
+    # row-level sensitivity analyses: re-derive study estimates after filtering result rows
+    det = R["derived_min_gt0"].astype(str).eq("True") if "derived_min_gt0" in R else pd.Series(False, index=R.index)
+    offal = R["food_detail"].fillna("").str.contains("offal|liver|kidney", case=False)
+    for name, keep in [("exclude_C0366_derived_rows", ~det),
+                       ("exclude_treated_animals_C0412", R["record_id"] != "C0412"),
+                       ("exclude_offal_rows", ~offal),
+                       ("database_arm_only", R["search_arm"] == "database"),
+                       ("exclude_grey_literature", R["search_arm"] != "grey"),
+                       ("confirmatory_rows_only", R["method_type"] == "confirmatory")]:
+        _, A2 = study_estimates(R[keep])
+        for food, gg in A2.groupby("food"):
+            for meas, col in (("positive", "n_positive"), ("above_limit", "n_above_limit")):
+                p = pooled(gg.dropna(subset=[col]), col, "n_tested")
+                if p:
+                    sens.append({"analysis": name, "food": food, "measure": meas, **p})
     pd.DataFrame(sens).to_csv(os.path.join(OUT, "sensitivity.csv"), index=False)
     summ["meta_primary"] = M[M["subset"] == "all"][["food", "measure", "k_studies", "n", "pooled", "lo", "hi", "i2"]].round(3).to_dict("records")
     summ["export_evidence"] = G[G["evidence_type"] == "export_evidence"][["record_id", "drug_inn", "food", "status"]].to_dict("records")

@@ -1,0 +1,60 @@
+{
+ "decisions_accepted": 13,
+ "rows_checked": 208,
+ "rows_ok": 165,
+ "rows_with_notes": 43,
+ "changes": [
+  {
+   "target": "C0412-10",
+   "field": "use_prevalence",
+   "old": [
+    "True"
+   ],
+   "new": "False",
+   "source": "R2 decision 3: 'any' row may double-count; drug rows used"
+  },
+  {
+   "target": "C0452",
+   "field": "sampling_period_assigned",
+   "old": [
+    "P2"
+   ],
+   "new": "unknown_P1_P2",
+   "source": "R2 decision 4"
+  },
+  {
+   "target": "C0452",
+   "field": "period_basis",
+   "old": [
+    "received_date"
+   ],
+   "new": "duplicate_received_date",
+   "source": "R2 decision 4"
+  },
+  {
+   "target": "C0366 (18 rows)",
+   "field": "n_positive",
+   "new": "n_tested",
+   "source": "R2 decision 1 and author row notes"
+  },
+  {
+   "target": "C0544-07",
+   "field": "row",
+   "new": "dropped",
+   "source": "R2 decision 9"
+  },
+  {
+   "target": "C0847,C0487,C0530,G06",
+   "field": "Q2_rating",
+   "new": "unclear",
+   "source": "R2 decision 12"
+  }
+ ],
+ "periods": {
+  "P1": 9,
+  "P2": 7,
+  "unknown_P1_P2": 1,
+  "P3": 1
+ },
+ "rows_use_prevalence": 100
+}
