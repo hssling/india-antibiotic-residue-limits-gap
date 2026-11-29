@@ -10,7 +10,7 @@ released as v0.1.0. Every departure from the plan is dated and justified in `doc
 logged before the affected analysis was run.
 
 **Archived:** concept DOI [10.5281/zenodo.24646272](https://doi.org/10.5281/zenodo.24646272) (resolves to the latest
-version); analysis plan v0.1.0, [10.5281/zenodo.24646273](https://doi.org/10.5281/zenodo.24646273).
+version); v1.0.0 (this release, reported in the paper), [10.5281/zenodo.24655494](https://doi.org/10.5281/zenodo.24655494); analysis plan v0.1.0, [10.5281/zenodo.24646273](https://doi.org/10.5281/zenodo.24646273).
 
 ## What is here
 
