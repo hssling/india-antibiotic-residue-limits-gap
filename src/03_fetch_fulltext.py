@@ -5,9 +5,10 @@ PDF is served). Copies supplied by the author are recognised by the record_id pr
 The retrieval status of every candidate is written to search/fulltext_status.csv (committed; no copyrighted text):
     supplied_by_author | downloaded_oa | not_retrieved (assessed on abstract, deviation D3)
 
-Usage:  python -X utf8 -I src/03_fetch_fulltext.py
+Usage:  python -X utf8 -I src/03_fetch_fulltext.py [citation]
 """
 import glob
+import sys
 import json
 import os
 import time
@@ -56,7 +57,9 @@ def pmc_xml(pmid):
 
 
 def main():
-    need = pd.read_csv(os.path.join(REPO, "search", "fulltext_needed.csv"), dtype=str).fillna("")
+    tag = sys.argv[1] if len(sys.argv) > 1 else ""          # e.g. "citation" -> fulltext_needed_citation.csv
+    suffix = f"_{tag}" if tag else ""
+    need = pd.read_csv(os.path.join(REPO, "search", f"fulltext_needed{suffix}.csv"), dtype=str).fillna("")
     os.makedirs(FT, exist_ok=True)
     rows = []
     for _, r in need.iterrows():
@@ -93,7 +96,7 @@ def main():
         print(rid, rows[-1]["status"], flush=True)
         time.sleep(1)
     out = pd.DataFrame(rows)
-    out.to_csv(os.path.join(REPO, "search", "fulltext_status.csv"), index=False)
+    out.to_csv(os.path.join(REPO, "search", f"fulltext_status{suffix}.csv"), index=False)
     print(out["status"].value_counts().to_string())
 
 

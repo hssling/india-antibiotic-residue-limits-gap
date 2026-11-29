@@ -1,0 +1,28 @@
+{
+ "verified": 105,
+ "percent_agreement": 92.4,
+ "cohen_kappa_3cat": 0.779,
+ "crosstab": {
+  "exclude": {
+   "exclude": 82,
+   "include": 0,
+   "maybe": 2
+  },
+  "include": {
+   "exclude": 0,
+   "include": 12,
+   "maybe": 4
+  },
+  "maybe": {
+   "exclude": 1,
+   "include": 1,
+   "maybe": 3
+  }
+ },
+ "no_india_signal_sample": {
+  "n": 44,
+  "author_disagreed": 0,
+  "miss_rate_upper95": 0.0658
+ },
+ "to_full_text": 21
+}
