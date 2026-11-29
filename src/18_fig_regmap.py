@@ -15,6 +15,7 @@ import os
 import matplotlib
 
 matplotlib.use("Agg")
+matplotlib.rcParams["pdf.fonttype"] = 42      # embed TrueType fonts in PDF
 import matplotlib.pyplot as plt  # noqa: E402
 import pandas as pd  # noqa: E402
 from matplotlib.patches import Patch, Rectangle  # noqa: E402
@@ -91,8 +92,8 @@ def main():
     handles = [Patch(facecolor=STYLE[k][0], edgecolor="#bbbbbb", label=f"{STYLE[k][1] or '(blank)'}  {LABEL[k]}") for k in STYLE]
     ax.legend(handles=handles, loc="upper center", bbox_to_anchor=(0.5, 0.0), ncol=2, frameon=False, fontsize=7, title=note, title_fontsize=6.5)
     fig.tight_layout()
-    for ext, dpi in (("png", 200), ("tif", 600)):
-        fig.savefig(os.path.join(OUT, f"Figure_regmap.{ext}"), dpi=dpi, bbox_inches="tight",
+    for ext, dpi in (("png", 200), ("tif", 1000), ("pdf", None)):   # PDF = vector (Food Control charts)
+        fig.savefig(os.path.join(OUT, f"Figure_regmap.{ext}"), **({"dpi": dpi} if dpi else {}), bbox_inches="tight",
                     **({"pil_kwargs": {"compression": "tiff_lzw"}} if ext == "tif" else {}))
     print("written", os.path.join(OUT, "Figure_regmap.png"))
 

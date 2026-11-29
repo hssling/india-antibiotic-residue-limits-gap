@@ -17,6 +17,7 @@ import os
 import matplotlib
 
 matplotlib.use("Agg")
+matplotlib.rcParams["pdf.fonttype"] = 42      # embed TrueType fonts in PDF
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
@@ -39,8 +40,8 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 7, "axes.edgecol
 
 
 def save(fig, name):
-    for ext, dpi in (("png", 200), ("tif", 600)):
-        fig.savefig(os.path.join(OUT, f"{name}.{ext}"), dpi=dpi, bbox_inches="tight",
+    for ext, dpi in (("png", 200), ("tif", 1000), ("pdf", None)):   # PDF = vector (Food Control charts)
+        fig.savefig(os.path.join(OUT, f"{name}.{ext}"), **({"dpi": dpi} if dpi else {}), bbox_inches="tight",
                     **({"pil_kwargs": {"compression": "tiff_lzw"}} if ext == "tif" else {}))
     plt.close(fig)
 
