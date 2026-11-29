@@ -72,3 +72,17 @@ reported separately in the PRISMA diagram ("records identified from citation sea
 search found Indian surveys, including two of honey, that the database searches missed. Many are in Indian journals
 that PubMed and Europe PMC do not index, and the Discussion reports this as a limit on the sensitivity of the
 database search.
+
+## D7. Rules for reading the scope of FSSAI table entries (29 November 2026, before the gap measures were computed)
+
+The plan classifies each drug x food x period as tolerance, prohibited or not listed, but does not say how to read the
+regulation's scope phrases. They are applied literally (`src/13_regulatory_status.py`):
+- "All edible animal tissues" covers meat, poultry meat, fish and shrimp/prawn, unless the entry says "except in
+  fish". It does not cover milk, eggs or honey unless these are listed separately.
+- Species headings decide the food category (cattle, buffalo, sheep, goat, pig → meat; chicken, poultry, turkey,
+  duck, quail → poultry meat and eggs where listed; finfish, trout → fish; giant prawn → shrimp/prawn).
+- A drug on a prohibited list for that food and period counts as prohibited, even where a tolerance row also exists.
+- Class-level prohibitions (nitrofurans, nitroimidazoles, glycopeptides; in P1 also fluoroquinolones and most
+  sulfonamides in seafood processing) apply to every member of the class.
+
+A sensitivity analysis reads "all edible animal tissues" narrowly, as terrestrial meat only.
