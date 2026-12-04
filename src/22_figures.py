@@ -267,7 +267,10 @@ def fig_forest():
 def fig_panel_gap():
     P = pd.read_csv(os.path.join(ADV, "A4_panel_yield.csv")).rename(columns={"Unnamed: 0": "drug_inn"})
     P = P[P["studies_testing"] >= 2].sort_values("studies_testing")
-    rs = json.load(open(os.path.join(REPO, "data_local", "outputs", "rasff_summary.json")))["by_substance_group"]
+    rp = os.path.join(REPO, "data_local", "outputs", "rasff_summary.json")
+    if not os.path.exists(rp):                             # fresh clone: the RASFF export is not redistributed;
+        rp = os.path.join(REPO, "outputs", "rasff_summary.json")   # use its released processed result
+    rs = json.load(open(rp))["by_substance_group"]
     fig, (a1, a2) = plt.subplots(1, 2, figsize=(FIG_W, 4.0 if JFST else 3.6), gridspec_kw={"width_ratios": [1.6, 1]})
     y = np.arange(len(P))
     a1.barh(y, P["studies_testing"], color="#cfe2f8", height=0.7, label="Studies testing")
