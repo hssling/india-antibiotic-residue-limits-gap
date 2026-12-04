@@ -3,7 +3,7 @@ message: "If you use this code, its outputs or its analysis plan, please cite it
 title: "Regulated versus detected: a systematic review of antibiotic residues in Indian food against India's residue limits (code, data and analysis plan)"
 type: software
 version: "1.1.2"
-doi: "10.5281/zenodo.24646272"
+doi: "10.5281/zenodo.24844248"
 date-released: "2026-12-05"
 authors:
   - family-names: "Siddalingaiah"
@@ -23,6 +23,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24843544"
     description: "Version 1.1.1"
+  - type: doi
+    value: "10.5281/zenodo.24844248"
+    description: "Version 1.1.2"
 license: MIT
 repository-code: "https://github.com/hssling/india-antibiotic-residue-limits-gap"
 keywords:
