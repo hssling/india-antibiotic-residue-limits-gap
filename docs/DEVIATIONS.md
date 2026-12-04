@@ -217,3 +217,36 @@ Rules (fixed before the script was run):
    ratings Q6 and Q7 (yes / no / unclear).
 4. Outputs: `data_local/outputs/methods_by_study.csv`, `methods_summary.csv`, `methods_summary.json`
    (src/24_methods.py). Every survey must receive at least one family; the script stops otherwise.
+
+## D13. Corrections after the independent review of 5 December 2026 (logged before any rerun)
+
+An independent file-only review of the v1.1.0 package raised the following; each was checked against the source files
+before being accepted.
+1. **EU comparator for ciprofloxacin.** The EU MRL for enrofloxacin (Regulation (EU) No 37/2010) has the marker residue
+   "sum of enrofloxacin and ciprofloxacin". `src/16_comparators.py` attached it to enrofloxacin only, so ciprofloxacin
+   was labelled "not authorised". From v1.1.1 a substance named in another substance's sum marker residue takes that
+   MRL for the same species and tissue (flagged `eu_via_marker`). No FSSAI status changes.
+2. **Fig. 1 quinolone rows.** Danofloxacin, flumequine and oxolinic acid hold Indian tolerance limits in
+   `regulatory/fssai_status_lookup.csv` but were not drawn in the regulatory map; they are added. The map's data and
+   every count are unchanged.
+3. **WHO category in A4.** Drugs absent from `regulatory/who_mia_map.csv` (sulfadoxine) take the category of their
+   class (as `src/14_analysis.py` already did), instead of a blank cell.
+4. **GLMM wording.** The A5 GLMM sensitivity is a posterior mode with a Laplace-approximate 95% interval (`fit_map`);
+   the docstring that called it a variational posterior mean is corrected. No number changes.
+5. **GLMM reproducibility.** The MAP optimiser returns values that differ between runs in the sixth decimal place, so
+   the GLMM estimates are written rounded to four decimals (reported values, to one decimal of a percentage, unchanged).
+6. **Class status in A5.** A5 took the current status of a class-level pair from its first member drug, whereas A1
+   applies the D11.5 rule (a class status only when every member has it, otherwise 'mixed'). A5 now uses the A1 rule,
+   so tetracyclines (class) in milk is 'mixed' in both tables. No priority flag changes (the class is HIA).
+
+## D14. Post hoc sensitivity analyses of the regulatory-coverage measure (5 December 2026; after all results were seen)
+
+Requested by the independent review. Specified after every result had been seen (and after the reviewer's study-level
+tabulation of method types), labelled post hoc wherever reported, and none replaces the primary estimate.
+1. **Confirmatory detections only.** The coverage measure is recomputed using only detections from result rows with
+   `method_type = confirmatory` (row level, joined by `row_id`); class-level and stated detections follow the same rule.
+2. **Treated-animal study excluded.** C0412 (some samples from animals under treatment) is removed.
+3. **Uncertain periods by boundary.** The studies whose sampling straddles a regulatory boundary are tabulated by
+   boundary (5 Aug 2011: P0/P1a; 20 Jul 2018: P1b/P2; 1 Apr 2025: P2/P3), each detection classified in both candidate
+   periods.
+Outputs: `data_local/outputs/gap_sensitivity.json` (src/25_gap_sensitivity.py).

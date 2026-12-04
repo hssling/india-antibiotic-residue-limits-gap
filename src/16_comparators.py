@@ -8,6 +8,8 @@ Status vocabularies:
          without an entry may not be used in food-producing animals)
 Food mapping follows the same rules as src/13 (D7); the lowest MRL over the species and tissues within a food category
 is used (muscle for meat, poultry meat and fish; milk; eggs). Units are ug/kg.
+A drug named in another substance's EU sum marker residue (ciprofloxacin in 'sum of enrofloxacin and ciprofloxacin')
+takes that MRL (column eu_via_marker; deviation D13.1).
 Outputs: regulatory/who_mia_map.csv, regulatory/comparator_lookup.csv, regulatory/regmap_comparison.csv (committed:
 derived from public regulatory texts)
 
@@ -126,13 +128,24 @@ def main():
                 rows.append({"drug_inn": d, "food_cat": f, "codex_mrl": v})
     C = pd.DataFrame(rows).groupby(["drug_inn", "food_cat"], as_index=False)["codex_mrl"].min()
     e = pd.read_csv(os.path.join(CMP, "eu_37_2010_antimicrobials.csv"))
+    L0 = pd.read_csv(os.path.join(REG, "fssai_status_lookup.csv"))
+    known = set(L0["drug_inn"]) | set(W["drug_inn"])
     rows = []
     for _, r in e.iterrows():
         v = pd.to_numeric(r["mrl_ug_per_kg"], errors="coerce")
+        own = inns_of(r["substance"])
+        # D13.1: a separate drug named in a sum marker residue ("Sum of enrofloxacin and ciprofloxacin") is covered by
+        # that MRL for the same species and tissue; whole-word match, so metabolites such as 3-O-acetyltylosin do not count
+        marker = str(r["marker_residue"]).lower()
+        also = [k for k in known if k not in own and marker.startswith("sum of")
+                and re.search(r"(?<![\w-])" + re.escape(k) + r"(?![\w-])", marker)]
         for f in eu_foods(r["species"], r["tissue"]):
-            for d in inns_of(r["substance"]):
-                rows.append({"drug_inn": d, "food_cat": f, "eu_mrl": v})
-    E = pd.DataFrame(rows).groupby(["drug_inn", "food_cat"], as_index=False)["eu_mrl"].min()
+            for d in own:
+                rows.append({"drug_inn": d, "food_cat": f, "eu_mrl": v, "eu_via_marker": ""})
+            for d in also:
+                rows.append({"drug_inn": d, "food_cat": f, "eu_mrl": v, "eu_via_marker": r["substance"].lower()})
+    E = (pd.DataFrame(rows).sort_values("eu_mrl").groupby(["drug_inn", "food_cat"], as_index=False)
+         .agg(eu_mrl=("eu_mrl", "min"), eu_via_marker=("eu_via_marker", "first")))
     rmr = {x.lower() for x in pd.read_csv(os.path.join(CMP, "codex_rmr.csv"))["drug"]}
     t2 = " ".join(pd.read_csv(os.path.join(CMP, "eu_37_2010_table2.csv"))["pharmacologically_active_substance"].str.lower())
     eu_proh = {"chloramphenicol", "dimetridazole", "metronidazole", "ronidazole", "dapsone", "chlorpromazine"} | \

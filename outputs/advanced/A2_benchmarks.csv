@@ -4,7 +4,7 @@ R0038,azithromycin,milk,P2,True,9708.7,,,,,,,,,False
 R0062,oxytetracycline,milk,P0,False,6700.0,,100.0,100.0,100.0,,True,True,True,False
 R0038,tetracycline,milk,P1b,True,5460.0,,100.0,100.0,100.0,,True,True,True,False
 R0038,tetracycline,milk,P2,True,5460.0,100.0,100.0,100.0,100.0,True,True,True,True,False
-R0321,ciprofloxacin,poultry_meat,P2,False,1212.0,,,,,,,,,False
+R0321,ciprofloxacin,poultry_meat,P2,False,1212.0,,,,100.0,,,,True,False
 R0011,oxytetracycline,milk,P2,False,960.0,100.0,100.0,100.0,100.0,True,True,True,True,False
 C0412,oxytetracycline,milk,P1b,False,870.0,,100.0,100.0,100.0,,True,True,True,False
 C0847,oxytetracycline,meat,P2,False,610.0,200.0,200.0,200.0,100.0,True,True,True,True,False
@@ -14,8 +14,8 @@ R0032,colistin,poultry_meat,P2,False,560.0,150.0,1.0,150.0,150.0,True,True,True,
 R0036,oxytetracycline,milk,P2,False,374.57,100.0,100.0,100.0,100.0,True,True,True,True,False
 C0529,enrofloxacin,poultry_meat,P1b,True,370.0,,,,100.0,,,,True,False
 C0529,enrofloxacin,poultry_meat,P2,True,370.0,10.0,,,100.0,True,,,True,False
-C0529,ciprofloxacin,poultry_meat,P1b,True,368.0,,,,,,,,,False
-C0529,ciprofloxacin,poultry_meat,P2,True,368.0,,,,,,,,,False
+C0529,ciprofloxacin,poultry_meat,P1b,True,368.0,,,,100.0,,,,True,False
+C0529,ciprofloxacin,poultry_meat,P2,True,368.0,,,,100.0,,,,True,False
 R0011,tetracycline,milk,P2,False,331.0,100.0,100.0,100.0,100.0,True,True,True,True,False
 G06,oxytetracycline,honey,P0,False,250.4,,10.0,,,,True,,,False
 C0412,tetracycline,milk,P1b,False,250.0,,100.0,100.0,100.0,,True,True,True,False
@@ -48,7 +48,7 @@ R0070,sulfamethoxazole,milk,P1b,True,93.4,,1.0,,100.0,,True,,False,True
 R0070,sulfamethoxazole,milk,P2,True,93.4,,1.0,,100.0,,True,,False,True
 C0366,erythromycin,shrimp_prawn,P0,False,77.497,,,,200.0,,,,False,False
 C0487,oxytetracycline,honey,P1b,False,69.0,5.0,10.0,,,True,True,,,False
-G05,ciprofloxacin,poultry_meat,P1a,False,64.59,,,,,,,,,False
+G05,ciprofloxacin,poultry_meat,P1a,False,64.59,,,,100.0,,,,False,False
 C0530,erythromycin,honey,P2,False,55.0,5.0,10.0,,,True,True,,,False
 R0037,sulfamethoxazole,milk,P1b,True,39.6,,1.0,,100.0,,True,,False,True
 R0037,sulfamethoxazole,milk,P2,True,39.6,,1.0,,100.0,,True,,False,True

@@ -264,7 +264,8 @@ def setting3(s):
 
 
 def glmm_sensitivity(A, food):
-    """Binomial GLMM (random intercept per study), variational Bayes; returns posterior-mean pooled proportion."""
+    """Binomial GLMM (random intercept per study) fitted by MAP/Laplace (fit_map, D11.1); returns the pooled proportion at
+    the posterior mode with a Laplace-approximate 95% interval (mode +/- 1.96 SD, back-transformed) (D13.4)."""
     from statsmodels.genmod.bayes_mixed_glm import BinomialBayesMixedGLM
     g = A[(A["food"] == food) & A["n_positive"].notna() & (A["n_tested"] > 0)]
     if len(g) < MIN_K:
@@ -277,7 +278,8 @@ def glmm_sensitivity(A, food):
     m = BinomialBayesMixedGLM.from_formula("y ~ 1", {"study": "0 + C(study)"}, D).fit_map()   # D11.1: MAP/Laplace
     b, sd = float(m.fe_mean[0]), float(m.fe_sd[0])
     ex = lambda z: float(1 / (1 + np.exp(-z)))  # noqa: E731
-    return {"pooled": ex(b), "lo": ex(b - 1.96 * sd), "hi": ex(b + 1.96 * sd), "k_studies": len(g)}
+    # D13.5: the optimiser differs between runs in the 6th decimal; 4 decimals keep the output byte-reproducible
+    return {"pooled": round(ex(b), 4), "lo": round(ex(b - 1.96 * sd), 4), "hi": round(ex(b + 1.96 * sd), 4), "k_studies": len(g)}
 
 
 def meta_by_food(A, label, min_k=MIN_K):

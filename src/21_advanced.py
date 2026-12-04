@@ -216,7 +216,8 @@ def a4_panels(R):
                 "quinolones (class)": "HPCIA", "aminoglycosides (class)": "CIA", "macrolides (class)": "CIA",
                 "nitrofurans (class)": "IA", "nitroimidazoles (class)": "HIA", "amphenicols (class)": "HIA",
                 "beta-lactams (class)": "mixed (HIA/HPCIA)", "any_antibiotic (class)": None}
-    P["who_category"] = P.index.map(lambda d: W.get(d, by_class.get(d)))
+    cls_of = dom.drop_duplicates("drug_inn").set_index("drug_inn")["drug_class"]   # D13.3: unmapped drug -> its class
+    P["who_category"] = P.index.map(lambda d: W.get(d, by_class.get(d, an.WHO_BY_CLASS.get(cls_of.get(d)))))
     P["detection_yield"] = (P["studies_detecting"] / P["studies_testing"]).round(2)
     P = P.sort_values(["studies_testing"], ascending=False)
     P.to_csv(os.path.join(OUT, "A4_panel_yield.csv"))
@@ -265,7 +266,12 @@ def a5_priority(G, R, L):
             est = est.sort_values("n_tested", ascending=False).drop_duplicates("grp")
         p = an.pooled(est, "n_positive", "n_tested", an.MIN_K) if len(est) else None
         cat = g["who_category"].iloc[0]
-        now = look.get(("P4", g["lookup_drug"].iloc[0], food), "not listed")
+        cls = drug.replace(" (class)", "") if drug.endswith("(class)") else None
+        if cls and cls in an.CLASS_MEMBERS:                              # D13.6: class rule as in A1 (uniform, else mixed)
+            vals = {look.get(("P4", m, food), "not listed") for m in an.CLASS_MEMBERS[cls]}
+            now = vals.pop() if len(vals) == 1 else "mixed"
+        else:
+            now = look.get(("P4", g["lookup_drug"].iloc[0], food), "not listed")
         src, src_clean = evidence_sources(ids), evidence_sources(ids_clean)
         rows.append({"drug_inn": drug, "food": food, "who_category": cat, "fssai_status_now": now,
                      "studies_detecting": len(ids), "evidence_sources": src,

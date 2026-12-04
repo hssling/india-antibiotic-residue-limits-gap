@@ -45,4 +45,4 @@ sulfanilamide,shrimp_prawn,HIA,tolerance,1,1,1,R0047,,,,,False
 sulfapyridine,shrimp_prawn,HIA,not listed,1,1,1,R0047,,,,,False
 tetracycline,eggs,HIA,tolerance,1,1,1,R0013,,,,,False
 tetracycline,poultry_meat,HIA,tolerance,1,1,0,R0334,,,,,False
-tetracyclines (class),milk,HIA,tolerance,1,1,1,C0218,,,,,False
+tetracyclines (class),milk,HIA,mixed,1,1,1,C0218,,,,,False

@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code, its outputs or its analysis plan, please cite it as below."
 title: "Regulated versus detected: a systematic review of antibiotic residues in Indian food against India's residue limits (code, data and analysis plan)"
 type: software
-version: "1.1.0"
-doi: "10.5281/zenodo.24842660"
+version: "1.1.1"
+doi: "10.5281/zenodo.24646272"
 date-released: "2026-12-05"
 authors:
   - family-names: "Siddalingaiah"

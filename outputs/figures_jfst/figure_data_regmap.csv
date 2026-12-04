@@ -69,6 +69,111 @@ HPCIA,ciprofloxacin,honey,P1b,tolerance
 HPCIA,ciprofloxacin,honey,P2,tolerance
 HPCIA,ciprofloxacin,honey,P3,prohibited
 HPCIA,ciprofloxacin,honey,P4,prohibited
+HPCIA,danofloxacin,milk,P1a,not listed
+HPCIA,danofloxacin,milk,P1b,not listed
+HPCIA,danofloxacin,milk,P2,not listed
+HPCIA,danofloxacin,milk,P3,not listed
+HPCIA,danofloxacin,milk,P4,not listed
+HPCIA,danofloxacin,meat,P1a,not listed
+HPCIA,danofloxacin,meat,P1b,not listed
+HPCIA,danofloxacin,meat,P2,tolerance
+HPCIA,danofloxacin,meat,P3,tolerance
+HPCIA,danofloxacin,meat,P4,tolerance
+HPCIA,danofloxacin,poultry_meat,P1a,not listed
+HPCIA,danofloxacin,poultry_meat,P1b,not listed
+HPCIA,danofloxacin,poultry_meat,P2,tolerance
+HPCIA,danofloxacin,poultry_meat,P3,tolerance
+HPCIA,danofloxacin,poultry_meat,P4,tolerance
+HPCIA,danofloxacin,eggs,P1a,not listed
+HPCIA,danofloxacin,eggs,P1b,not listed
+HPCIA,danofloxacin,eggs,P2,not listed
+HPCIA,danofloxacin,eggs,P3,not listed
+HPCIA,danofloxacin,eggs,P4,not listed
+HPCIA,danofloxacin,fish,P1a,prohibited_processing_units
+HPCIA,danofloxacin,fish,P1b,prohibited_processing_units
+HPCIA,danofloxacin,fish,P2,not listed
+HPCIA,danofloxacin,fish,P3,not listed
+HPCIA,danofloxacin,fish,P4,not listed
+HPCIA,danofloxacin,shrimp_prawn,P1a,prohibited_processing_units
+HPCIA,danofloxacin,shrimp_prawn,P1b,prohibited_processing_units
+HPCIA,danofloxacin,shrimp_prawn,P2,not listed
+HPCIA,danofloxacin,shrimp_prawn,P3,not listed
+HPCIA,danofloxacin,shrimp_prawn,P4,not listed
+HPCIA,danofloxacin,honey,P1a,not listed
+HPCIA,danofloxacin,honey,P1b,not listed
+HPCIA,danofloxacin,honey,P2,not listed
+HPCIA,danofloxacin,honey,P3,prohibited
+HPCIA,danofloxacin,honey,P4,prohibited
+HPCIA,flumequine,milk,P1a,not listed
+HPCIA,flumequine,milk,P1b,not listed
+HPCIA,flumequine,milk,P2,not listed
+HPCIA,flumequine,milk,P3,not listed
+HPCIA,flumequine,milk,P4,not listed
+HPCIA,flumequine,meat,P1a,not listed
+HPCIA,flumequine,meat,P1b,not listed
+HPCIA,flumequine,meat,P2,tolerance
+HPCIA,flumequine,meat,P3,tolerance
+HPCIA,flumequine,meat,P4,tolerance
+HPCIA,flumequine,poultry_meat,P1a,not listed
+HPCIA,flumequine,poultry_meat,P1b,not listed
+HPCIA,flumequine,poultry_meat,P2,tolerance
+HPCIA,flumequine,poultry_meat,P3,tolerance
+HPCIA,flumequine,poultry_meat,P4,tolerance
+HPCIA,flumequine,eggs,P1a,not listed
+HPCIA,flumequine,eggs,P1b,not listed
+HPCIA,flumequine,eggs,P2,not listed
+HPCIA,flumequine,eggs,P3,not listed
+HPCIA,flumequine,eggs,P4,not listed
+HPCIA,flumequine,fish,P1a,not listed
+HPCIA,flumequine,fish,P1b,not listed
+HPCIA,flumequine,fish,P2,tolerance
+HPCIA,flumequine,fish,P3,tolerance
+HPCIA,flumequine,fish,P4,tolerance
+HPCIA,flumequine,shrimp_prawn,P1a,not listed
+HPCIA,flumequine,shrimp_prawn,P1b,not listed
+HPCIA,flumequine,shrimp_prawn,P2,not listed
+HPCIA,flumequine,shrimp_prawn,P3,not listed
+HPCIA,flumequine,shrimp_prawn,P4,not listed
+HPCIA,flumequine,honey,P1a,not listed
+HPCIA,flumequine,honey,P1b,not listed
+HPCIA,flumequine,honey,P2,not listed
+HPCIA,flumequine,honey,P3,prohibited
+HPCIA,flumequine,honey,P4,prohibited
+HPCIA,oxolinic acid,milk,P1a,not listed
+HPCIA,oxolinic acid,milk,P1b,not listed
+HPCIA,oxolinic acid,milk,P2,not listed
+HPCIA,oxolinic acid,milk,P3,not listed
+HPCIA,oxolinic acid,milk,P4,not listed
+HPCIA,oxolinic acid,meat,P1a,not listed
+HPCIA,oxolinic acid,meat,P1b,not listed
+HPCIA,oxolinic acid,meat,P2,not listed
+HPCIA,oxolinic acid,meat,P3,not listed
+HPCIA,oxolinic acid,meat,P4,not listed
+HPCIA,oxolinic acid,poultry_meat,P1a,not listed
+HPCIA,oxolinic acid,poultry_meat,P1b,not listed
+HPCIA,oxolinic acid,poultry_meat,P2,not listed
+HPCIA,oxolinic acid,poultry_meat,P3,not listed
+HPCIA,oxolinic acid,poultry_meat,P4,not listed
+HPCIA,oxolinic acid,eggs,P1a,not listed
+HPCIA,oxolinic acid,eggs,P1b,not listed
+HPCIA,oxolinic acid,eggs,P2,not listed
+HPCIA,oxolinic acid,eggs,P3,not listed
+HPCIA,oxolinic acid,eggs,P4,not listed
+HPCIA,oxolinic acid,fish,P1a,tolerance
+HPCIA,oxolinic acid,fish,P1b,tolerance
+HPCIA,oxolinic acid,fish,P2,tolerance
+HPCIA,oxolinic acid,fish,P3,tolerance
+HPCIA,oxolinic acid,fish,P4,tolerance
+HPCIA,oxolinic acid,shrimp_prawn,P1a,tolerance
+HPCIA,oxolinic acid,shrimp_prawn,P1b,tolerance
+HPCIA,oxolinic acid,shrimp_prawn,P2,tolerance
+HPCIA,oxolinic acid,shrimp_prawn,P3,tolerance
+HPCIA,oxolinic acid,shrimp_prawn,P4,tolerance
+HPCIA,oxolinic acid,honey,P1a,not listed
+HPCIA,oxolinic acid,honey,P1b,not listed
+HPCIA,oxolinic acid,honey,P2,not listed
+HPCIA,oxolinic acid,honey,P3,prohibited
+HPCIA,oxolinic acid,honey,P4,prohibited
 HPCIA,colistin,milk,P1a,not listed
 HPCIA,colistin,milk,P1b,not listed
 HPCIA,colistin,milk,P2,tolerance

@@ -1,7 +1,7 @@
 """Figure: FSSAI regulatory status of medically important antibacterials by food and period (aim 1).
 
-Rows: antibacterials detected in the included studies or central to the 2018-2026 changes, grouped by WHO MIA 2024
-category. Columns: food x period (P1-P4). Cell colour = status (validated categorical slots: blue tolerance, orange
+Rows: antibacterials detected in the included studies or central to the 2018-2026 changes, and the other quinolones
+that hold Indian limits (danofloxacin, flumequine, oxolinic acid; D13.2), grouped by WHO MIA 2024 category. Columns: food x period (P1-P4). Cell colour = status (validated categorical slots: blue tolerance, orange
 prohibited, aqua prohibited in seafood processing units only; neutral grey = not listed); every cell also carries a
 letter code (T / X / x / blank) so status never depends on colour alone. Codex and EU columns are not drawn here (they
 are in the comparison table).
@@ -32,7 +32,7 @@ FOODS = [("milk", "Milk"), ("meat", "Meat"), ("poultry_meat", "Poultry\nmeat"), 
          ("shrimp_prawn", "Shrimp/\nprawn"), ("honey", "Honey")]
 PERIODS = ["P1a", "P1b", "P2", "P3", "P4"]
 DRUGS = {  # WHO MIA 2024 category -> drugs (order within group by class)
-    "HPCIA": ["enrofloxacin", "ciprofloxacin", "colistin"],
+    "HPCIA": ["enrofloxacin", "ciprofloxacin", "danofloxacin", "flumequine", "oxolinic acid", "colistin"],  # D13.2
     "CIA": ["streptomycin", "gentamicin", "neomycin", "kanamycin", "erythromycin", "tylosin", "azithromycin"],
     "HIA": ["oxytetracycline", "tetracycline", "chlortetracycline", "doxycycline", "amoxicillin", "ampicillin",
             "benzylpenicillin", "cloxacillin", "sulfamethazine", "sulfadiazine", "sulfamethoxazole", "sulfadimethoxine",

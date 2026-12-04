@@ -1,0 +1,132 @@
+{
+ "note": "post hoc (D14); the primary estimate is coverage_primary in gap_summary.json",
+ "primary": {
+  "label": "primary (certain periods, P1a-P4)",
+  "study_pairs": 50,
+  "status_study_pairs": {
+   "tolerance": 26,
+   "not listed": 23,
+   "prohibited": 1
+  },
+  "distinct_drug_food_pairs": 31,
+  "status_distinct_pairs": {
+   "tolerance": 14,
+   "not listed": 12,
+   "not listed/tolerance": 4,
+   "prohibited": 1
+  },
+  "studies": 24,
+  "studies_with_not_listed_detection": 12,
+  "studies_with_prohibited_detection": [
+   "R0334"
+  ]
+ },
+ "confirmatory_only": {
+  "label": "detections from confirmatory result rows only",
+  "study_pairs": 39,
+  "status_study_pairs": {
+   "tolerance": 23,
+   "not listed": 15,
+   "prohibited": 1
+  },
+  "distinct_drug_food_pairs": 23,
+  "status_distinct_pairs": {
+   "tolerance": 11,
+   "not listed": 7,
+   "not listed/tolerance": 4,
+   "prohibited": 1
+  },
+  "studies": 17,
+  "studies_with_not_listed_detection": 7,
+  "studies_with_prohibited_detection": [
+   "R0334"
+  ]
+ },
+ "excluding_treated_animals_C0412": {
+  "label": "excluding C0412",
+  "study_pairs": 48,
+  "status_study_pairs": {
+   "tolerance": 26,
+   "not listed": 21,
+   "prohibited": 1
+  },
+  "distinct_drug_food_pairs": 31,
+  "status_distinct_pairs": {
+   "tolerance": 16,
+   "not listed": 12,
+   "not listed/tolerance": 2,
+   "prohibited": 1
+  },
+  "studies": 23,
+  "studies_with_not_listed_detection": 11,
+  "studies_with_prohibited_detection": [
+   "R0334"
+  ]
+ },
+ "uncertain_periods_by_boundary": {
+  "5 Aug 2011 (P0/P1a)": {
+   "studies": [
+    "R0047",
+    "R0051"
+   ],
+   "detections": 11,
+   "status_earlier_period": {
+    "P0": {
+     "pre-regulation (P0)": 11
+    }
+   },
+   "status_later_period": {
+    "P1a": {
+     "prohibited_processing_units": 10,
+     "not listed": 1
+    }
+   },
+   "not_listed_in_both": 0,
+   "not_listed_in_either": 1
+  },
+  "20 Jul 2018 (P1b/P2)": {
+   "studies": [
+    "C0452",
+    "C0529",
+    "R0026",
+    "R0037",
+    "R0038",
+    "R0070",
+    "R0271"
+   ],
+   "detections": 18,
+   "status_earlier_period": {
+    "P1b": {
+     "not listed": 18
+    }
+   },
+   "status_later_period": {
+    "P2": {
+     "tolerance": 9,
+     "not listed": 8,
+     "prohibited": 1
+    }
+   },
+   "not_listed_in_both": 8,
+   "not_listed_in_either": 18
+  },
+  "1 Apr 2025 (P2/P3)": {
+   "studies": [
+    "C0973"
+   ],
+   "detections": 1,
+   "status_earlier_period": {
+    "P2": {
+     "tolerance": 1
+    }
+   },
+   "status_later_period": {
+    "P3": {
+     "tolerance": 1
+    }
+   },
+   "not_listed_in_both": 0,
+   "not_listed_in_either": 0
+  }
+ }
+}
