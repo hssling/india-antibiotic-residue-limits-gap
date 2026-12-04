@@ -250,3 +250,18 @@ tabulation of method types), labelled post hoc wherever reported, and none repla
    boundary (5 Aug 2011: P0/P1a; 20 Jul 2018: P1b/P2; 1 Apr 2025: P2/P3), each detection classified in both candidate
    periods.
 Outputs: `data_local/outputs/gap_sensitivity.json` (src/25_gap_sensitivity.py).
+
+## D15. Planned narrow-scope sensitivity analysis run late (5 December 2026; logged before it was run)
+
+The second independent review (5 December 2026) found that the sensitivity analysis planned in D7 (reading "all edible
+animal tissues" narrowly, as terrestrial meat only) had never been run. It is run now, as planned:
+`src/13_regulatory_status.py` also writes `regulatory/fssai_status_lookup_narrow.csv`, in which an "all edible animal
+tissues" entry covers meat and poultry meat only (not fish or shrimp/prawn), and `src/25_gap_sensitivity.py` recomputes
+the coverage measure with it. Its result was not known when this entry was written. The primary lookup is unchanged.
+
+Result (added after the run): the narrow reading gives the same coverage result as the primary measure (50 detections,
+23 not listed).
+
+Also corrected under this entry, before re-running A1: the A1 trajectory label for honey pairs read "MRPL 5 -> 10 ug/kg",
+but the 2014 honey value of 5 ug/kg was a tolerance limit set at the LC-MS/MS limit of quantification, not an MRPL. The
+label now reads "limit 5 -> MRPL 10 ug/kg" (`src/21_advanced.py`). No count changed.

@@ -1,5 +1,5 @@
 {
- "note": "post hoc (D14); the primary estimate is coverage_primary in gap_summary.json",
+ "note": "1-3 post hoc (D14); narrow scope planned (D7), run late (D15); the primary estimate is coverage_primary in gap_summary.json",
  "primary": {
   "label": "primary (certain periods, P1a-P4)",
   "study_pairs": 50,
@@ -59,6 +59,27 @@
   },
   "studies": 23,
   "studies_with_not_listed_detection": 11,
+  "studies_with_prohibited_detection": [
+   "R0334"
+  ]
+ },
+ "narrow_scope_all_edible_tissues": {
+  "label": "'all edible animal tissues' read as terrestrial meat only",
+  "study_pairs": 50,
+  "status_study_pairs": {
+   "tolerance": 26,
+   "not listed": 23,
+   "prohibited": 1
+  },
+  "distinct_drug_food_pairs": 31,
+  "status_distinct_pairs": {
+   "tolerance": 14,
+   "not listed": 12,
+   "not listed/tolerance": 4,
+   "prohibited": 1
+  },
+  "studies": 24,
+  "studies_with_not_listed_detection": 12,
   "studies_with_prohibited_detection": [
    "R0334"
   ]

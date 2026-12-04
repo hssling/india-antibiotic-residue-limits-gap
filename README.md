@@ -4,13 +4,13 @@ Analysis plan, search, digitised regulations, extracted study-level data and ana
 by Siddalingaiah H S: *Regulated versus detected: a systematic review of antibiotic residues in Indian food against
 India's residue limits*.
 
-**Status:** v1.1.1 is the version reported in the paper as submitted to the *Journal of Food Science and Technology*. It applies the corrections of an independent review (deviation D13: the EU enrofloxacin MRL, set for the sum of enrofloxacin and ciprofloxacin, now also covers ciprofloxacin; the other quinolones with Indian limits are drawn in the regulatory map; class-level statuses and WHO categories made consistent between analyses) and adds post hoc sensitivity analyses of the coverage measure (D14, `src/25_gap_sensitivity.py`). v1.1.0 added the analytical-methods analysis (A7, `src/24_methods.py`, D12) and the journal figure layout (`FIG_STYLE=jfst`); v1.0.0 accompanied an earlier submission. The analysis plan (v1.0, `docs/ANALYSIS_PLAN.md`)
+**Status:** v1.1.2 is the version reported in the paper as submitted to the *Journal of Food Science and Technology*. It runs the narrow-scope sensitivity analysis planned in D7 (deviation D15: "all edible animal tissues" read as terrestrial meat only, `regulatory/fssai_status_lookup_narrow.csv`; the result equals the primary measure) and corrects the A1 label for honey limits; no estimate changed. v1.1.1 applied the corrections of an independent review (deviation D13: the EU enrofloxacin MRL, set for the sum of enrofloxacin and ciprofloxacin, now also covers ciprofloxacin; the other quinolones with Indian limits are drawn in the regulatory map; class-level statuses and WHO categories made consistent between analyses) and added post hoc sensitivity analyses of the coverage measure (D14, `src/25_gap_sensitivity.py`). v1.1.0 added the analytical-methods analysis (A7, `src/24_methods.py`, D12) and the journal figure layout (`FIG_STYLE=jfst`); v1.0.0 accompanied an earlier submission. The analysis plan (v1.0, `docs/ANALYSIS_PLAN.md`)
 and search strategy (`docs/SEARCH_STRATEGY.md`) were frozen on 29 November 2026 before any record was screened and
-released as v0.1.0. Every departure from the plan is dated and justified in `docs/DEVIATIONS.md` (D1–D14), each
+released as v0.1.0. Every departure from the plan is dated and justified in `docs/DEVIATIONS.md` (D1–D15), each
 logged before the affected analysis was run.
 
 **Archived:** concept DOI [10.5281/zenodo.24646272](https://doi.org/10.5281/zenodo.24646272) (resolves to the latest
-version); v1.1.1 (this release, reported in the paper), [10.5281/zenodo.24843544](https://doi.org/10.5281/zenodo.24843544); v1.1.0, [10.5281/zenodo.24842660](https://doi.org/10.5281/zenodo.24842660); v1.0.0, [10.5281/zenodo.24655494](https://doi.org/10.5281/zenodo.24655494); analysis plan v0.1.0, [10.5281/zenodo.24646273](https://doi.org/10.5281/zenodo.24646273).
+version); v1.1.2 (this release, reported in the paper): DOI recorded below once minted; v1.1.1, [10.5281/zenodo.24843544](https://doi.org/10.5281/zenodo.24843544); v1.1.0, [10.5281/zenodo.24842660](https://doi.org/10.5281/zenodo.24842660); v1.0.0, [10.5281/zenodo.24655494](https://doi.org/10.5281/zenodo.24655494); analysis plan v0.1.0, [10.5281/zenodo.24646273](https://doi.org/10.5281/zenodo.24646273).
 
 ## What is here
 
@@ -36,7 +36,7 @@ python -X utf8 -I src/13_regulatory_status.py   # status of each drug-food pair 
 python -X utf8 -I src/14_analysis.py            # coverage, prevalence, exceedance, sensitivity
 python -X utf8 -I src/21_advanced.py            # exploratory analyses A1-A6
 python -X utf8 -I src/24_methods.py             # analytical methods A7 (post hoc, descriptive)
-python -X utf8 -I src/25_gap_sensitivity.py     # coverage measure: post hoc sensitivity analyses (D14)
+python -X utf8 -I src/25_gap_sensitivity.py     # coverage measure: sensitivity analyses (D14 post hoc; D15 narrow scope)
 python -X utf8 -I src/18_fig_regmap.py          # Fig. 1 (regulatory map)
 python -X utf8 -I src/22_figures.py             # Figs. 2-4 and Fig. S1
 FIG_STYLE=jfst python -X utf8 -I src/18_fig_regmap.py   # same figures, J Food Sci Technol layout (174 mm, EPS/TIFF)

@@ -59,7 +59,7 @@ def a1_responsiveness(G, L):
         had_limit = "tolerance" in at or st["P2"] == "tolerance"
         if f == "honey" and now == "prohibited" and had_limit:
             l2, l3 = lim.get(("P2", ld, f)), lim.get(("P3", ld, f))
-            chg = (f"MRPL {l2 * 1000:g} -> {l3 * 1000:g} ug/kg" if l2 and l3 and abs(l2 - l3) > 1e-12
+            chg = (f"limit {l2 * 1000:g} -> MRPL {l3 * 1000:g} ug/kg" if l2 and l3 and abs(l2 - l3) > 1e-12  # D15
                    else "limit unchanged" if l2 and l3 else "no numeric limit")
             traj = f"honey: use prohibited from 2025 ({chg})"
         elif "prohibited_processing_units" in at and now == "tolerance":

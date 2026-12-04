@@ -11,11 +11,11 @@ benzylpenicillin,milk,1,R0037,True,False,not listed,not listed,not listed,not li
 chlortetracycline,milk,1,C0452,True,False,not listed/tolerance,not listed,not listed,tolerance,tolerance,tolerance,closed by tolerance limit,HIA
 chlortetracycline,poultry_meat,1,G05,False,False,not listed,not listed,not listed,tolerance,tolerance,tolerance,closed by tolerance limit,HIA
 enrofloxacin,poultry_meat,3,C0529;G05;R0321,True,False,not listed/tolerance,not listed,not listed,tolerance,not listed,not listed,coverage lost,HPCIA
-erythromycin,honey,3,C0487;C0530;G06,False,False,pre-regulation (P0)/tolerance,not listed,tolerance,tolerance,prohibited,prohibited,honey: use prohibited from 2025 (MRPL 5 -> 10 ug/kg),CIA
-oxytetracycline,honey,3,C0487;C0530;G06,False,False,pre-regulation (P0)/tolerance,not listed,tolerance,tolerance,prohibited,prohibited,honey: use prohibited from 2025 (MRPL 5 -> 10 ug/kg),HIA
-ampicillin,honey,1,G06,False,False,pre-regulation (P0),not listed,tolerance,tolerance,prohibited,prohibited,honey: use prohibited from 2025 (MRPL 5 -> 10 ug/kg),HIA
-ciprofloxacin,honey,1,G06,False,False,pre-regulation (P0),not listed,tolerance,tolerance,prohibited,prohibited,honey: use prohibited from 2025 (MRPL 5 -> 10 ug/kg),HPCIA
-enrofloxacin,honey,1,G06,False,False,pre-regulation (P0),not listed,tolerance,tolerance,prohibited,prohibited,honey: use prohibited from 2025 (MRPL 5 -> 10 ug/kg),HPCIA
+erythromycin,honey,3,C0487;C0530;G06,False,False,pre-regulation (P0)/tolerance,not listed,tolerance,tolerance,prohibited,prohibited,honey: use prohibited from 2025 (limit 5 -> MRPL 10 ug/kg),CIA
+oxytetracycline,honey,3,C0487;C0530;G06,False,False,pre-regulation (P0)/tolerance,not listed,tolerance,tolerance,prohibited,prohibited,honey: use prohibited from 2025 (limit 5 -> MRPL 10 ug/kg),HIA
+ampicillin,honey,1,G06,False,False,pre-regulation (P0),not listed,tolerance,tolerance,prohibited,prohibited,honey: use prohibited from 2025 (limit 5 -> MRPL 10 ug/kg),HIA
+ciprofloxacin,honey,1,G06,False,False,pre-regulation (P0),not listed,tolerance,tolerance,prohibited,prohibited,honey: use prohibited from 2025 (limit 5 -> MRPL 10 ug/kg),HPCIA
+enrofloxacin,honey,1,G06,False,False,pre-regulation (P0),not listed,tolerance,tolerance,prohibited,prohibited,honey: use prohibited from 2025 (limit 5 -> MRPL 10 ug/kg),HPCIA
 chloramphenicol,honey,1,G06,False,False,pre-regulation (P0),not listed,tolerance,tolerance,prohibited,prohibited,honey: use prohibited from 2025 (limit unchanged),HIA
 beta-lactams (class),shrimp_prawn,1,C0366,False,False,pre-regulation (P0),not listed,not listed,mixed,mixed,mixed,pre-regulation (P0) -> now mixed,HIA
 sulfonamides (class),shrimp_prawn,1,C0366,False,False,pre-regulation (P0),mixed,mixed,mixed,mixed,mixed,pre-regulation (P0) -> now mixed,HIA

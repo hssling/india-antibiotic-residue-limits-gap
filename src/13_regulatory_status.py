@@ -12,6 +12,8 @@ Scope rules (deviation D7; the regulation's own words are applied literally):
   - P1 clause (2) prohibited use only "in any unit processing sea foods": status "prohibited_processing_units".
   - Food categories follow docs/EXTRACTION_SCHEMA.md; milk_product follows milk; liver/kidney count with the species meat.
 Output: regulatory/fssai_status_lookup.csv  (period, drug_inn, food_cat, status, limit_mg_kg (lowest applicable), basis)
+        regulatory/fssai_status_lookup_narrow.csv  (same, "all edible animal tissues" read as terrestrial meat only;
+        planned sensitivity analysis, D7/D15)
 
 Usage:  python -X utf8 -I src/13_regulatory_status.py
 """
@@ -65,11 +67,11 @@ def inns(name):
     return [k.split(" ")[0]] if k else []
 
 
-def foods_of(header, tissue):
+def foods_of(header, tissue, narrow=False):
     h, t = str(header or "").lower(), str(tissue or "").lower()
     out = set()
-    if "all edible" in t:
-        out |= {"meat", "poultry_meat"} | (set() if "except in fish" in t else {"fish", "shrimp_prawn"})
+    if "all edible" in t:                                # narrow (D7/D15 sensitivity): terrestrial meat only
+        out |= {"meat", "poultry_meat"} | (set() if ("except in fish" in t or narrow) else {"fish", "shrimp_prawn"})
         if "pig" in t:
             out = {"meat"}
     if "milk" in t and "infant" not in t:
@@ -93,12 +95,12 @@ def foods_of(header, tissue):
     return out
 
 
-def tolerance_rows(path, period_list):
+def tolerance_rows(path, period_list, narrow=False):
     df = pd.read_csv(path, dtype=str).fillna("")
     rows = []
     for _, r in df.iterrows():
         drugs = inns(r["sub_drug"] or r["drug_as_printed"])
-        for f in foods_of(r["header"], r["food_tissue"]):
+        for f in foods_of(r["header"], r["food_tissue"], narrow):
             for d in drugs:
                 v = float(r["limit_value"])
                 for p in period_list:
@@ -152,8 +154,13 @@ def list_rows():
 
 
 def main():
-    rows = tolerance_rows(os.path.join(REG, "fssai_tolerance_P2_2018-07-20.csv"), ["P2"])
-    rows += tolerance_rows(os.path.join(REG, "fssai_tolerance_P3_2025-04-01.csv"), ["P3", "P4"])
+    build(False, "fssai_status_lookup.csv")
+    build(True, "fssai_status_lookup_narrow.csv")             # D15: planned narrow-scope sensitivity lookup
+
+
+def build(narrow, outname):
+    rows = tolerance_rows(os.path.join(REG, "fssai_tolerance_P2_2018-07-20.csv"), ["P2"], narrow)
+    rows += tolerance_rows(os.path.join(REG, "fssai_tolerance_P3_2025-04-01.csv"), ["P3", "P4"], narrow)
     rows += list_rows()
     # D10: 2024 text - "the use of any antibiotic is not permitted during the honey production": every antibacterial in
     # honey is prohibited in P3/P4 (the MRPL applies where listed; the MRPL rows sort first below)
@@ -169,7 +176,9 @@ def main():
     A["r"] = A["status"].map(rank)
     out = (A.sort_values(["r", "limit_mg_kg"]).groupby(["period", "drug_inn", "food_cat"], as_index=False)
            .agg(status=("status", "first"), limit_mg_kg=("limit_mg_kg", "first"), basis=("basis", lambda x: "; ".join(sorted(set(x))))))
-    out.to_csv(os.path.join(REG, "fssai_status_lookup.csv"), index=False)
+    out.to_csv(os.path.join(REG, outname), index=False)
+    if narrow:
+        return
     print(out.groupby(["period", "status"]).size().unstack(fill_value=0).to_string())
     chk = out[out["drug_inn"].isin(["enrofloxacin", "ciprofloxacin", "colistin", "streptomycin", "oxytetracycline", "chloramphenicol"])
               & out["food_cat"].isin(["milk", "poultry_meat", "shrimp_prawn"])]
