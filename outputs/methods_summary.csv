@@ -1,0 +1,7 @@
+family,label,surveys,only_family,foods,q6_yes
+lcms,LC-MS/MS,6,5,"eggs, milk, poultry_meat, shrimp_prawn",3
+hplc,"HPLC with UV, DAD, PDA or FLD detection",24,16,"eggs, honey, meat, milk, milk_product, poultry_meat",12
+rapid,"Rapid kits and immunoassays (ELISA, receptor or lateral-flow)",14,8,"fish, honey, milk, shrimp_prawn",3
+mi,Microbial inhibition tests,10,1,"meat, milk, poultry_meat",3
+other,"Other chemical tests (TLC, fluorimetry)",2,0,"milk, poultry_meat",1
+nd,Technique not described (some or all results),2,0,milk,0

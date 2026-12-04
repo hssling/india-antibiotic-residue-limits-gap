@@ -197,3 +197,23 @@ A second independent reviewer checked the D10 fixes. The remaining problems are 
    - The publication-year fallback (publication year minus 1, used when neither sampling nor received date is available) is stated as part of the rule.
 8. **C0366 estimate.** The P. monodon block of C0366, which reports one drug only, is not used as a denominator for any-antibiotic positivity. C0412 keeps the author-approved drug-row estimate (round-2 decision 3).
 9. **Housekeeping.** The A2 row count is renamed `rows_all`.
+
+## D12. Post hoc descriptive analysis of analytical methods, A7 (4 December 2026; added after all results were seen)
+
+After *Food Control* declined the manuscript without review, it was retargeted to the *Journal of Food Science and
+Technology*, whose readers are food analysts. A descriptive analysis of the analytical methods used by the 43 domestic
+surveys was added. It was specified after every other result had been seen, it is labelled post hoc wherever reported,
+and it changes no earlier estimate.
+
+Rules (fixed before the script was run):
+1. Each extracted result row is assigned one or more technique families from the extracted `method_detail` text:
+   LC-MS/MS (any tandem or single mass-spectrometric method); HPLC with UV, diode-array, photodiode-array or
+   fluorescence detection; rapid kits and immunoassays (ELISA, receptor and lateral-flow kits, immunogold assays);
+   microbial inhibition tests (agar diffusion, spore-based and commercial inhibition kits); other chemical tests (TLC,
+   fluorimetry); method not described.
+2. A survey uses a family if any of its result rows does. A survey is "confirmatory" if any row has
+   `method_type = confirmatory` (the existing extraction field), otherwise "screening only".
+3. Method validation and handling of results below the limit of quantification are taken from the existing quality
+   ratings Q6 and Q7 (yes / no / unclear).
+4. Outputs: `data_local/outputs/methods_by_study.csv`, `methods_summary.csv`, `methods_summary.json`
+   (src/24_methods.py). Every survey must receive at least one family; the script stops otherwise.

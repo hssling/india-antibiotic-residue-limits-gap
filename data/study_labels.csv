@@ -1,46 +1,46 @@
-record_id,apa_label
-C0218,"Gaurav et al., 2014"
-C0366,"Swapna et al., 2012"
-C0381,"Nirala et al., 2017"
-C0412,"P. Kumar, 2016"
-C0452,"Chauhan et al., 2019"
-C0487,"A. Kumar, Gill, Bedi, Chhuneja, & Kumar, 2020"
-C0529,"Verma et al., 2020"
-C0530,"A. Kumar, Gill, Bedi, & Chhuneja, 2020"
-C0544,"Khan & Lively, 2020"
-C0689,"A. Kumar et al., 2023"
-C0847,"Debbarma et al., 2025"
-C0973,"Dhanda et al., 2026"
-C0980,"Kachave et al., 2025"
-C0988,"Asif et al., 2020"
-G01,"FSSAI, 2019"
-G02,"FSSAI, 2023"
-G05,"Sahu & Saxena, 2014"
-G06,"Johnson & Jadon, 2010"
-R0006,"Pelligand et al., 2026"
-R0011,"Negi et al., 2025"
-R0013,"Bishnoi et al., 2025"
-R0026,"A. Kumar et al., 2022"
-R0028,"Davis et al., 2021"
-R0032,"H. Kumar et al., 2021"
-R0033,"Jindal et al., 2021"
-R0036,"Hebbal et al., 2020"
-R0037,"Moudgil et al., 2019b"
-R0038,"Kurjogi et al., 2019"
-R0040,"Moumita et al., 2019"
-R0047,"Palaniyappan et al., 2013a"
-R0049,"Fahrion et al., 2014"
-R0051,"Palaniyappan et al., 2013b"
-R0062,"Sudershan & Bhat, 1995"
-R0069,"Sharma & Kumar, 2024"
-R0070,"Moudgil et al., 2019a"
-R0071,"Nair et al., 2021"
-R0116,"Chidananda et al., 2023"
-R0202,"Murugesan et al., 2023"
-R0259,"Chandrakar et al., 2023"
-R0271,"Naga Hanusha et al., 2020"
-R0275,"Kafle & Deka, 2025"
-R0321,"Kharate et al., 2025"
-R0334,"Kola et al., 2023"
-R0483,"Porwal et al., 2022"
-R0639,"Patel et al., 2022"
+record_id,apa_label,jfst_label
+C0218,"Gaurav et al., 2014",Gaurav et al. 2014
+C0366,"Swapna et al., 2012",Swapna et al. 2012
+C0381,"Nirala et al., 2017",Nirala et al. 2017
+C0412,"P. Kumar, 2016",Kumar 2016
+C0452,"Chauhan et al., 2019",Chauhan et al. 2019
+C0487,"A. Kumar, Gill, Bedi, Chhuneja, & Kumar, 2020",Kumar et al. 2020a
+C0529,"Verma et al., 2020",Verma et al. 2020
+C0530,"A. Kumar, Gill, Bedi, & Chhuneja, 2020",Kumar et al. 2020b
+C0544,"Khan & Lively, 2020",Khan and Lively 2020
+C0689,"A. Kumar et al., 2023",Kumar et al. 2023
+C0847,"Debbarma et al., 2025",Debbarma et al. 2025
+C0973,"Dhanda et al., 2026",Dhanda et al. 2026
+C0980,"Kachave et al., 2025",Kachave et al. 2025
+C0988,"Asif et al., 2020",Asif et al. 2020
+G01,"FSSAI, 2019",FSSAI 2019
+G02,"FSSAI, 2023",FSSAI 2023
+G05,"Sahu & Saxena, 2014",Sahu and Saxena 2014
+G06,"Johnson & Jadon, 2010",Johnson and Jadon 2010
+R0006,"Pelligand et al., 2026",Pelligand et al. 2026
+R0011,"Negi et al., 2025",Negi et al. 2025
+R0013,"Bishnoi et al., 2025",Bishnoi et al. 2025
+R0026,"A. Kumar et al., 2022",Kumar et al. 2022
+R0028,"Davis et al., 2021",Davis et al. 2021
+R0032,"H. Kumar et al., 2021",Kumar et al. 2021
+R0033,"Jindal et al., 2021",Jindal et al. 2021
+R0036,"Hebbal et al., 2020",Hebbal et al. 2020
+R0037,"Moudgil et al., 2019b",Moudgil et al. 2019b
+R0038,"Kurjogi et al., 2019",Kurjogi et al. 2019
+R0040,"Moumita et al., 2019",Moumita et al. 2019
+R0047,"Palaniyappan et al., 2013a",Palaniyappan et al. 2013a
+R0049,"Fahrion et al., 2014",Fahrion et al. 2014
+R0051,"Palaniyappan et al., 2013b",Palaniyappan et al. 2013b
+R0062,"Sudershan & Bhat, 1995",Sudershan and Bhat 1995
+R0069,"Sharma & Kumar, 2024",Sharma and Kumar 2024
+R0070,"Moudgil et al., 2019a",Moudgil et al. 2019a
+R0071,"Nair et al., 2021",Nair et al. 2021
+R0116,"Chidananda et al., 2023",Chidananda et al. 2023
+R0202,"Murugesan et al., 2023",Murugesan et al. 2023
+R0259,"Chandrakar et al., 2023",Chandrakar et al. 2023
+R0271,"Naga Hanusha et al., 2020",Naga Hanusha et al. 2020
+R0275,"Kafle & Deka, 2025",Kafle and Deka 2025
+R0321,"Kharate et al., 2025",Kharate et al. 2025
+R0334,"Kola et al., 2023",Kola et al. 2023
+R0483,"Porwal et al., 2022",Porwal et al. 2022
+R0639,"Patel et al., 2022",Patel et al. 2022

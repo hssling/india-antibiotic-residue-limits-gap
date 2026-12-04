@@ -36,9 +36,12 @@ def main():
         os.makedirs(os.path.join(POUT, sub), exist_ok=True)
         for f in glob.glob(os.path.join(LOUT, sub, "*.csv")) + glob.glob(os.path.join(LOUT, sub, "*.json")):
             shutil.copy(f, os.path.join(POUT, sub, os.path.basename(f)))
-    os.makedirs(os.path.join(POUT, "figures"), exist_ok=True)
-    for f in glob.glob(os.path.join(LOUT, "figures", "*.png")) + glob.glob(os.path.join(LOUT, "figures", "*.csv")):
-        shutil.copy(f, os.path.join(POUT, "figures", os.path.basename(f)))
+    for figdir in ("figures", "figures_jfst"):             # figures_jfst: FIG_STYLE=jfst layout (J Food Sci Technol)
+        if not os.path.isdir(os.path.join(LOUT, figdir)):
+            continue
+        os.makedirs(os.path.join(POUT, figdir), exist_ok=True)
+        for f in glob.glob(os.path.join(LOUT, figdir, "*.png")) + glob.glob(os.path.join(LOUT, figdir, "*.csv")):
+            shutil.copy(f, os.path.join(POUT, figdir, os.path.basename(f)))
     print("outputs/ refreshed from data_local/outputs/")
 
 

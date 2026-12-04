@@ -1,0 +1,45 @@
+{
+ "n_surveys": 43,
+ "confirmatory_surveys": 29,
+ "screening_only_surveys": 13,
+ "not_described_surveys": 1,
+ "lcms_surveys": 6,
+ "hplc_surveys": 24,
+ "screening_family_surveys": 21,
+ "non_chromatographic_only": 12,
+ "q6_yes": 15,
+ "q6_yes_confirmatory": 15,
+ "q7_yes": 2,
+ "by_family": {
+  "lcms": {
+   "surveys": 6,
+   "only": 5,
+   "q6_yes": 3
+  },
+  "hplc": {
+   "surveys": 24,
+   "only": 16,
+   "q6_yes": 12
+  },
+  "rapid": {
+   "surveys": 14,
+   "only": 8,
+   "q6_yes": 3
+  },
+  "mi": {
+   "surveys": 10,
+   "only": 1,
+   "q6_yes": 3
+  },
+  "other": {
+   "surveys": 2,
+   "only": 0,
+   "q6_yes": 1
+  },
+  "nd": {
+   "surveys": 2,
+   "only": 0,
+   "q6_yes": 0
+  }
+ }
+}

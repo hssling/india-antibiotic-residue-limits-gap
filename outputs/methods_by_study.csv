@@ -1,0 +1,44 @@
+record_id,lcms,hplc,rapid,mi,other,nd,n_families,confirmatory,status,tlc,foods,Q6_validated_lod_loq,Q7_below_loq_handling
+C0218,0,0,1,0,0,0,1,0,screening only,0,milk,unclear,no
+C0366,0,0,1,0,0,0,1,0,screening only,0,shrimp_prawn,no,no
+C0381,0,1,0,0,0,0,1,1,confirmatory,0,milk,no,no
+C0412,0,1,0,0,0,0,1,1,confirmatory,0,milk,no,no
+C0452,0,1,0,0,0,0,1,1,confirmatory,0,milk,yes,no
+C0487,0,1,1,0,0,0,2,1,confirmatory,0,honey,yes,no
+C0529,0,1,0,0,0,0,1,1,confirmatory,0,poultry_meat,unclear,no
+C0530,0,1,1,0,0,0,2,1,confirmatory,0,honey,yes,no
+C0689,0,0,1,0,0,0,1,0,screening only,0,milk,no,no
+C0847,0,1,0,1,0,0,2,1,confirmatory,0,meat,no,no
+C0973,0,1,0,0,0,0,1,1,confirmatory,0,milk;milk_product,no,no
+C0980,1,0,0,0,0,0,1,1,confirmatory,0,eggs,unclear,unclear
+C0988,0,0,1,1,0,0,2,0,screening only,0,milk,no,no
+G01,1,0,1,0,0,0,2,1,confirmatory,0,milk,no,no
+G02,0,0,0,0,0,1,0,0,not described,0,milk,no,no
+G05,0,1,0,0,0,0,1,1,confirmatory,0,poultry_meat,yes,no
+G06,0,1,0,0,0,0,1,1,confirmatory,0,honey,yes,no
+R0006,1,0,0,0,0,0,1,0,screening only,0,poultry_meat,unclear,no
+R0011,0,1,0,0,0,0,1,1,confirmatory,0,milk,yes,yes
+R0013,0,1,0,0,0,0,1,1,confirmatory,0,eggs,yes,no
+R0026,0,1,0,0,0,0,1,1,confirmatory,0,milk,yes,no
+R0032,1,0,0,0,0,0,1,1,confirmatory,0,eggs;poultry_meat,yes,no
+R0033,0,1,0,0,0,0,1,1,confirmatory,0,milk,yes,yes
+R0036,0,1,1,1,0,0,3,1,confirmatory,0,milk,yes,no
+R0037,0,0,1,0,0,0,1,0,screening only,0,milk,no,no
+R0038,0,1,0,1,0,1,2,1,confirmatory,0,milk,no,no
+R0040,0,0,1,0,0,0,1,0,screening only,0,fish,unclear,no
+R0047,1,0,0,0,0,0,1,1,confirmatory,0,shrimp_prawn,yes,no
+R0049,0,0,0,1,0,0,1,0,screening only,0,meat,no,no
+R0051,1,0,0,0,0,0,1,1,confirmatory,0,shrimp_prawn,yes,unclear
+R0062,0,0,0,1,1,0,2,0,screening only,0,milk,no,no
+R0069,0,1,0,0,0,0,1,1,confirmatory,0,milk,unclear,unclear
+R0070,0,1,0,0,0,0,1,1,confirmatory,0,milk,unclear,no
+R0071,0,0,1,0,0,0,1,0,screening only,0,milk,no,no
+R0116,0,0,1,0,0,0,1,0,screening only,0,milk,no,no
+R0202,0,0,1,1,0,0,2,0,screening only,0,milk,no,no
+R0259,0,1,0,0,0,0,1,1,confirmatory,0,poultry_meat,unclear,unclear
+R0271,0,1,0,1,1,0,3,1,confirmatory,1,poultry_meat,yes,no
+R0275,0,1,0,0,0,0,1,1,confirmatory,0,poultry_meat,unclear,no
+R0321,0,1,0,1,0,0,2,1,confirmatory,0,poultry_meat,yes,no
+R0334,0,1,0,1,0,0,2,1,confirmatory,0,poultry_meat,no,no
+R0483,0,1,0,0,0,0,1,1,confirmatory,0,eggs,no,no
+R0639,0,0,1,0,0,0,1,0,screening only,0,milk,unclear,no
